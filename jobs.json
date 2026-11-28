@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T10:22+00:00",
- "count": 44,
- "new_this_run": 4,
+ "updated": "2026-11-28T18:54+00:00",
+ "count": 46,
+ "new_this_run": 6,
  "jobs": [
   {
    "id": "snowflake-forward-deployed-engineer-frontier-engineering",
@@ -58,29 +58,29 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "supabase-support-engineer-apac-weekends",
-   "title": "Support Engineer (APAC - Weekends)",
-   "company": "Supabase",
-   "category": "Non-coding tech (high pay)",
+   "id": "glean-founding-forward-deployed-engineer",
+   "title": "Founding Forward Deployed Engineer",
+   "company": "Glean",
+   "category": "AI-assisted developer (full stack)",
    "score": 100,
-   "location": "Remote, APAC",
+   "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/157585-support-engineer-apac-weekends",
-   "source": "Jobicy (find company link before applying)",
+   "url": "https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer",
+   "source": "We Work Remotely (find company link before applying)",
    "posted": "2026-11-28",
    "matched_skills": [
-    "test case",
-    "testing",
-    "documentation",
+    "evaluation",
+    "llm",
+    "ai",
     "customer",
-    "support",
-    "communication",
-    "english",
-    "product"
+    "product",
+    "prompt",
+    "saas",
+    "onboarding"
    ],
    "contract": false,
-   "first_seen": "2026-11-28T10:22+00:00",
+   "first_seen": "2026-11-28T18:54+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -108,7 +108,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-28T10:22+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -190,33 +190,6 @@
    "contract": false,
    "first_seen": "2026-11-22T11:17+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "berry-virtual-medvirtual-ai-virtual-ai-implementation-specialist-marketing-automation-crm-",
-   "title": "AI Implementation Specialist - Marketing Automation & CRM Integrations",
-   "company": "Berry Virtual | MedVirtual | AI Virtual",
-   "category": "Non-coding tech (high pay)",
-   "score": 96,
-   "location": "Remote, Colombia, Honduras, India, Mexico, Philippines",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-implementation-specialist-marketing-automation-crm-integrations?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "api"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-28T10:22+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -355,6 +328,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "pinterest-solutions-engineer-ads-product-innovation",
+   "title": "Solutions Engineer - Ads Product & Innovation",
+   "company": "Pinterest",
+   "category": "Non-coding tech (high pay)",
+   "score": 93,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-ads-product-innovation",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "api",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-28T18:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-customer-success-engineer-india",
    "title": "Customer Success Engineer, India",
    "company": "GitLab",
@@ -430,6 +430,33 @@
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "akamai-technologies-software-engineer",
+   "title": "Software Engineer",
+   "company": "Akamai Technologies",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-7292178543?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "sql",
+    "python",
+    "docker"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-28T18:54+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -719,6 +746,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "berry-virtual-medvirtual-ai-virtual-ai-researcher-implementation-coordinator",
+   "title": "AI Researcher & Implementation Coordinator",
+   "company": "Berry Virtual | MedVirtual | AI Virtual",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, Argentina, Colombia, India, Mexico, Philippines",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-researcher-implementation-coordinator?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "testing",
+    "support",
+    "communication",
+    "onboarding",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-28T18:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "volga-partners-ai-ml-engineer-production-ai-llm-systems-india",
    "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
    "company": "Volga Partners",
@@ -823,6 +876,58 @@
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "airbnb-software-engineer-payments",
+   "title": "Software Engineer, Payments",
+   "company": "Airbnb",
+   "category": "AI-assisted developer (full stack)",
+   "score": 85,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "sql",
+    "python",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-28T18:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "supportyourapp-fluent-english-technical-support-consultant-vpn-networking",
+   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
+   "company": "SupportYourApp",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/supportyourapp/jobs/fluent-english-technical-support-consultant-vpn-networking-1088189940?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "customer",
+    "support",
+    "english",
+    "saas",
+    "remote",
+    "community"
+   ],
+   "contract": true,
+   "first_seen": "2026-11-28T18:54+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -961,29 +1066,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "berry-virtual-medvirtual-ai-virtual-ai-implementation-specialist",
-   "title": "AI Implementation Specialist",
-   "company": "Berry Virtual | MedVirtual | AI Virtual",
-   "category": "Non-coding tech (high pay)",
-   "score": 78,
-   "location": "Remote, Colombia, Honduras, India, Mexico, Philippines",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-implementation-specialist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "prompt",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-28T10:22+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "elation-health-sales-engineer-billing",
    "title": "Sales Engineer - Billing",
    "company": "Elation Health",
@@ -1031,32 +1113,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "karat-software-engineer-interviewer",
-   "title": "Software Engineer Interviewer",
-   "company": "Karat",
-   "category": "AI-assisted developer (full stack)",
-   "score": 74,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-06",
-   "matched_skills": [
-    "evaluation",
-    "communication",
-    "english",
-    "product",
-    "onboarding",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-06T20:52+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
