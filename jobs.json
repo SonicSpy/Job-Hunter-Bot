@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T00:35+00:00",
- "count": 45,
- "new_this_run": 1,
+ "updated": "2026-11-29T08:42+00:00",
+ "count": 46,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "snowflake-forward-deployed-engineer-frontier-engineering",
@@ -82,6 +82,60 @@
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "micro1-forward-deployed-engineer",
+   "title": "Forward Deployed Engineer",
+   "company": "micro1",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "USD 150000-250000 / year",
+   "url": "https://himalayas.app/companies/micro1/jobs/forward-deployed-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-29T08:42+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "canonical-cloud-support-engineer",
+   "title": "Cloud Support Engineer",
+   "company": "Canonical",
+   "category": "Non-coding tech (high pay)",
+   "score": 100,
+   "location": "Remote, Anywhere",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
+   "source": "Jobicy (find company link before applying)",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "product",
+    "analysis",
+    "docker"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-29T08:42+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -433,33 +487,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "akamai-technologies-software-engineer",
-   "title": "Software Engineer",
-   "company": "Akamai Technologies",
-   "category": "AI-assisted developer (full stack)",
-   "score": 91,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-7292178543?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "sql",
-    "python",
-    "docker"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-28T18:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "vercel-customer-support-engineer",
    "title": "Customer Support Engineer",
    "company": "Vercel",
@@ -568,29 +595,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "databricks-industry-executive-intel-community-ai-transformation",
-   "title": "Industry Executive, Intel Community (AI Transformation)",
-   "company": "Databricks",
-   "category": "Gaming",
-   "score": 89,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-industry-executive-intel-community-ai-transformation",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-25",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-25T12:48+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "zscaler-commercial-sales-engineer-east",
    "title": "Commercial Sales Engineer - East",
    "company": "Zscaler",
@@ -613,6 +617,33 @@
    "contract": false,
    "first_seen": "2026-11-27T18:56+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "mercury-revenue-strategy-associate-ai-solutions-consulting",
+   "title": "Revenue Strategy Associate - AI Solutions Consulting",
+   "company": "Mercury",
+   "category": "Trainee / graduate program",
+   "score": 89,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "customer",
+    "communication",
+    "product",
+    "analysis",
+    "saas",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-29T08:42+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -663,33 +694,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-27T08:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "smartsheet-software-engineer-ii-full-stack-remote-eligible",
-   "title": "Software Engineer II - Full Stack (Remote Eligible)",
-   "company": "Smartsheet",
-   "category": "AI-assisted developer (full stack)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-21",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "saas",
-    "remote",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-21T09:45+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -853,6 +857,29 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "databricks-industry-executive-intel-community-ai-transformation",
+   "title": "Industry Executive, Intel Community (AI Transformation)",
+   "company": "Databricks",
+   "category": "Gaming",
+   "score": 85,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-industry-executive-intel-community-ai-transformation",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-25",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-25T12:48+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "airbnb-software-engineer-payments",
    "title": "Software Engineer, Payments",
    "company": "Airbnb",
@@ -875,31 +902,6 @@
     "community"
    ],
    "contract": false,
-   "first_seen": "2026-11-28T18:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "supportyourapp-fluent-english-technical-support-consultant-vpn-networking",
-   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
-   "company": "SupportYourApp",
-   "category": "Non-coding tech (high pay)",
-   "score": 84,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/supportyourapp/jobs/fluent-english-technical-support-consultant-vpn-networking-1088189940?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "customer",
-    "support",
-    "english",
-    "saas",
-    "remote",
-    "community"
-   ],
-   "contract": true,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
@@ -928,6 +930,33 @@
    ],
    "contract": false,
    "first_seen": "2026-11-19T21:29+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "smartsheet-software-engineer-ii-full-stack-remote-eligible",
+   "title": "Software Engineer II - Full Stack (Remote Eligible)",
+   "company": "Smartsheet",
+   "category": "AI-assisted developer (full stack)",
+   "score": 83,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-21",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "support",
+    "product",
+    "saas",
+    "remote",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-21T09:45+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1108,7 +1137,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-29T00:35+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
