@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T18:54+00:00",
- "count": 46,
- "new_this_run": 6,
+ "updated": "2026-11-29T00:35+00:00",
+ "count": 45,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "snowflake-forward-deployed-engineer-frontier-engineering",
@@ -81,7 +81,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -351,7 +351,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -456,7 +456,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -746,32 +746,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "berry-virtual-medvirtual-ai-virtual-ai-researcher-implementation-coordinator",
-   "title": "AI Researcher & Implementation Coordinator",
-   "company": "Berry Virtual | MedVirtual | AI Virtual",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Argentina, Colombia, India, Mexico, Philippines",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-researcher-implementation-coordinator?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "testing",
-    "support",
-    "communication",
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-28T18:54+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "volga-partners-ai-ml-engineer-production-ai-llm-systems-india",
    "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
    "company": "Volga Partners",
@@ -902,7 +876,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -927,7 +901,7 @@
    ],
    "contract": true,
    "first_seen": "2026-11-28T18:54+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1117,49 +1091,25 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "opentrain-ai-full-stack-engineer",
-   "title": "Full-Stack Engineer",
-   "company": "OpenTrain AI",
-   "category": "AI-assisted developer (full stack)",
-   "score": 71,
-   "location": "Remote, Anywhere in the World",
+   "id": "mati-carbon-accounts-associate",
+   "title": "Accounts Associate",
+   "company": "Mati Carbon",
+   "category": "Trainee / graduate program",
+   "score": 74,
+   "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-06",
+   "url": "https://himalayas.app/companies/mati-carbon/jobs/accounts-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-28",
    "matched_skills": [
-    "evaluation",
-    "ai",
-    "english",
-    "product",
-    "api",
-    "remote"
+    "support",
+    "player"
    ],
    "contract": false,
-   "first_seen": "2026-11-06T20:52+00:00",
-   "new": false,
+   "first_seen": "2026-11-29T00:35+00:00",
+   "new": true,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "servicenow-technical-support-engineer-moveworks",
-   "title": "Technical Support Engineer - Moveworks",
-   "company": "ServiceNow",
-   "category": "Non-coding tech (high pay)",
-   "score": 71,
-   "location": "Bangalore, in",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162831529",
-   "source": "Company careers (SmartRecruiters)",
-   "posted": "2026-11-20",
-   "matched_skills": [
-    "support"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-21T01:29+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "elastic-associate-marketing-technology",
@@ -1199,6 +1149,26 @@
    ],
    "contract": false,
    "first_seen": "2026-11-16T20:26+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "servicenow-technical-support-engineer-moveworks",
+   "title": "Technical Support Engineer - Moveworks",
+   "company": "ServiceNow",
+   "category": "Non-coding tech (high pay)",
+   "score": 67,
+   "location": "Bangalore, in",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.smartrecruiters.com/servicenow/744000162831529",
+   "source": "Company careers (SmartRecruiters)",
+   "posted": "2026-11-20",
+   "matched_skills": [
+    "support"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-21T01:29+00:00",
    "new": false,
    "verified": "Live on company careers page"
   }

@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-11-28T18:54+00:00 · raw jobs read: 13181 · matches: 46 · closed or ghost jobs removed: 0
+Last run 2026-11-29T00:35+00:00 · raw jobs read: 13194 · matches: 45 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 240
@@ -8,7 +8,7 @@ Last run 2026-11-28T18:54+00:00 · raw jobs read: 13181 · matches: 46 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1153
+- weworkremotely: 1160
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -62,7 +62,7 @@ Last run 2026-11-28T18:54+00:00 · raw jobs read: 13181 · matches: 46 · closed
 | Coursera | greenhouse | 34 | ok |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 888 | ok |
+| Databricks | greenhouse | 889 | ok |
 | Deel | ashby | 0 | ok |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 30 | ok |
@@ -73,7 +73,7 @@ Last run 2026-11-28T18:54+00:00 · raw jobs read: 13181 · matches: 46 · closed
 | Dukaan | not found | 0 | add careers link manually if needed |
 | Duolingo | greenhouse | 54 | ok |
 | EA | not found | 0 | add careers link manually if needed |
-| Elastic | greenhouse | 371 | ok |
+| Elastic | greenhouse | 376 | ok |
 | Electronic Arts | not found | 0 | add careers link manually if needed |
 | Embracer | not found | 0 | add careers link manually if needed |
 | Epic Games | greenhouse | 138 | ok |
@@ -328,4 +328,4 @@ Last run 2026-11-28T18:54+00:00 · raw jobs read: 13181 · matches: 46 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 6
+Telegram: sent 1
