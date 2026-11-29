@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-11-29T08:42+00:00 · raw jobs read: 13237 · matches: 46 · closed or ghost jobs removed: 0
+Last run 2026-11-29T17:47+00:00 · raw jobs read: 13259 · matches: 44 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 240
@@ -8,7 +8,7 @@ Last run 2026-11-29T08:42+00:00 · raw jobs read: 13237 · matches: 46 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1203
+- weworkremotely: 1217
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -204,7 +204,7 @@ Last run 2026-11-29T08:42+00:00 · raw jobs read: 13237 · matches: 46 · closed
 | Octro | not found | 0 | add careers link manually if needed |
 | Okta | greenhouse | 360 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 876 | ok |
+| OpenAI | ashby | 877 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
@@ -240,7 +240,7 @@ Last run 2026-11-29T08:42+00:00 · raw jobs read: 13237 · matches: 46 · closed
 | Rollic | not found | 0 | add careers link manually if needed |
 | Rooter | not found | 0 | add careers link manually if needed |
 | Rovio | not found | 0 | add careers link manually if needed |
-| Rubrik | greenhouse | 231 | ok |
+| Rubrik | greenhouse | 238 | ok |
 | Salesforce | not found | 0 | add careers link manually if needed |
 | Sarvam | ashby | 35 | ok |
 | Sauce Labs | greenhouse | 11 | ok |
@@ -328,4 +328,4 @@ Last run 2026-11-29T08:42+00:00 · raw jobs read: 13237 · matches: 46 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 3
+Telegram: sent 1

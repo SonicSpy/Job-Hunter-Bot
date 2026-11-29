@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T08:42+00:00",
- "count": 46,
- "new_this_run": 3,
+ "updated": "2026-11-29T17:47+00:00",
+ "count": 44,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "snowflake-forward-deployed-engineer-frontier-engineering",
@@ -82,60 +82,6 @@
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "micro1-forward-deployed-engineer",
-   "title": "Forward Deployed Engineer",
-   "company": "micro1",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "USD 150000-250000 / year",
-   "url": "https://himalayas.app/companies/micro1/jobs/forward-deployed-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-29",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-29T08:42+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "canonical-cloud-support-engineer",
-   "title": "Cloud Support Engineer",
-   "company": "Canonical",
-   "category": "Non-coding tech (high pay)",
-   "score": 100,
-   "location": "Remote, Anywhere",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
-   "source": "Jobicy (find company link before applying)",
-   "posted": "2026-11-29",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "product",
-    "analysis",
-    "docker"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-29T08:42+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -409,6 +355,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "webengage-software-engineer-frontend",
+   "title": "Software Engineer- Frontend",
+   "company": "WebEngage",
+   "category": "AI-assisted developer (full stack)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "communication",
+    "product",
+    "saas",
+    "react",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-29T17:47+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-customer-success-engineer-india",
    "title": "Customer Success Engineer, India",
    "company": "GitLab",
@@ -643,7 +615,7 @@
    ],
    "contract": false,
    "first_seen": "2026-11-29T08:42+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1116,27 +1088,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "mati-carbon-accounts-associate",
-   "title": "Accounts Associate",
-   "company": "Mati Carbon",
-   "category": "Trainee / graduate program",
-   "score": 74,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/mati-carbon/jobs/accounts-associate?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "support",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-29T00:35+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
