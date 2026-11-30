@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T17:47+00:00",
- "count": 44,
- "new_this_run": 1,
+ "updated": "2026-11-30T00:08+00:00",
+ "count": 48,
+ "new_this_run": 5,
  "jobs": [
   {
    "id": "snowflake-forward-deployed-engineer-frontier-engineering",
@@ -82,6 +82,33 @@
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "canonical-ubuntu-linux-kernel-test-engineer",
+   "title": "Ubuntu Linux Kernel Test Engineer",
+   "company": "Canonical",
+   "category": "QA / testing",
+   "score": 100,
+   "location": "Remote, American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/canonical/jobs/ubuntu-linux-kernel-test-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "support",
+    "communication",
+    "english",
+    "analysis",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-30T00:08+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -189,60 +216,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-22T11:17+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "samsara-associate-sales-engineer-se-desk-northeast",
-   "title": "Associate Sales Engineer, SE Desk - Northeast",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 95,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-northeast",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-25",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-25T22:29+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "samsara-associate-sales-engineer-se-desk-mid-west",
-   "title": "Associate Sales Engineer, SE Desk - Mid West",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 95,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-mid-west",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-25",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-25T22:29+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -355,32 +328,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "webengage-software-engineer-frontend",
-   "title": "Software Engineer- Frontend",
-   "company": "WebEngage",
-   "category": "AI-assisted developer (full stack)",
-   "score": 93,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-29",
-   "matched_skills": [
-    "testing",
-    "customer",
-    "communication",
-    "product",
-    "saas",
-    "react",
-    "javascript"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-29T17:47+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "gitlab-customer-success-engineer-india",
    "title": "Customer Success Engineer, India",
    "company": "GitLab",
@@ -456,6 +403,87 @@
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "samsara-associate-sales-engineer-se-desk-northeast",
+   "title": "Associate Sales Engineer, SE Desk - Northeast",
+   "company": "Samsara",
+   "category": "Non-coding tech (high pay)",
+   "score": 91,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-northeast",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-25",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "customer",
+    "support",
+    "product",
+    "api",
+    "remote",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-25T22:29+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "samsara-associate-sales-engineer-se-desk-mid-west",
+   "title": "Associate Sales Engineer, SE Desk - Mid West",
+   "company": "Samsara",
+   "category": "Non-coding tech (high pay)",
+   "score": 91,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-mid-west",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-25",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "customer",
+    "support",
+    "product",
+    "api",
+    "remote",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-25T22:29+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "rackspace-us-inc-software-developer-iv-in",
+   "title": "Software Developer IV-IN",
+   "company": "Rackspace US, Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/rackspace-us-inc/jobs/software-developer-iv-in?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "customer",
+    "communication",
+    "product",
+    "analysis",
+    "python",
+    "bug"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-30T00:08+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -667,6 +695,33 @@
    "contract": false,
    "first_seen": "2026-11-27T08:24+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "team-pumpkin-full-stack-developer",
+   "title": "Full Stack Developer",
+   "company": "Team Pumpkin",
+   "category": "AI-assisted developer (full stack)",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/team-pumpkin/jobs/full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "jira",
+    "node",
+    "full stack",
+    "bugs"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-30T00:08+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1014,6 +1069,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "transaction-network-services-application-support-engineer-ii",
+   "title": "Application Support Engineer II",
+   "company": "Transaction Network Services",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/transaction-network-services/jobs/application-support-engineer-ii?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-30T00:08+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "mercury-customer-support-specialist-risk",
    "title": "Customer Support Specialist - Risk",
    "company": "Mercury",
@@ -1131,6 +1210,27 @@
    "first_seen": "2026-11-16T20:26+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "csb-bank-limited-team-member-offsite-audit-concurrent-audit-qa-mumbai",
+   "title": "Team Member - Offsite Audit, Concurrent Audit & QA| Mumbai",
+   "company": "CSB Bank Limited",
+   "category": "QA / testing",
+   "score": 68,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/csb-bank-limited/jobs/team-member-offsite-audit-concurrent-audit-qa-mumbai?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "quality",
+    "support"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-30T00:08+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "servicenow-technical-support-engineer-moveworks",
