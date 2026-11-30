@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T08:13+00:00",
- "count": 46,
- "new_this_run": 4,
+ "updated": "2026-11-30T21:25+00:00",
+ "count": 43,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -617,15 +617,15 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rise-data-labs-professional-services-ai-training-specialist-task-creation-model-evaluation",
-   "title": "Professional Services AI Training Specialist — Task Creation & Model Evaluation",
+   "id": "rise-data-labs-remote-image-annotation-specialist-flexible-hours",
+   "title": "Remote Image Annotation Specialist (Flexible Hours)",
    "company": "Rise Data Labs",
    "category": "AI evaluation / AI trainer",
    "score": 88,
    "location": "Remote, Worldwide",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/professional-services-ai-training-specialist-task-creation-model-evaluation?utm_source=api",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/remote-image-annotation-specialist-flexible-hours?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-11-30",
    "matched_skills": [
@@ -633,38 +633,13 @@
     "ai",
     "quality",
     "support",
-    "product",
-    "analysis",
-    "annotation"
+    "communication",
+    "annotation",
+    "remote"
    ],
    "contract": true,
-   "first_seen": "2026-11-30T08:13+00:00",
+   "first_seen": "2026-11-30T21:25+00:00",
    "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "everpure-account-executive-federal-intelligence-community",
-   "title": "Account Executive, Federal (Intelligence Community)",
-   "company": "Everpure",
-   "category": "Gaming",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-26",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-26T23:50+00:00",
-   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -718,33 +693,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-18T13:08+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "samsara-ai-engineer-customer-success",
-   "title": "AI Engineer, Customer Success",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 86,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-22",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "prompt",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-22T19:34+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -826,27 +774,27 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rise-data-labs-ai-training-specialist-data-annotation-expert",
-   "title": "AI Training Specialist - Data Annotation Expert",
+   "id": "rise-data-labs-manufacturing-ai-training-specialist-task-creation-model-evaluation-contrac",
+   "title": "Manufacturing AI Training Specialist — Task Creation & Model Evaluation (Contrac",
    "company": "Rise Data Labs",
    "category": "AI evaluation / AI trainer",
    "score": 85,
    "location": "Remote, Worldwide",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-data-annotation-expert?utm_source=api",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/manufacturing-ai-training-specialist-task-creation-model-evaluation-contrac?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-11-30",
    "matched_skills": [
+    "evaluation",
     "ai",
     "quality",
-    "communication",
-    "annotation",
-    "python",
-    "remote"
+    "support",
+    "product",
+    "annotation"
    ],
    "contract": true,
-   "first_seen": "2026-11-30T08:13+00:00",
+   "first_seen": "2026-11-30T21:25+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -932,29 +880,27 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "driversnote-customer-support-specialist-30-hrs",
-   "title": "Customer Support Specialist, 30 hrs",
-   "company": "Driversnote",
-   "category": "Non-coding tech (high pay)",
-   "score": 82,
+   "id": "everpure-account-executive-federal-intelligence-community",
+   "title": "Account Executive, Federal (Intelligence Community)",
+   "company": "Everpure",
+   "category": "Gaming",
+   "score": 83,
    "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/driversnote-customer-support-specialist-30-hrs",
+   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community",
    "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-19",
+   "posted": "2026-11-26",
    "matched_skills": [
     "ai",
     "customer",
     "support",
-    "english",
-    "product",
-    "saas",
+    "communication",
     "remote",
-    "stripe"
+    "community"
    ],
    "contract": false,
-   "first_seen": "2026-11-19T12:59+00:00",
+   "first_seen": "2026-11-26T23:50+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -985,27 +931,30 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rise-data-labs-computer-vision-annotation-expert",
-   "title": "Computer Vision Annotation Expert",
-   "company": "Rise Data Labs",
-   "category": "AI evaluation / AI trainer",
+   "id": "samsara-ai-engineer-customer-success",
+   "title": "AI Engineer, Customer Success",
+   "company": "Samsara",
+   "category": "Non-coding tech (high pay)",
    "score": 82,
-   "location": "Remote, Worldwide",
+   "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/computer-vision-annotation-expert?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-30",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-22",
    "matched_skills": [
+    "evaluation",
     "ai",
-    "quality",
-    "annotation",
-    "dataset",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "prompt",
     "python"
    ],
-   "contract": true,
-   "first_seen": "2026-11-30T08:13+00:00",
-   "new": true,
+   "contract": false,
+   "first_seen": "2026-11-22T19:34+00:00",
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1060,30 +1009,6 @@
    "contract": false,
    "first_seen": "2026-11-20T11:33+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "rise-data-labs-ai-training-implementation-specialist",
-   "title": "AI Training Implementation Specialist",
-   "company": "Rise Data Labs",
-   "category": "Non-coding tech (high pay)",
-   "score": 78,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-11-30",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "annotation",
-    "python",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2026-11-30T08:13+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {

@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 30 Nov 2026, 08:13 UTC · 46 open matches
+Updated 30 Nov 2026, 21:25 UTC · 43 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -27,24 +27,21 @@ Updated 30 Nov 2026, 08:13 UTC · 46 open matches
 | 88 | [Outbound Patient Enrollment Specialist (New College Graduate)](https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate) | Cadence Health | Remote | Remote, Anywhere in the World | Not listed | 2026-11-24 |
 | 88 | [Software Engineer I - Backend](https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend) | Abnormal | Remote | Remote, Asia Only | Not listed | 2026-11-26 |
 | 88 | [Associate Product Sales Account Executive](https://weworkremotely.com/remote-jobs/zscaler-associate-product-sales-account-executive) | Zscaler | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
-| 88 | [Professional Services AI Training Specialist — Task Creation & Model Evaluation](https://himalayas.app/companies/rise-data-labs/jobs/professional-services-ai-training-specialist-task-creation-model-evaluation?utm_source=api) 🆕 | Rise Data Labs | Remote | Remote, Worldwide | Not listed | 2026-11-30 |
-| 87 | [Account Executive, Federal (Intelligence Community)](https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-11-26 |
+| 88 | [Remote Image Annotation Specialist (Flexible Hours)](https://himalayas.app/companies/rise-data-labs/jobs/remote-image-annotation-specialist-flexible-hours?utm_source=api) 🆕 | Rise Data Labs | Remote | Remote, Worldwide | Not listed | 2026-11-30 |
 | 87 | [Developer Relations Engineer](https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer-1) | Tailscale | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
 | 86 | [AI/ML Engineer - Production AI & LLM Systems (India)](https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india) | Volga Partners | Remote | Remote, Asia Only | Not listed | 2026-11-18 |
-| 86 | [AI Engineer, Customer Success](https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-11-22 |
 | 85 | [Sales Solutions Engineer](https://weworkremotely.com/remote-jobs/jumio-sales-solutions-engineer) | Jumio | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
 | 85 | [Industry Executive, Intel Community (AI Transformation)](https://weworkremotely.com/remote-jobs/databricks-industry-executive-intel-community-ai-transformation) | Databricks | Remote | Remote, Anywhere in the World | Not listed | 2026-11-25 |
 | 85 | [Software Engineer, Payments](https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments) | Airbnb | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
-| 85 | [AI Training Specialist - Data Annotation Expert](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-data-annotation-expert?utm_source=api) 🆕 | Rise Data Labs | Remote | Remote, Worldwide | Not listed | 2026-11-30 |
+| 85 | [Manufacturing AI Training Specialist — Task Creation & Model Evaluation (Contrac](https://himalayas.app/companies/rise-data-labs/jobs/manufacturing-ai-training-specialist-task-creation-model-evaluation-contrac?utm_source=api) 🆕 | Rise Data Labs | Remote | Remote, Worldwide | Not listed | 2026-11-30 |
 | 83 | [Forward Deployed Engineer](https://weworkremotely.com/remote-jobs/fin-forward-deployed-engineer) | Fin | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
 | 83 | [Software Engineer II - Full Stack (Remote Eligible)](https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-11-21 |
 | 83 | [Solutions Engineer](https://weworkremotely.com/remote-jobs/postscript-solutions-engineer) | Postscript | Remote | Remote, Anywhere in the World | Not listed | 2026-11-24 |
-| 82 | [Customer Support Specialist, 30 hrs](https://weworkremotely.com/remote-jobs/driversnote-customer-support-specialist-30-hrs) | Driversnote | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
+| 83 | [Account Executive, Federal (Intelligence Community)](https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-11-26 |
 | 82 | [Applied AI Value Consultant](https://weworkremotely.com/remote-jobs/celonis-applied-ai-value-consultant) | Celonis | Remote | Remote, Anywhere in the World | Not listed | 2026-11-22 |
-| 82 | [Computer Vision Annotation Expert](https://himalayas.app/companies/rise-data-labs/jobs/computer-vision-annotation-expert?utm_source=api) 🆕 | Rise Data Labs | Remote | Remote, Worldwide | Not listed | 2026-11-30 |
+| 82 | [AI Engineer, Customer Success](https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-11-22 |
 | 81 | [Performance Test Engineer](https://weworkremotely.com/remote-jobs/veracode-performance-test-engineer) | Veracode | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
 | 79 | [Customer Support Specialist - Risk](https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-11-20 |
-| 78 | [AI Training Implementation Specialist](https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist?utm_source=api) 🆕 | Rise Data Labs | Remote | Remote, Worldwide | Not listed | 2026-11-30 |
 | 77 | [Customer Success Executive (APAC & Middle East)](https://weworkremotely.com/remote-jobs/alliants-limited-customer-success-executive-apac-middle-east) | Alliants Limited | Remote | Remote, Asia Only | Not listed | 2026-11-23 |
 | 73 | [Sales Engineer - Billing](https://weworkremotely.com/remote-jobs/elation-health-sales-engineer-billing) | Elation Health | Remote | Remote, Anywhere in the World | Not listed | 2026-11-22 |
 | 69 | [Associate, Marketing Technology](https://jobs.elastic.co/jobs?gh_jid=8337068&gh_jid=8337068) | Elastic | On-site | Bangalore, India | Not listed | 2026-11-11 |
