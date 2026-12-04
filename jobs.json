@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T07:53+00:00",
- "count": 58,
- "new_this_run": 9,
+ "updated": "2026-12-04T16:58+00:00",
+ "count": 53,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -66,18 +66,18 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "matched_skills": [
+    "evaluation",
     "ai",
     "quality",
     "customer",
     "support",
     "communication",
     "product",
-    "sql",
-    "python"
+    "api"
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
@@ -137,114 +137,6 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "bjak-applied-ai-engineer-ai-finance-agent",
-   "title": "Applied AI Engineer - AI Finance Agent",
-   "company": "Bjak",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "communication",
-    "english"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "sailpoint-salesforce-and-ai-developer",
-   "title": "Salesforce and AI Developer",
-   "company": "SailPoint",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sailpoint/jobs/salesforce-and-ai-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "quality",
-    "support",
-    "product",
-    "api",
-    "postman",
-    "prompt"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "bjak-applied-ai-engineer",
-   "title": "Applied AI Engineer",
-   "company": "Bjak",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-7997581479?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "communication",
-    "english"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "bjak-android-software-engineer-ai-finance-agent",
-   "title": "Android Software Engineer - AI Finance Agent",
-   "company": "Bjak",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bjak/jobs/android-software-engineer-ai-finance-agent-4310590505?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "communication",
-    "english",
-    "product",
-    "sql",
-    "github"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "supabase-software-engineer-pipelines",
@@ -377,7 +269,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -406,33 +298,6 @@
    "first_seen": "2026-11-17T13:20+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "bjak-full-stack-engineer",
-   "title": "Full Stack Engineer",
-   "company": "Bjak",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bjak/jobs/full-stack-engineer-945107784?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "product",
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "euler-support-engineer",
@@ -647,32 +512,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "meowtel-community-specialist-support-social-media-remote",
-   "title": "Community Specialist (Support & Social Media) - Remote",
-   "company": "Meowtel",
-   "category": "Gaming",
-   "score": 90,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cribl-customer-success-engineer-west",
    "title": "Customer Success Engineer, West",
    "company": "Cribl",
@@ -878,7 +717,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -909,32 +748,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "clera-sales-development-associate",
-   "title": "Sales Development Associate",
-   "company": "Clera",
-   "category": "Trainee / graduate program",
-   "score": 86,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "USD 60000-80000 / year",
-   "url": "https://himalayas.app/companies/clera/jobs/sales-development-associate-5987893139?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "evaluation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "tebra-associate-risk-operations-analyst",
    "title": "Associate Risk Operations Analyst",
    "company": "Tebra",
@@ -957,7 +770,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1276,6 +1089,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "lifelancer-system-analysis-associate-iii-hr-data-mgmt",
+   "title": "System Analysis Associate III - HR Data Mgmt",
+   "company": "Lifelancer",
+   "category": "Trainee / graduate program",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/lifelancer/jobs/system-analysis-associate-iii-hr-data-mgmt?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "analysis",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T16:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "celonis-applied-ai-value-consultant",
    "title": "Applied AI Value Consultant",
    "company": "Celonis",
@@ -1398,6 +1235,29 @@
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "coditas-solutions-llp-wfm-associate",
+   "title": "WFM  - Associate",
+   "company": "Coditas Solutions LLP",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/coditas-solutions-llp/jobs/wfm-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "support",
+    "communication",
+    "react",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T16:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-customer-support-specialist-risk",
