@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T16:58+00:00",
- "count": 53,
- "new_this_run": 2,
+ "updated": "2026-12-04T23:54+00:00",
+ "count": 60,
+ "new_this_run": 9,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -66,18 +66,18 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-04",
+   "posted": "2026-12-01",
    "matched_skills": [
-    "evaluation",
     "ai",
     "quality",
     "customer",
     "support",
     "communication",
     "product",
-    "api"
+    "sql",
+    "python"
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
@@ -137,6 +137,114 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "micro1-software-engineer-web-marketing",
+   "title": "Software Engineer, Web & Marketing",
+   "company": "micro1",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-web-marketing-4311641571?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "evaluation",
+    "llm",
+    "ai",
+    "testing",
+    "communication",
+    "product",
+    "remote",
+    "react"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "mercor-cricket-analyst-ai-evaluator",
+   "title": "Cricket Analyst - AI Evaluator",
+   "company": "Mercor",
+   "category": "AI evaluation / AI trainer",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/mercor/jobs/cricket-analyst-ai-evaluator?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "support",
+    "english",
+    "product",
+    "analysis",
+    "remote",
+    "player"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "turing-ml-engineer-llm-agentic-evaluations",
+   "title": "ML Engineer - LLM & Agentic Evaluations",
+   "company": "Turing",
+   "category": "AI evaluation / AI trainer",
+   "score": 100,
+   "location": "Remote, India, Pakistan, Turkey",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/turing/jobs/ml-engineer-llm-agentic-evaluations?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "evaluation",
+    "llm",
+    "ai",
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "dataset"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "reddit-front-end-software-engineer-consumer-engineering",
+   "title": "Front End Software Engineer, Consumer Engineering",
+   "company": "Reddit",
+   "category": "AI-assisted developer (full stack)",
+   "score": 99,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "testing",
+    "support",
+    "product",
+    "api",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "supabase-software-engineer-pipelines",
@@ -324,6 +432,32 @@
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "webengage-software-engineer-frontend",
+   "title": "Software Engineer- Frontend",
+   "company": "WebEngage",
+   "category": "AI-assisted developer (full stack)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "communication",
+    "product",
+    "saas",
+    "react",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -566,6 +700,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "meowtel-community-specialist-support-social-media-remote",
+   "title": "Community Specialist (Support & Social Media) - Remote",
+   "company": "Meowtel",
+   "category": "Gaming",
+   "score": 90,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "stripe-consumer-operations-associate",
    "title": "Consumer Operations Associate",
    "company": "Stripe",
@@ -612,6 +772,56 @@
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "affirm-customer-advocacy-associate-ii",
+   "title": "Customer Advocacy Associate II",
+   "company": "Affirm",
+   "category": "Trainee / graduate program",
+   "score": 89,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "quality",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "webengage-growth-associate-mar-tech",
+   "title": "Growth Associate, Mar-tech",
+   "company": "WebEngage",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech-500410564?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "customer",
+    "communication",
+    "product",
+    "steam"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1037,31 +1247,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "everpure-account-executive-federal-intelligence-community",
-   "title": "Account Executive, Federal (Intelligence Community)",
-   "company": "Everpure",
-   "category": "Gaming",
-   "score": 83,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-26",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-26T23:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "tailscale-developer-relations-engineer",
    "title": "Developer Relations Engineer",
    "company": "Tailscale",
@@ -1086,30 +1271,6 @@
    "contract": false,
    "first_seen": "2026-11-27T18:56+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "lifelancer-system-analysis-associate-iii-hr-data-mgmt",
-   "title": "System Analysis Associate III - HR Data Mgmt",
-   "company": "Lifelancer",
-   "category": "Trainee / graduate program",
-   "score": 83,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/lifelancer/jobs/system-analysis-associate-iii-hr-data-mgmt?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "analysis",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T16:58+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1216,6 +1377,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "openspecimen-krishagni-quality-analyst-business-analyst",
+   "title": "Quality analyst / Business analyst",
+   "company": "OpenSpecimen (Krishagni)",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/openspecimen-krishagni/jobs/quality-analyst-business-analyst?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "quality",
+    "test case",
+    "testing",
+    "english",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "meesho-trainee-recruitment-coordinator",
    "title": "Trainee - Recruitment Coordinator",
    "company": "Meesho",
@@ -1235,29 +1420,6 @@
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "coditas-solutions-llp-wfm-associate",
-   "title": "WFM  - Associate",
-   "company": "Coditas Solutions LLP",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/coditas-solutions-llp/jobs/wfm-associate?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "support",
-    "communication",
-    "react",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T16:58+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-customer-support-specialist-risk",
@@ -1310,6 +1472,31 @@
    ],
    "contract": false,
    "first_seen": "2026-11-24T17:39+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "everpure-account-executive-federal-intelligence-community",
+   "title": "Account Executive, Federal (Intelligence Community)",
+   "company": "Everpure",
+   "category": "Gaming",
+   "score": 79,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-26",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-26T23:50+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
