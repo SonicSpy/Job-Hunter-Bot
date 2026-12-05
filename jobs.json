@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T07:40+00:00",
- "count": 56,
- "new_this_run": 5,
+ "updated": "2026-12-05T17:10+00:00",
+ "count": 61,
+ "new_this_run": 9,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -66,18 +66,18 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "matched_skills": [
+    "evaluation",
     "ai",
     "quality",
     "customer",
     "support",
     "communication",
     "product",
-    "sql",
-    "python"
+    "api"
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
@@ -139,29 +139,29 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "turing-business-analyst-finance",
-   "title": "Business Analyst (Finance)",
-   "company": "Turing",
-   "category": "Non-coding tech (high pay)",
+   "id": "mactores-full-stack-product-engineer-agent-native",
+   "title": "Full Stack Product Engineer, Agent Native",
+   "company": "Mactores",
+   "category": "AI-assisted developer (full stack)",
    "score": 100,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/turing/jobs/business-analyst-finance?utm_source=api",
+   "url": "https://himalayas.app/companies/mactores/jobs/full-stack-product-engineer-agent-native?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-05",
    "matched_skills": [
-    "evaluation",
+    "llm",
     "ai",
     "quality",
+    "test case",
+    "testing",
+    "documentation",
     "customer",
-    "support",
-    "communication",
-    "english",
-    "analysis"
+    "product"
    ],
-   "contract": true,
-   "first_seen": "2026-12-05T07:40+00:00",
+   "contract": false,
+   "first_seen": "2026-12-05T17:10+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -327,57 +327,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "precision-aq-mlr-submission-support-associate-i",
-   "title": "MLR Submission Support Associate I",
-   "company": "Precision AQ",
-   "category": "Trainee / graduate program",
-   "score": 95,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/precision-aq/jobs/mlr-submission-support-associate-i?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "quality",
-    "test case",
-    "testing",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "annotation"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-05T07:40+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "handshake-linguistics-expert-india",
-   "title": "Linguistics Expert (India)",
-   "company": "Handshake",
-   "category": "Gaming",
-   "score": 95,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/handshake/jobs/linguistics-expert-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "analysis",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-05T07:40+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "hevo-data-technical-writer",
    "title": "Technical Writer",
    "company": "Hevo Data",
@@ -428,6 +377,32 @@
    ],
    "contract": false,
    "first_seen": "2026-12-05T07:40+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "startree-software-engineer-data",
+   "title": "Software Engineer, Data",
+   "company": "StarTree",
+   "category": "AI-assisted developer (full stack)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/startree/jobs/software-engineer-data?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "product",
+    "stripe"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-05T17:10+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -643,30 +618,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "stripe-consumer-operations-associate",
-   "title": "Consumer Operations Associate",
-   "company": "Stripe",
-   "category": "Trainee / graduate program",
-   "score": 89,
-   "location": "Bengaluru",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://stripe.com/jobs/search?gh_jid=8420283",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "stripe"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-01T10:51+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "gitlab-customer-success-engineer",
    "title": "Customer Success Engineer",
    "company": "GitLab",
@@ -716,32 +667,6 @@
    "contract": false,
    "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "labcorp-employee-relations-associate",
-   "title": "Employee Relations Associate",
-   "company": "Labcorp",
-   "category": "Trainee / graduate program",
-   "score": 89,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/labcorp/jobs/employee-relations-associate?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-05T07:40+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -875,6 +800,33 @@
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "vultr-software-engineer-developer-relations",
+   "title": "Software Engineer, Developer Relations",
+   "company": "Vultr",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, Asia",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "communication",
+    "docker",
+    "remote",
+    "next.js",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1062,6 +1014,30 @@
    "first_seen": "2026-11-29T08:42+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "stripe-consumer-operations-associate",
+   "title": "Consumer Operations Associate",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 85,
+   "location": "Bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8420283",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "stripe"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-01T10:51+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "cadence-health-outbound-patient-enrollment-specialist-new-college-graduate",
@@ -1394,6 +1370,133 @@
    "contract": false,
    "first_seen": "2026-11-26T23:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "welo-global-maps-personalization-relevance-rater-telugu-india",
+   "title": "Maps Personalization Relevance Rater - Telugu (India)",
+   "company": "Welo Global",
+   "category": "AI evaluation / AI trainer",
+   "score": 79,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-telugu-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "support",
+    "telugu",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "welo-global-maps-personalization-relevance-rater-tamil-india",
+   "title": "Maps Personalization Relevance Rater - Tamil (India)",
+   "company": "Welo Global",
+   "category": "AI evaluation / AI trainer",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-tamil-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "support",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "welo-global-maps-personalization-relevance-rater-kannada-india",
+   "title": "Maps Personalization Relevance Rater - Kannada (India)",
+   "company": "Welo Global",
+   "category": "AI evaluation / AI trainer",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-kannada-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "support",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "welo-global-maps-personalization-relevance-rater-bengali-india",
+   "title": "Maps Personalization Relevance Rater - Bengali (India)",
+   "company": "Welo Global",
+   "category": "AI evaluation / AI trainer",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-bengali-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "support",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "welo-global-maps-personalization-relevance-rater-marathi-india",
+   "title": "Maps Personalization Relevance Rater - Marathi (India)",
+   "company": "Welo Global",
+   "category": "AI evaluation / AI trainer",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-marathi-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "support",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "welo-global-maps-personalization-relevance-rater-gujarati-india",
+   "title": "Maps Personalization Relevance Rater - Gujarati(India)",
+   "company": "Welo Global",
+   "category": "AI evaluation / AI trainer",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-gujarati-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "support",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-05T17:10+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
