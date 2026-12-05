@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed or ghost jobs removed: 0
+Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 225
@@ -8,7 +8,7 @@ Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 37
-- weworkremotely: 1609
+- weworkremotely: 1650
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -22,7 +22,7 @@ Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed
 | Airtable | greenhouse | 9 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 668 | ok |
+| Anthropic | greenhouse | 667 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -128,7 +128,7 @@ Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed
 | InMobi | greenhouse | 64 | ok |
 | InVideo | not found | 0 | add careers link manually if needed |
 | Innovaccer | not found | 0 | add careers link manually if needed |
-| Intercom | greenhouse | 127 | ok |
+| Intercom | greenhouse | 130 | ok |
 | Internshala | not found | 0 | add careers link manually if needed |
 | Intuit | not found | 0 | add careers link manually if needed |
 | Invisible Technologies | smartrecruiters | 10 | ok |
@@ -172,7 +172,7 @@ Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed
 | Mastercard | not found | 0 | add careers link manually if needed |
 | Mech Mocha | not found | 0 | add careers link manually if needed |
 | Meesho | lever | 60 | ok |
-| Mercor | ashby | 102 | ok |
+| Mercor | ashby | 103 | ok |
 | Mindtickle | lever | 17 | ok |
 | Miniclip | not found | 0 | add careers link manually if needed |
 | Miro | ashby | 13 | ok |
@@ -289,7 +289,7 @@ Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed
 | Toptal | lever | 24 | ok |
 | Treebo | not found | 0 | add careers link manually if needed |
 | Turing | greenhouse | 31 | ok |
-| Twilio | greenhouse | 102 | ok |
+| Twilio | greenhouse | 103 | ok |
 | Twitch | greenhouse | 53 | ok |
 | Uber | smartrecruiters | 0 | ok |
 | Ubisoft | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-05T17:10+00:00 · raw jobs read: 13403 · matches: 61 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 9
+Telegram: sent 3

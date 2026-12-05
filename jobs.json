@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T17:10+00:00",
- "count": 61,
- "new_this_run": 9,
+ "updated": "2026-12-05T23:14+00:00",
+ "count": 57,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -139,33 +139,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "mactores-full-stack-product-engineer-agent-native",
-   "title": "Full Stack Product Engineer, Agent Native",
-   "company": "Mactores",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/mactores/jobs/full-stack-product-engineer-agent-native?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "quality",
-    "test case",
-    "testing",
-    "documentation",
-    "customer",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "reddit-front-end-software-engineer-consumer-engineering",
    "title": "Front End Software Engineer, Consumer Engineering",
    "company": "Reddit",
@@ -191,33 +164,6 @@
    "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "supabase-software-engineer-pipelines",
-   "title": "Software Engineer - Pipelines",
-   "company": "Supabase",
-   "category": "AI-assisted developer (full stack)",
-   "score": 98,
-   "location": "Remote, Global",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
-   "source": "Company careers (Ashby)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "remote",
-    "supabase",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "reddit-full-stack-software-engineer-signals",
@@ -354,6 +300,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "supabase-software-engineer-pipelines",
+   "title": "Software Engineer - Pipelines",
+   "company": "Supabase",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, Global",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+   "source": "Company careers (Ashby)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "remote",
+    "supabase",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "carrot-it-support-specialist",
    "title": "IT Support Specialist",
    "company": "Carrot",
@@ -403,7 +376,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -511,33 +484,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "tailscale-forward-deployed-engineer",
-   "title": "Forward Deployed Engineer",
-   "company": "Tailscale",
-   "category": "AI-assisted developer (full stack)",
-   "score": 91,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "vercel-customer-support-engineer",
    "title": "Customer Support Engineer",
    "company": "Vercel",
@@ -592,32 +538,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "meowtel-community-specialist-support-social-media-remote",
-   "title": "Community Specialist (Support & Social Media) - Remote",
-   "company": "Meowtel",
-   "category": "Gaming",
-   "score": 90,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "gitlab-customer-success-engineer",
    "title": "Customer Success Engineer",
    "company": "GitLab",
@@ -667,6 +587,31 @@
    "contract": false,
    "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "thehivecareers-ai-trainer-banking-sector-employee-enablement",
+   "title": "AI Trainer  Banking Sector (Employee Enablement)",
+   "company": "TheHiveCareers",
+   "category": "AI evaluation / AI trainer",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/thehivecareers/jobs/ai-trainer-banking-sector-employee-enablement-6074041169?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "prompt"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-05T23:14+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -751,6 +696,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "tailscale-forward-deployed-engineer",
+   "title": "Forward Deployed Engineer",
+   "company": "Tailscale",
+   "category": "AI-assisted developer (full stack)",
+   "score": 87,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "saas",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "carrot-software-engineer",
    "title": "Software Engineer",
    "company": "Carrot",
@@ -826,7 +798,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -879,6 +851,32 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "meowtel-community-specialist-support-social-media-remote",
+   "title": "Community Specialist (Support & Social Media) - Remote",
+   "company": "Meowtel",
+   "category": "Gaming",
+   "score": 86,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -960,31 +958,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "zscaler-commercial-sales-engineer-east",
-   "title": "Commercial Sales Engineer - East",
-   "company": "Zscaler",
-   "category": "Non-coding tech (high pay)",
-   "score": 85,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-27",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-27T18:56+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1119,33 +1092,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "tailscale-developer-relations-engineer",
-   "title": "Developer Relations Engineer",
-   "company": "Tailscale",
-   "category": "Non-coding tech (high pay)",
-   "score": 83,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-27",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "github",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-27T18:56+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "celonis-applied-ai-value-consultant",
    "title": "Applied AI Value Consultant",
    "company": "Celonis",
@@ -1249,6 +1195,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "zscaler-commercial-sales-engineer-east",
+   "title": "Commercial Sales Engineer - East",
+   "company": "Zscaler",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-27",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "customer",
+    "support",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-27T18:56+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "zscaler-associate-product-sales-account-executive",
    "title": "Associate Product Sales Account Executive",
    "company": "Zscaler",
@@ -1292,6 +1263,30 @@
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "apparatus-ai-associate-data-scientist",
+   "title": "Associate Data Scientist",
+   "company": "Apparatus.ai",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-05",
+   "matched_skills": [
+    "ai",
+    "communication",
+    "analysis",
+    "dataset",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-05T23:14+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-customer-support-specialist-risk",
@@ -1373,129 +1368,51 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "welo-global-maps-personalization-relevance-rater-telugu-india",
-   "title": "Maps Personalization Relevance Rater - Telugu (India)",
-   "company": "Welo Global",
-   "category": "AI evaluation / AI trainer",
+   "id": "tailscale-developer-relations-engineer",
+   "title": "Developer Relations Engineer",
+   "company": "Tailscale",
+   "category": "Non-coding tech (high pay)",
    "score": 79,
-   "location": "Remote, India",
+   "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-telugu-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-27",
    "matched_skills": [
+    "ai",
     "support",
-    "telugu",
-    "onboarding"
+    "communication",
+    "product",
+    "api",
+    "github",
+    "remote",
+    "community"
    ],
-   "contract": true,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
+   "contract": false,
+   "first_seen": "2026-11-27T18:56+00:00",
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
-   "id": "welo-global-maps-personalization-relevance-rater-tamil-india",
-   "title": "Maps Personalization Relevance Rater - Tamil (India)",
-   "company": "Welo Global",
-   "category": "AI evaluation / AI trainer",
-   "score": 76,
+   "id": "thehivecareers-pre-sales-proposal-analyst-technical-projects",
+   "title": "Pre-Sales Proposal Analyst (Technical Projects)",
+   "company": "TheHiveCareers",
+   "category": "Non-coding tech (high pay)",
+   "score": 75,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-tamil-india?utm_source=api",
+   "url": "https://himalayas.app/companies/thehivecareers/jobs/pre-sales-proposal-analyst-technical-projects-8389527950?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-05",
    "matched_skills": [
+    "ai",
     "support",
-    "onboarding"
+    "remote"
    ],
    "contract": true,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "welo-global-maps-personalization-relevance-rater-kannada-india",
-   "title": "Maps Personalization Relevance Rater - Kannada (India)",
-   "company": "Welo Global",
-   "category": "AI evaluation / AI trainer",
-   "score": 76,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-kannada-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "support",
-    "onboarding"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "welo-global-maps-personalization-relevance-rater-bengali-india",
-   "title": "Maps Personalization Relevance Rater - Bengali (India)",
-   "company": "Welo Global",
-   "category": "AI evaluation / AI trainer",
-   "score": 76,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-bengali-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "support",
-    "onboarding"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "welo-global-maps-personalization-relevance-rater-marathi-india",
-   "title": "Maps Personalization Relevance Rater - Marathi (India)",
-   "company": "Welo Global",
-   "category": "AI evaluation / AI trainer",
-   "score": 76,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-marathi-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "support",
-    "onboarding"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "welo-global-maps-personalization-relevance-rater-gujarati-india",
-   "title": "Maps Personalization Relevance Rater - Gujarati(India)",
-   "company": "Welo Global",
-   "category": "AI evaluation / AI trainer",
-   "score": 76,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/welo-global/jobs/maps-personalization-relevance-rater-gujarati-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "support",
-    "onboarding"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-05T17:10+00:00",
+   "first_seen": "2026-12-05T23:14+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
