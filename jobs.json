@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T03:56+00:00",
- "count": 56,
- "new_this_run": 2,
+ "updated": "2026-12-06T13:25+00:00",
+ "count": 57,
+ "new_this_run": 5,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -85,33 +85,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "affirm-implementation-specialist-i",
-   "title": "Implementation Specialist I",
-   "company": "Affirm",
-   "category": "Non-coding tech (high pay)",
-   "score": 100,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "snowflake-forward-deployed-engineer-frontier-engineering",
    "title": "Forward Deployed Engineer, Frontier Engineering",
    "company": "Snowflake",
@@ -166,6 +139,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "affirm-implementation-specialist-i",
+   "title": "Implementation Specialist I",
+   "company": "Affirm",
+   "category": "Non-coding tech (high pay)",
+   "score": 97,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "saas"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "reddit-full-stack-software-engineer-signals",
    "title": "Full-Stack Software Engineer, Signals",
    "company": "Reddit",
@@ -193,30 +193,30 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "smartsheet-software-engineer-ii-ai-experience-remote-eligible",
-   "title": "Software Engineer II, AI Experience (Remote Eligible)",
-   "company": "Smartsheet",
-   "category": "AI-assisted developer (full stack)",
-   "score": 95,
-   "location": "Remote, Anywhere in the World",
+   "id": "hercules-technical-customer-support-engineer-apac",
+   "title": "Technical Customer Support Engineer, APAC",
+   "company": "Hercules",
+   "category": "Non-coding tech (high pay)",
+   "score": 96,
+   "location": "Remote, Australia, India",
    "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-28",
+   "salary": "USD 60000-125000 / year",
+   "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-apac-1470125393?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
    "matched_skills": [
-    "llm",
     "ai",
-    "quality",
-    "testing",
+    "test case",
     "customer",
     "support",
     "communication",
-    "product"
+    "product",
+    "docker",
+    "remote"
    ],
    "contract": false,
-   "first_seen": "2026-11-28T10:22+00:00",
-   "new": false,
+   "first_seen": "2026-12-06T13:25+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -354,6 +354,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "webengage-software-engineer-frontend",
+   "title": "Software Engineer- Frontend",
+   "company": "WebEngage",
+   "category": "AI-assisted developer (full stack)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "communication",
+    "product",
+    "saas",
+    "react",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-06T13:25+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-customer-success-engineer-india",
    "title": "Customer Success Engineer, India",
    "company": "GitLab",
@@ -376,31 +402,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-16T09:38+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "zscaler-customer-support-associate-i",
-   "title": "Customer Support Associate I",
-   "company": "Zscaler",
-   "category": "Trainee / graduate program",
-   "score": 92,
-   "location": "Bangalore, IND; Mohali, IND",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263575007",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
@@ -454,6 +455,33 @@
    ],
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+   "title": "Software Engineer II, AI Experience (Remote Eligible)",
+   "company": "Smartsheet",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "quality",
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-28T10:22+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -512,56 +540,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "chabez-tech-claude-automation-ai-engineer",
-   "title": "Claude Automation AI Engineer",
-   "company": "Chabez Tech",
-   "category": "AI-assisted developer (full stack)",
-   "score": 90,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/chabez-tech/jobs/claude-automation-ai-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "ai",
-    "communication",
-    "api",
-    "python",
-    "remote",
-    "javascript"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-06T03:56+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "gitlab-customer-success-engineer",
-   "title": "Customer Success Engineer",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
-   "score": 89,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "affirm-customer-advocacy-associate-ii",
    "title": "Customer Advocacy Associate II",
    "company": "Affirm",
@@ -589,29 +567,50 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "bjak-backend-software-engineer-ai-finance-agent",
-   "title": "Backend Software Engineer - AI Finance Agent",
-   "company": "Bjak",
-   "category": "AI-assisted developer (full stack)",
+   "id": "zscaler-customer-support-associate-i",
+   "title": "Customer Support Associate I",
+   "company": "Zscaler",
+   "category": "Trainee / graduate program",
    "score": 88,
-   "location": "Remote, India",
-   "mode": "Remote",
+   "location": "Bangalore, IND; Mohali, IND",
+   "mode": "Hybrid",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-3169075016?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263575007",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-02",
    "matched_skills": [
     "ai",
     "quality",
     "customer",
     "support",
-    "communication",
-    "english",
     "product",
-    "remote"
+    "analysis"
    ],
    "contract": false,
-   "first_seen": "2026-12-06T03:56+00:00",
+   "first_seen": "2026-12-03T11:30+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "webengage-growth-associate-mar-tech",
+   "title": "Growth Associate, Mar-tech",
+   "company": "WebEngage",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech-500410564?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "customer",
+    "communication",
+    "product",
+    "steam"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-06T13:25+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -1014,6 +1013,31 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "gitlab-customer-success-engineer",
+   "title": "Customer Success Engineer",
+   "company": "GitLab",
+   "category": "Non-coding tech (high pay)",
+   "score": 85,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "cadence-health-outbound-patient-enrollment-specialist-new-college-graduate",
    "title": "Outbound Patient Enrollment Specialist (New College Graduate)",
    "company": "Cadence Health",
@@ -1037,31 +1061,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-24T17:39+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "abnormal-software-engineer-i-backend",
-   "title": "Software Engineer I - Backend",
-   "company": "Abnormal",
-   "category": "AI-assisted developer (full stack)",
-   "score": 84,
-   "location": "Remote, Asia Only",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/abnormal-software-engineer-i-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-26",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "python",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-26T04:59+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1221,6 +1220,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "openspecimen-krishagni-quality-analyst-business-analyst",
+   "title": "Quality analyst / Business analyst",
+   "company": "OpenSpecimen (Krishagni)",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/openspecimen-krishagni/jobs/quality-analyst-business-analyst?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "quality",
+    "test case",
+    "testing",
+    "english",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-06T13:25+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "zscaler-associate-product-sales-account-executive",
    "title": "Associate Product Sales Account Executive",
    "company": "Zscaler",
@@ -1245,25 +1268,28 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "meesho-trainee-recruitment-coordinator",
-   "title": "Trainee - Recruitment Coordinator",
-   "company": "Meesho",
+   "id": "instacart-sales-associate",
+   "title": "Sales Associate",
+   "company": "Instacart",
    "category": "Trainee / graduate program",
    "score": 80,
-   "location": "Bangalore, Karnataka",
-   "mode": "On-site",
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
-   "source": "Company careers (Lever)",
-   "posted": "2026-12-02",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-06",
    "matched_skills": [
-    "support",
-    "communication"
+    "ai",
+    "customer",
+    "product",
+    "remote",
+    "community"
    ],
    "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
+   "first_seen": "2026-12-06T13:25+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-customer-support-specialist-risk",
@@ -1372,26 +1398,25 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "thehivecareers-pre-sales-proposal-analyst-technical-projects",
-   "title": "Pre-Sales Proposal Analyst (Technical Projects)",
-   "company": "TheHiveCareers",
-   "category": "Non-coding tech (high pay)",
-   "score": 75,
-   "location": "Remote, India",
-   "mode": "Remote",
+   "id": "meesho-trainee-recruitment-coordinator",
+   "title": "Trainee - Recruitment Coordinator",
+   "company": "Meesho",
+   "category": "Trainee / graduate program",
+   "score": 76,
+   "location": "Bangalore, Karnataka",
+   "mode": "On-site",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/thehivecareers/jobs/pre-sales-proposal-analyst-technical-projects-8389527950?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
+   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-02",
    "matched_skills": [
-    "ai",
     "support",
-    "remote"
+    "communication"
    ],
-   "contract": true,
-   "first_seen": "2026-12-05T23:14+00:00",
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
-   "verified": "Link checked, still open"
+   "verified": "Live on company careers page"
   },
   {
    "id": "elation-health-sales-engineer-billing",
