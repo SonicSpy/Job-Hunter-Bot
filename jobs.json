@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T13:25+00:00",
- "count": 57,
- "new_this_run": 5,
+ "updated": "2026-12-06T21:50+00:00",
+ "count": 55,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -29,33 +29,6 @@
    "first_seen": "2026-11-26T15:10+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "glean-founding-forward-deployed-engineer",
-   "title": "Founding Forward Deployed Engineer",
-   "company": "Glean",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-28",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "customer",
-    "product",
-    "prompt",
-    "saas",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-28T18:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "twilio-technical-support-engineer-2",
@@ -110,6 +83,33 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "glean-founding-forward-deployed-engineer",
+   "title": "Founding Forward Deployed Engineer",
+   "company": "Glean",
+   "category": "AI-assisted developer (full stack)",
+   "score": 99,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-28",
+   "matched_skills": [
+    "evaluation",
+    "llm",
+    "ai",
+    "customer",
+    "product",
+    "prompt",
+    "saas",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-28T18:54+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
   },
   {
    "id": "reddit-front-end-software-engineer-consumer-engineering",
@@ -190,33 +190,6 @@
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "hercules-technical-customer-support-engineer-apac",
-   "title": "Technical Customer Support Engineer, APAC",
-   "company": "Hercules",
-   "category": "Non-coding tech (high pay)",
-   "score": 96,
-   "location": "Remote, Australia, India",
-   "mode": "Remote",
-   "salary": "USD 60000-125000 / year",
-   "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-apac-1470125393?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "ai",
-    "test case",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "docker",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -354,32 +327,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "webengage-software-engineer-frontend",
-   "title": "Software Engineer- Frontend",
-   "company": "WebEngage",
-   "category": "AI-assisted developer (full stack)",
-   "score": 93,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "testing",
-    "customer",
-    "communication",
-    "product",
-    "saas",
-    "react",
-    "javascript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "gitlab-customer-success-engineer-india",
    "title": "Customer Success Engineer, India",
    "company": "GitLab",
@@ -513,30 +460,30 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "cribl-customer-success-engineer-northeast",
-   "title": "Customer Success Engineer, Northeast",
-   "company": "Cribl",
+   "id": "akamai-technologies-cloud-support-engineer-day-shift-sunday-to-wednesday-remote",
+   "title": "Cloud Support Engineer ( Day Shift - Sunday to Wednesday, Remote)",
+   "company": "Akamai Technologies",
    "category": "Non-coding tech (high pay)",
    "score": 90,
-   "location": "Remote, Anywhere in the World",
+   "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/cloud-support-engineer-day-shift-sunday-to-wednesday-remote?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
    "matched_skills": [
-    "ai",
+    "documentation",
     "customer",
     "support",
     "communication",
     "product",
-    "onboarding",
+    "python",
     "remote",
-    "gcp"
+    "javascript"
    ],
    "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
+   "first_seen": "2026-12-06T21:50+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -590,29 +537,6 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "webengage-growth-associate-mar-tech",
-   "title": "Growth Associate, Mar-tech",
-   "company": "WebEngage",
-   "category": "Trainee / graduate program",
-   "score": 88,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech-500410564?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "customer",
-    "communication",
-    "product",
-    "steam"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "samsara-associate-sales-engineer-se-desk-northeast",
@@ -723,31 +647,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "carrot-software-engineer",
-   "title": "Software Engineer",
-   "company": "Carrot",
-   "category": "AI-assisted developer (full stack)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "samsara-customer-success-adoption-specialist",
    "title": "Customer Success Adoption Specialist",
    "company": "Samsara",
@@ -825,6 +724,33 @@
    ],
    "contract": false,
    "first_seen": "2026-11-18T13:08+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "cribl-customer-success-engineer-northeast",
+   "title": "Customer Success Engineer, Northeast",
+   "company": "Cribl",
+   "category": "Non-coding tech (high pay)",
+   "score": 86,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1092,6 +1018,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "carrot-software-engineer",
+   "title": "Software Engineer",
+   "company": "Carrot",
+   "category": "AI-assisted developer (full stack)",
+   "score": 83,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-03T11:30+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "celonis-applied-ai-value-consultant",
    "title": "Applied AI Value Consultant",
    "company": "Celonis",
@@ -1220,30 +1171,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "openspecimen-krishagni-quality-analyst-business-analyst",
-   "title": "Quality analyst / Business analyst",
-   "company": "OpenSpecimen (Krishagni)",
-   "category": "Non-coding tech (high pay)",
-   "score": 81,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/openspecimen-krishagni/jobs/quality-analyst-business-analyst?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "quality",
-    "test case",
-    "testing",
-    "english",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "zscaler-associate-product-sales-account-executive",
    "title": "Associate Product Sales Account Executive",
    "company": "Zscaler",
@@ -1288,6 +1215,29 @@
    ],
    "contract": false,
    "first_seen": "2026-12-06T13:25+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "tenet-junior-seo-executive",
+   "title": "Junior SEO Executive",
+   "company": "Tenet",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/tenet/jobs/junior-seo-executive?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "support",
+    "communication",
+    "fresher",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-06T21:50+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
