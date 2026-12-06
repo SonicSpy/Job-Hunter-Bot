@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T23:14+00:00",
- "count": 57,
- "new_this_run": 3,
+ "updated": "2026-12-06T03:56+00:00",
+ "count": 56,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -354,32 +354,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "startree-software-engineer-data",
-   "title": "Software Engineer, Data",
-   "company": "StarTree",
-   "category": "AI-assisted developer (full stack)",
-   "score": 93,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/startree/jobs/software-engineer-data?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "stripe"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-05T17:10+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "gitlab-customer-success-engineer-india",
    "title": "Customer Success Engineer, India",
    "company": "GitLab",
@@ -538,6 +512,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "chabez-tech-claude-automation-ai-engineer",
+   "title": "Claude Automation AI Engineer",
+   "company": "Chabez Tech",
+   "category": "AI-assisted developer (full stack)",
+   "score": 90,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/chabez-tech/jobs/claude-automation-ai-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "ai",
+    "communication",
+    "api",
+    "python",
+    "remote",
+    "javascript"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-06T03:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-customer-success-engineer",
    "title": "Customer Success Engineer",
    "company": "GitLab",
@@ -590,27 +589,29 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "thehivecareers-ai-trainer-banking-sector-employee-enablement",
-   "title": "AI Trainer  Banking Sector (Employee Enablement)",
-   "company": "TheHiveCareers",
-   "category": "AI evaluation / AI trainer",
+   "id": "bjak-backend-software-engineer-ai-finance-agent",
+   "title": "Backend Software Engineer - AI Finance Agent",
+   "company": "Bjak",
+   "category": "AI-assisted developer (full stack)",
    "score": 88,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/thehivecareers/jobs/ai-trainer-banking-sector-employee-enablement-6074041169?utm_source=api",
+   "url": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-3169075016?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-05",
+   "posted": "2026-12-06",
    "matched_skills": [
     "ai",
+    "quality",
     "customer",
     "support",
     "communication",
+    "english",
     "product",
-    "prompt"
+    "remote"
    ],
    "contract": false,
-   "first_seen": "2026-12-05T23:14+00:00",
+   "first_seen": "2026-12-06T03:56+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -1265,30 +1266,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "apparatus-ai-associate-data-scientist",
-   "title": "Associate Data Scientist",
-   "company": "Apparatus.ai",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "ai",
-    "communication",
-    "analysis",
-    "dataset",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-05T23:14+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "mercury-customer-support-specialist-risk",
    "title": "Customer Support Specialist - Risk",
    "company": "Mercury",
@@ -1413,7 +1390,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-05T23:14+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {

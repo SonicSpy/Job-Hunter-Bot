@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed or ghost jobs removed: 0
+Last run 2026-12-06T03:56+00:00 · raw jobs read: 13449 · matches: 56 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 225
@@ -8,7 +8,7 @@ Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 37
-- weworkremotely: 1650
+- weworkremotely: 1651
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -62,7 +62,7 @@ Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed
 | Coursera | greenhouse | 34 | ok |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 847 | ok |
+| Databricks | greenhouse | 846 | ok |
 | Deel | ashby | 0 | ok |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 32 | ok |
@@ -73,7 +73,7 @@ Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed
 | Dukaan | not found | 0 | add careers link manually if needed |
 | Duolingo | greenhouse | 58 | ok |
 | EA | not found | 0 | add careers link manually if needed |
-| Elastic | greenhouse | 364 | ok |
+| Elastic | greenhouse | 366 | ok |
 | Electronic Arts | not found | 0 | add careers link manually if needed |
 | Embracer | not found | 0 | add careers link manually if needed |
 | Epic Games | greenhouse | 119 | ok |
@@ -202,7 +202,7 @@ Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 10 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 360 | ok |
+| Okta | greenhouse | 359 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
 | OpenAI | ashby | 884 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
@@ -293,7 +293,7 @@ Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed
 | Twitch | greenhouse | 53 | ok |
 | Uber | smartrecruiters | 0 | ok |
 | Ubisoft | not found | 0 | add careers link manually if needed |
-| Udemy | greenhouse | 0 | HTTP Error 404: Not Found |
+| Udemy | not found | 0 | add careers link manually if needed |
 | Unacademy | smartrecruiters | 3 | ok |
 | Uniphore | not found | 0 | add careers link manually if needed |
 | Unity | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-05T23:14+00:00 · raw jobs read: 13448 · matches: 57 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 3
+Telegram: sent 2
