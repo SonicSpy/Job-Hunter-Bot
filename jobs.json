@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T03:26+00:00",
- "count": 56,
+ "updated": "2026-12-07T15:13+00:00",
+ "count": 53,
  "new_this_run": 1,
  "jobs": [
   {
@@ -166,33 +166,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "reddit-full-stack-software-engineer-signals",
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit",
-   "category": "AI-assisted developer (full stack)",
-   "score": 96,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-03",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "api",
-    "prompt",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "fluence-international-inc-full-stack-developer",
    "title": "Full-Stack Developer",
    "company": "Fluence International, Inc.",
@@ -327,56 +300,30 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-customer-success-latam",
-   "title": "Customer Success LATAM",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
+   "id": "reddit-full-stack-software-engineer-signals",
+   "title": "Full-Stack Software Engineer, Signals",
+   "company": "Reddit",
+   "category": "AI-assisted developer (full stack)",
    "score": 92,
    "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "We Work Remotely (find company link before applying)",
    "posted": "2026-12-03",
    "matched_skills": [
     "ai",
-    "documentation",
-    "customer",
+    "quality",
+    "testing",
     "support",
-    "english",
     "product",
+    "api",
+    "prompt",
     "remote"
    ],
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "supplyhouse-com-qa-engineer",
-   "title": "QA Engineer",
-   "company": "SupplyHouse.com",
-   "category": "QA / testing",
-   "score": 92,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "USD 18482-27723 / year",
-   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "test case",
-    "testing",
-    "customer",
-    "support",
-    "communication",
-    "english"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-07T03:26+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -461,33 +408,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "akamai-technologies-cloud-support-engineer-day-shift-sunday-to-wednesday-remote",
-   "title": "Cloud Support Engineer ( Day Shift - Sunday to Wednesday, Remote)",
-   "company": "Akamai Technologies",
-   "category": "Non-coding tech (high pay)",
-   "score": 90,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/akamai-technologies/jobs/cloud-support-engineer-day-shift-sunday-to-wednesday-remote?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "python",
-    "remote",
-    "javascript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T21:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "affirm-customer-advocacy-associate-ii",
    "title": "Customer Advocacy Associate II",
    "company": "Affirm",
@@ -515,32 +435,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-customer-success-engineer-india",
-   "title": "Customer Success Engineer, India",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
-   "score": 88,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-16T09:38+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "zscaler-customer-support-associate-i",
    "title": "Customer Support Associate I",
    "company": "Zscaler",
@@ -564,6 +458,32 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "gitlab-customer-success-latam",
+   "title": "Customer Success LATAM",
+   "company": "GitLab",
+   "category": "Non-coding tech (high pay)",
+   "score": 88,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-03",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "english",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-03T11:30+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
   },
   {
    "id": "samsara-associate-sales-engineer-se-desk-northeast",
@@ -834,6 +754,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "sage-associate-managing-editor",
+   "title": "Associate Managing Editor",
+   "company": "Sage",
+   "category": "Trainee / graduate program",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-07",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-07T15:13+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "bitwarden-implementation-engineer-customer-support-apac",
    "title": "Implementation Engineer, Customer Support (APAC)",
    "company": "Bitwarden",
@@ -911,33 +856,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-23T21:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "mercury-revenue-strategy-associate-ai-solutions-consulting",
-   "title": "Revenue Strategy Associate - AI Solutions Consulting",
-   "company": "Mercury",
-   "category": "Trainee / graduate program",
-   "score": 85,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-29",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "customer",
-    "communication",
-    "product",
-    "analysis",
-    "saas",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-29T08:42+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1198,6 +1116,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "mercury-revenue-strategy-associate-ai-solutions-consulting",
+   "title": "Revenue Strategy Associate - AI Solutions Consulting",
+   "company": "Mercury",
+   "category": "Trainee / graduate program",
+   "score": 81,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-11-29",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "customer",
+    "communication",
+    "product",
+    "analysis",
+    "saas",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-29T08:42+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "zscaler-associate-product-sales-account-executive",
    "title": "Associate Product Sales Account Executive",
    "company": "Zscaler",
@@ -1242,29 +1187,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-06T13:25+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "tenet-junior-seo-executive",
-   "title": "Junior SEO Executive",
-   "company": "Tenet",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/tenet/jobs/junior-seo-executive?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "support",
-    "communication",
-    "fresher",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T21:50+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
