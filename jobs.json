@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T21:50+00:00",
- "count": 55,
- "new_this_run": 2,
+ "updated": "2026-12-07T03:26+00:00",
+ "count": 56,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -327,32 +327,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-customer-success-engineer-india",
-   "title": "Customer Success Engineer, India",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
-   "score": 92,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926443002",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-11-16",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-16T09:38+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "gitlab-customer-success-latam",
    "title": "Customer Success LATAM",
    "company": "GitLab",
@@ -376,6 +350,33 @@
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "supplyhouse-com-qa-engineer",
+   "title": "QA Engineer",
+   "company": "SupplyHouse.com",
+   "category": "QA / testing",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "USD 18482-27723 / year",
+   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "test case",
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "english"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-07T03:26+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -483,7 +484,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-06T21:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -510,6 +511,32 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T23:54+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "gitlab-customer-success-engineer-india",
+   "title": "Customer Success Engineer, India",
+   "company": "GitLab",
+   "category": "Non-coding tech (high pay)",
+   "score": 88,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-11-16T09:38+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1238,7 +1265,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-06T21:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {

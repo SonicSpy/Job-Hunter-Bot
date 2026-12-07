@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 06 Dec 2026, 21:50 UTC · 55 open matches
+Updated 07 Dec 2026, 03:26 UTC · 56 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -16,13 +16,14 @@ Updated 06 Dec 2026, 21:50 UTC · 55 open matches
 | 94 | [Technical Writer](https://jobs.lever.co/hevodata/3f239b8e-6773-456a-8da2-d992b927c65c) | Hevo Data | On-site | Bangalore, India | Not listed | 2026-11-17 |
 | 94 | [Software Engineer - Pipelines](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) | Supabase | Remote | Remote, Global | Not listed | 2026-12-01 |
 | 93 | [IT Support Specialist](https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-05 |
-| 92 | [Customer Success Engineer, India](https://job-boards.greenhouse.io/gitlab/jobs/8926443002) | GitLab | Remote | Remote, India | Not listed | 2026-11-16 |
 | 92 | [Customer Success LATAM](https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
+| 92 | [QA Engineer](https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api) 🆕 | SupplyHouse.com | Remote | Remote, India | USD 18482-27723 / year | 2026-12-06 |
 | 91 | [Front-End Engineer, UX/UI](https://weworkremotely.com/remote-jobs/beyondtrust-front-end-engineer-ux-ui?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | BeyondTrust | Remote | Remote, Anywhere in the World | Not listed | 2026-11-20 |
 | 91 | [Software Engineer II, AI Experience (Remote Eligible)](https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
 | 90 | [Customer Support Engineer](https://weworkremotely.com/remote-jobs/vercel-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Vercel | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
-| 90 | [Cloud Support Engineer ( Day Shift - Sunday to Wednesday, Remote)](https://himalayas.app/companies/akamai-technologies/jobs/cloud-support-engineer-day-shift-sunday-to-wednesday-remote?utm_source=api) 🆕 | Akamai Technologies | Remote | Remote, India | Not listed | 2026-12-06 |
+| 90 | [Cloud Support Engineer ( Day Shift - Sunday to Wednesday, Remote)](https://himalayas.app/companies/akamai-technologies/jobs/cloud-support-engineer-day-shift-sunday-to-wednesday-remote?utm_source=api) | Akamai Technologies | Remote | Remote, India | Not listed | 2026-12-06 |
 | 89 | [Customer Advocacy Associate II](https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
+| 88 | [Customer Success Engineer, India](https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-02 |
 | 88 | [Customer Support Associate I](https://job-boards.greenhouse.io/zscaler/jobs/5263575007) | Zscaler | Hybrid | Bangalore, IND; Mohali, IND | Not listed | 2026-12-02 |
 | 87 | [Associate Sales Engineer, SE Desk - Northeast](https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-northeast?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-11-25 |
 | 87 | [Associate Sales Engineer, SE Desk - Mid West](https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-mid-west?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-11-25 |
@@ -50,7 +51,7 @@ Updated 06 Dec 2026, 21:50 UTC · 55 open matches
 | 81 | [Commercial Sales Engineer - East](https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Zscaler | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
 | 80 | [Associate Product Sales Account Executive](https://weworkremotely.com/remote-jobs/zscaler-associate-product-sales-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Zscaler | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
 | 80 | [Sales Associate](https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Instacart | Remote | Remote, Anywhere in the World | Not listed | 2026-12-06 |
-| 80 | [Junior SEO Executive](https://himalayas.app/companies/tenet/jobs/junior-seo-executive?utm_source=api) 🆕 | Tenet | Remote | Remote, India | Not listed | 2026-12-06 |
+| 80 | [Junior SEO Executive](https://himalayas.app/companies/tenet/jobs/junior-seo-executive?utm_source=api) | Tenet | Remote | Remote, India | Not listed | 2026-12-06 |
 | 79 | [Customer Support Specialist - Risk](https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-11-20 |
 | 79 | [Solutions Engineer](https://weworkremotely.com/remote-jobs/postscript-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Postscript | Remote | Remote, Anywhere in the World | Not listed | 2026-11-24 |
 | 79 | [Account Executive, Federal (Intelligence Community)](https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-11-26 |
