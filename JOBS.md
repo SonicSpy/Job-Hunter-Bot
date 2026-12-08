@@ -1,16 +1,15 @@
 # Job matches for Bhargav
 
-Updated 08 Dec 2026, 04:22 UTC · 51 open matches
+Updated 08 Dec 2026, 16:40 UTC · 51 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
 | 100 | [AI Native Builder - Frontend](https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638) | Atlan | Remote | Remote, India | Not listed | 2026-11-26 |
-| 100 | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8414242) | Twilio | Remote | Remote - India | Not listed | 2026-12-01 |
+| 100 | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8437972) | Twilio | Remote | Remote - India | Not listed | 2026-12-04 |
 | 100 | [Forward Deployed Engineer, Frontier Engineering](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6) | Snowflake | Remote | Remote, IN-Bangalore-MSO, IN-Mumbai-MSO | Not listed | 2026-12-03 |
 | 99 | [Founding Forward Deployed Engineer](https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Glean | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
 | 99 | [Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Reddit | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
 | 97 | [Implementation Specialist I](https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-02 |
-| 95 | [Associate, Marketing Operations](https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432) | Elastic | On-site | Bangalore, India | Not listed | 2026-12-04 |
 | 94 | [Technical Writer](https://jobs.lever.co/hevodata/3f239b8e-6773-456a-8da2-d992b927c65c) | Hevo Data | On-site | Bangalore, India | Not listed | 2026-11-17 |
 | 94 | [Software Engineer - Pipelines](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) | Supabase | Remote | Remote, Global | Not listed | 2026-12-01 |
 | 93 | [IT Support Specialist](https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-05 |
@@ -18,7 +17,10 @@ Updated 08 Dec 2026, 04:22 UTC · 51 open matches
 | 91 | [Front-End Engineer, UX/UI](https://weworkremotely.com/remote-jobs/beyondtrust-front-end-engineer-ux-ui?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | BeyondTrust | Remote | Remote, Anywhere in the World | Not listed | 2026-11-20 |
 | 91 | [Software Engineer II, AI Experience (Remote Eligible)](https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
 | 91 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | Remote | Remote, Worldwide | $3.5k–$5k/month | 2026-11-29 |
+| 91 | [Associate, Marketing Operations](https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432) | Elastic | On-site | Bangalore, India | Not listed | 2026-12-04 |
 | 90 | [Customer Support Engineer](https://weworkremotely.com/remote-jobs/vercel-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Vercel | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
+| 90 | [Associate, Regulatory Reporting & Data Specialist](https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) 🆕 | Upstart | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
+| 90 | [Enterprise Core Sales Engineer - DACH](https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) 🆕 | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
 | 89 | [Customer Advocacy Associate II](https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
 | 88 | [Customer Support Associate I](https://job-boards.greenhouse.io/zscaler/jobs/5263575007) | Zscaler | Hybrid | Bangalore, IND; Mohali, IND | Not listed | 2026-12-02 |
 | 88 | [Customer Success LATAM](https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
@@ -32,7 +34,6 @@ Updated 08 Dec 2026, 04:22 UTC · 51 open matches
 | 85 | [Implementation Engineer, Customer Support (APAC)](https://weworkremotely.com/remote-jobs/bitwarden-implementation-engineer-customer-support-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Bitwarden | Remote | Remote, Anywhere in the World | Not listed | 2026-11-23 |
 | 85 | [Technical Support Specialist](https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Elation Health | Remote | Remote, Anywhere in the World | Not listed | 2026-11-23 |
 | 85 | [Sales Solutions Engineer](https://weworkremotely.com/remote-jobs/jumio-sales-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Jumio | Remote | Remote, Anywhere in the World | Not listed | 2026-11-19 |
-| 85 | [Consumer Operations Associate](https://stripe.com/jobs/search?gh_jid=8420283) | Stripe | On-site | Bengaluru | Not listed | 2026-12-01 |
 | 85 | [Customer Success Engineer](https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-02 |
 | 84 | [Outbound Patient Enrollment Specialist (New College Graduate)](https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Cadence Health | Remote | Remote, Anywhere in the World | Not listed | 2026-11-24 |
 | 83 | [Software Engineer II - Full Stack (Remote Eligible)](https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-full-stack-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-11-21 |
@@ -54,4 +55,3 @@ Updated 08 Dec 2026, 04:22 UTC · 51 open matches
 | 76 | [Trainee - Recruitment Coordinator](https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c) | Meesho | On-site | Bangalore, Karnataka | Not listed | 2026-12-02 |
 | 73 | [Sales Engineer - Billing](https://weworkremotely.com/remote-jobs/elation-health-sales-engineer-billing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Elation Health | Remote | Remote, Anywhere in the World | Not listed | 2026-11-22 |
 | 73 | [Customer Success Executive (APAC & Middle East)](https://weworkremotely.com/remote-jobs/alliants-limited-customer-success-executive-apac-middle-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Alliants Limited | Remote | Remote, Asia Only | Not listed | 2026-11-23 |
-| 69 | [Customer Support Associate- Paytm Money](https://jobs.lever.co/paytm/7da6d28a-6f4b-4d70-975b-5e358f1b3af0) | Paytm | On-site | Mumbai, Maharashtra | Not listed | 2026-11-16 |

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T04:22+00:00",
+ "updated": "2026-12-08T16:40+00:00",
  "count": 51,
- "new_this_run": 0,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -39,18 +39,18 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
+   "posted": "2026-12-04",
    "matched_skills": [
+    "evaluation",
     "ai",
     "quality",
     "customer",
     "support",
     "communication",
     "product",
-    "sql",
-    "python"
+    "api"
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
@@ -164,32 +164,6 @@
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "elastic-associate-marketing-operations",
-   "title": "Associate, Marketing Operations",
-   "company": "Elastic",
-   "category": "Trainee / graduate program",
-   "score": 95,
-   "location": "Bangalore, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "documentation",
-    "support",
-    "communication",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "hevo-data-technical-writer",
@@ -381,6 +355,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "elastic-associate-marketing-operations",
+   "title": "Associate, Marketing Operations",
+   "company": "Elastic",
+   "category": "Trainee / graduate program",
+   "score": 91,
+   "location": "Bangalore, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "documentation",
+    "support",
+    "communication",
+    "remote",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T07:53+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "vercel-customer-support-engineer",
    "title": "Customer Support Engineer",
    "company": "Vercel",
@@ -405,6 +405,57 @@
    "contract": false,
    "first_seen": "2026-11-19T12:59+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "upstart-associate-regulatory-reporting-data-specialist",
+   "title": "Associate, Regulatory Reporting & Data Specialist",
+   "company": "Upstart",
+   "category": "AI evaluation / AI trainer",
+   "score": 90,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-08",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-08T16:40+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "samsara-enterprise-core-sales-engineer-dach",
+   "title": "Enterprise Core Sales Engineer - DACH",
+   "company": "Samsara",
+   "category": "Non-coding tech (high pay)",
+   "score": 90,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-08",
+   "matched_skills": [
+    "evaluation",
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-08T16:40+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -753,30 +804,6 @@
    "first_seen": "2026-11-23T21:18+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "stripe-consumer-operations-associate",
-   "title": "Consumer Operations Associate",
-   "company": "Stripe",
-   "category": "Trainee / graduate program",
-   "score": 85,
-   "location": "Bengaluru",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://stripe.com/jobs/search?gh_jid=8420283",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "stripe"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-01T10:51+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "gitlab-customer-success-engineer",
@@ -1315,27 +1342,6 @@
    "first_seen": "2026-11-23T21:18+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "paytm-customer-support-associate-paytm-money",
-   "title": "Customer Support Associate- Paytm Money",
-   "company": "Paytm",
-   "category": "Trainee / graduate program",
-   "score": 69,
-   "location": "Mumbai, Maharashtra",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.lever.co/paytm/7da6d28a-6f4b-4d70-975b-5e358f1b3af0",
-   "source": "Company careers (Lever)",
-   "posted": "2026-11-16",
-   "matched_skills": [
-    "customer",
-    "support"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-16T20:26+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   }
  ]
 }
