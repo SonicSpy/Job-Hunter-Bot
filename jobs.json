@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T16:40+00:00",
- "count": 51,
+ "updated": "2026-12-09T02:35+00:00",
+ "count": 53,
  "new_this_run": 2,
  "jobs": [
   {
@@ -112,33 +112,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "reddit-front-end-software-engineer-consumer-engineering",
-   "title": "Front End Software Engineer, Consumer Engineering",
-   "company": "Reddit",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "api",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "affirm-implementation-specialist-i",
    "title": "Implementation Specialist I",
    "company": "Affirm",
@@ -162,6 +135,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "reddit-front-end-software-engineer-consumer-engineering",
+   "title": "Front End Software Engineer, Consumer Engineering",
+   "company": "Reddit",
+   "category": "AI-assisted developer (full stack)",
+   "score": 95,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "testing",
+    "support",
+    "product",
+    "api",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -271,6 +271,32 @@
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "gitlab-customer-success-engineer-mea",
+   "title": "Customer Success Engineer, MEA",
+   "company": "GitLab",
+   "category": "Non-coding tech (high pay)",
+   "score": 92,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-08",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-09T02:35+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -428,7 +454,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-08T16:40+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -455,34 +481,34 @@
    ],
    "contract": false,
    "first_seen": "2026-12-08T16:40+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
-   "id": "affirm-customer-advocacy-associate-ii",
-   "title": "Customer Advocacy Associate II",
-   "company": "Affirm",
-   "category": "Trainee / graduate program",
-   "score": 89,
+   "id": "everpure-pre-sales-systems-engineer-commercial-al-tn-ga",
+   "title": "Pre-Sales Systems Engineer, Commercial - AL/TN/GA",
+   "company": "Everpure",
+   "category": "Non-coding tech (high pay)",
+   "score": 90,
    "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-04",
+   "posted": "2026-12-08",
    "matched_skills": [
-    "quality",
+    "evaluation",
+    "ai",
+    "testing",
     "customer",
     "support",
     "communication",
     "product",
-    "onboarding",
-    "remote",
-    "player"
+    "sql"
    ],
    "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
-   "new": false,
+   "first_seen": "2026-12-09T02:35+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -827,6 +853,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "affirm-customer-advocacy-associate-ii",
+   "title": "Customer Advocacy Associate II",
+   "company": "Affirm",
+   "category": "Trainee / graduate program",
+   "score": 85,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "quality",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
