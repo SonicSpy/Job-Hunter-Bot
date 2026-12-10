@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T16:35+00:00",
- "count": 63,
- "new_this_run": 11,
+ "updated": "2026-12-10T06:50+00:00",
+ "count": 67,
+ "new_this_run": 8,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -108,35 +108,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "yodo1-producer-indie-pc-console",
-   "title": "Producer – Indie PC & Console",
-   "company": "Yodo1",
-   "category": "Gaming",
-   "score": 100,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/yodo1/jobs/producer-indie-pc-console?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "testing",
-    "support",
-    "communication",
-    "product",
-    "jira",
-    "remote",
-    "player",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-software-engineer-ai-experiences",
@@ -162,6 +135,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "mercury-software-engineer-product",
+   "title": "Software Engineer - Product",
+   "company": "Mercury",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "product",
+    "saas",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -216,35 +216,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "affirm-implementation-specialist-i",
-   "title": "Implementation Specialist I",
-   "company": "Affirm",
-   "category": "Non-coding tech (high pay)",
-   "score": 97,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
-   "verified": "Link checked, still open"
+   "verified": "Live on company careers page"
   },
   {
    "id": "reddit-front-end-software-engineer-consumer-engineering",
@@ -295,35 +268,88 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "stripe-people-support-associate-talent-mobility",
+   "title": "People Support Associate (Talent Mobility)",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 95,
+   "location": "Bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447237",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "jira",
+    "remote",
+    "stripe",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "smartsheet-technical-support-specialist-ii-12-month-ftc",
+   "title": "Technical Support Specialist II (12 month FTC)",
+   "company": "Smartsheet",
+   "category": "Non-coding tech (high pay)",
+   "score": 95,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
   {
-   "id": "supabase-software-engineer-pipelines",
-   "title": "Software Engineer - Pipelines",
-   "company": "Supabase",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Remote, Global",
+   "id": "affirm-implementation-specialist-i",
+   "title": "Implementation Specialist I",
+   "company": "Affirm",
+   "category": "Non-coding tech (high pay)",
+   "score": 93,
+   "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
-   "source": "Company careers (Ashby)",
-   "posted": "2026-12-01",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-implementation-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
    "matched_skills": [
     "quality",
     "documentation",
     "customer",
     "support",
+    "communication",
     "product",
-    "remote",
-    "supabase",
-    "community"
+    "api",
+    "saas"
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
-   "verified": "Live on company careers page"
+   "verified": "Link checked, still open"
   },
   {
    "id": "reddit-full-stack-software-engineer-signals",
@@ -377,6 +403,56 @@
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "stripe-people-support-associate-core-ops",
+   "title": "People Support Associate (Core Ops)",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 92,
+   "location": "Bangalore",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447255",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "english",
+    "prompt",
+    "stripe"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "stripe-people-support-associate-recruitment-coordination",
+   "title": "People Support Associate (Recruitment Coordination)",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 92,
+   "location": "Bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447243",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "support",
+    "communication",
+    "fresher",
+    "stripe",
+    "player",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
   },
   {
    "id": "beyondtrust-front-end-engineer-ux-ui",
@@ -513,6 +589,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "supabase-software-engineer-pipelines",
+   "title": "Software Engineer - Pipelines",
+   "company": "Supabase",
+   "category": "AI-assisted developer (full stack)",
+   "score": 90,
+   "location": "Remote, Global",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+   "source": "Company careers (Ashby)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "remote",
+    "supabase",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
    "title": "Associate, Regulatory Reporting & Data Specialist",
    "company": "Upstart",
@@ -639,6 +742,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "clipboard-onboarding-documents-associate",
+   "title": "Onboarding Documents Associate",
+   "company": "Clipboard",
+   "category": "Trainee / graduate program",
+   "score": 89,
+   "location": "Remote, APAC",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobicy.com/jobs/160713-onboarding-documents-associate",
+   "source": "Jobicy (find company link before applying)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -775,59 +905,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "tailscale-forward-deployed-engineer",
-   "title": "Forward Deployed Engineer",
-   "company": "Tailscale",
-   "category": "AI-assisted developer (full stack)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "gigmos-technical-support-engineer-revit",
-   "title": "Technical Support Engineer - Revit",
-   "company": "Gigmos",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/gigmos/jobs/technical-support-engineer-revit?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "everpure-consulting-pre-sales-systems-engineer-strategics-comcast",
    "title": "Consulting Pre-Sales Systems Engineer, Strategics - Comcast",
    "company": "Everpure",
@@ -851,7 +928,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -905,32 +982,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "meowtel-community-specialist-support-social-media-remote",
-   "title": "Community Specialist (Support & Social Media) - Remote",
-   "company": "Meowtel",
-   "category": "Gaming",
-   "score": 86,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1016,31 +1067,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-customer-success-engineer",
-   "title": "Customer Success Engineer",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
-   "score": 85,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "affirm-customer-advocacy-associate-ii",
    "title": "Customer Advocacy Associate II",
    "company": "Affirm",
@@ -1095,6 +1121,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "beyondtrust-technical-support-engineer",
+   "title": "Technical Support Engineer",
+   "company": "BeyondTrust",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "saas",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "smartsheet-software-engineer-ii-full-stack-remote-eligible",
    "title": "Software Engineer II - Full Stack (Remote Eligible)",
    "company": "Smartsheet",
@@ -1118,6 +1170,33 @@
    ],
    "contract": false,
    "first_seen": "2026-11-21T09:45+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "tailscale-forward-deployed-engineer",
+   "title": "Forward Deployed Engineer",
+   "company": "Tailscale",
+   "category": "AI-assisted developer (full stack)",
+   "score": 83,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "saas",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1253,6 +1332,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "meowtel-community-specialist-support-social-media-remote",
+   "title": "Community Specialist (Support & Social Media) - Remote",
+   "company": "Meowtel",
+   "category": "Gaming",
+   "score": 82,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-01",
+   "matched_skills": [
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-04T23:54+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "veracode-performance-test-engineer",
    "title": "Performance Test Engineer",
    "company": "Veracode",
@@ -1355,6 +1460,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "gitlab-customer-success-engineer",
+   "title": "Customer Success Engineer",
+   "company": "GitLab",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "zscaler-associate-product-sales-account-executive",
    "title": "Associate Product Sales Account Executive",
    "company": "Zscaler",
@@ -1375,30 +1505,6 @@
    ],
    "contract": false,
    "first_seen": "2026-11-27T08:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "instacart-sales-associate",
-   "title": "Sales Associate",
-   "company": "Instacart",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "product",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1509,6 +1615,29 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "paytm-service-operation-associate",
+   "title": "Service Operation - Associate",
+   "company": "Paytm",
+   "category": "Trainee / graduate program",
+   "score": 79,
+   "location": "Noida, Uttar Pradesh",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-04",
+   "matched_skills": [
+    "support",
+    "sql",
+    "fresher",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "hillside-assets-limited-entry-level-market-specialist-full-training-provide",
    "title": "Entry Level Market Specialist ( Full Training Provide",
    "company": "HILLSIDE ASSETS LIMITED",
@@ -1528,53 +1657,32 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
-   "id": "esko-software-quality-assurance-tester",
-   "title": "Software Quality Assurance Tester",
-   "company": "Esko",
-   "category": "QA / testing",
-   "score": 77,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/esko/jobs/software-quality-assurance-tester?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "quality",
-    "manual testing",
-    "testing",
-    "customer",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "meesho-trainee-recruitment-coordinator",
-   "title": "Trainee - Recruitment Coordinator",
-   "company": "Meesho",
+   "id": "instacart-sales-associate",
+   "title": "Sales Associate",
+   "company": "Instacart",
    "category": "Trainee / graduate program",
    "score": 76,
-   "location": "Bangalore, Karnataka",
-   "mode": "On-site",
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
-   "source": "Company careers (Lever)",
-   "posted": "2026-12-02",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-06",
    "matched_skills": [
-    "support",
-    "communication"
+    "ai",
+    "customer",
+    "product",
+    "remote",
+    "community"
    ],
    "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
+   "first_seen": "2026-12-06T13:25+00:00",
    "new": false,
-   "verified": "Live on company careers page"
+   "verified": "Link checked, still open"
   },
   {
    "id": "elation-health-sales-engineer-billing",
@@ -1628,27 +1736,25 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "finastra-global-solutions-consultant-lending-trade-finance",
-   "title": "Global Solutions Consultant, Lending & Trade Finance",
-   "company": "Finastra",
-   "category": "Non-coding tech (high pay)",
-   "score": 68,
-   "location": "Remote, India",
-   "mode": "Hybrid",
+   "id": "meesho-trainee-recruitment-coordinator",
+   "title": "Trainee - Recruitment Coordinator",
+   "company": "Meesho",
+   "category": "Trainee / graduate program",
+   "score": 72,
+   "location": "Bangalore, Karnataka",
+   "mode": "On-site",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/finastra/jobs/global-solutions-consultant-lending-trade-finance?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-09",
+   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-02",
    "matched_skills": [
-    "ai",
-    "customer",
     "support",
-    "product"
+    "communication"
    ],
    "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
+   "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   }
  ]
 }
