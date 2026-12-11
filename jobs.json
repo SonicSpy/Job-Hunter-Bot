@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T00:06+00:00",
- "count": 71,
- "new_this_run": 7,
+ "updated": "2026-12-11T14:59+00:00",
+ "count": 69,
+ "new_this_run": 5,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -166,6 +166,87 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "micro1-ai-trainer-physical-sciences",
+   "title": "AI Trainer (Physical Sciences)",
+   "company": "micro1",
+   "category": "AI evaluation / AI trainer",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "support",
+    "analysis",
+    "dataset",
+    "onboarding",
+    "python"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-11T14:59+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "micro1-ai-trainer-ml-engineering",
+   "title": "AI Trainer (ML Engineering)",
+   "company": "micro1",
+   "category": "AI evaluation / AI trainer",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "support",
+    "dataset",
+    "onboarding",
+    "python",
+    "github"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-11T14:59+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "remotepeople-full-stack-engineer-china",
+   "title": "Full Stack Engineer (China)",
+   "company": "RemotePeople",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/remote-people/jobs/full-stack-engineer-china?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "saas",
+    "python",
+    "github"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T14:59+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "glean-founding-forward-deployed-engineer",
    "title": "Founding Forward Deployed Engineer",
    "company": "Glean",
@@ -243,35 +324,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "quantum-strides-llc-product-business-analyst-saas-products-remote-wfh",
-   "title": "Product Business Analyst- SaaS Products (Remote, WFH)",
-   "company": "Quantum Strides LLC",
-   "category": "Non-coding tech (high pay)",
-   "score": 96,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/product-business-analyst-saas-products-remote-wfh?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "documentation",
-    "support",
-    "communication",
-    "product",
-    "jira",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "reddit-front-end-software-engineer-consumer-engineering",
@@ -379,33 +433,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "bradken-software-developer",
-   "title": "Software Developer",
-   "company": "Bradken",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bradken/jobs/software-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "sql",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "affirm-implementation-specialist-i",
    "title": "Implementation Specialist I",
    "company": "Affirm",
@@ -429,33 +456,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "reddit-full-stack-software-engineer-signals",
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit",
-   "category": "AI-assisted developer (full stack)",
-   "score": 92,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-03",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "api",
-    "prompt",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -534,6 +534,33 @@
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "zyte-data-qa-engineer-remote",
+   "title": "Data QA Engineer - Remote",
+   "company": "Zyte",
+   "category": "QA / testing",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/zyte/jobs/data-qa-engineer-remote?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "quality",
+    "test case",
+    "testing",
+    "customer",
+    "communication",
+    "english"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T14:59+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "beyondtrust-front-end-engineer-ux-ui",
@@ -641,59 +668,6 @@
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "smart-working-ai-trainer-software-engineering-remote-full-time-mv001",
-   "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
-   "company": "Smart Working",
-   "category": "AI evaluation / AI trainer",
-   "score": 91,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/smart-working/jobs/ai-trainer-software-engineering-remote-full-time-mv001?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "github",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "vercel-customer-support-engineer",
-   "title": "Customer Support Engineer",
-   "company": "Vercel",
-   "category": "Non-coding tech (high pay)",
-   "score": 90,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/vercel-customer-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-19",
-   "matched_skills": [
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "remote",
-    "react",
-    "next.js",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-19T12:59+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "supabase-software-engineer-pipelines",
@@ -853,24 +827,25 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-customer-success-latam",
-   "title": "Customer Success LATAM",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
+   "id": "reddit-full-stack-software-engineer-signals",
+   "title": "Full-Stack Software Engineer, Signals",
+   "company": "Reddit",
+   "category": "AI-assisted developer (full stack)",
    "score": 88,
    "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "source": "We Work Remotely (find company link before applying)",
    "posted": "2026-12-03",
    "matched_skills": [
     "ai",
-    "documentation",
-    "customer",
+    "quality",
+    "testing",
     "support",
-    "english",
     "product",
+    "api",
+    "prompt",
     "remote"
    ],
    "contract": false,
@@ -1041,33 +1016,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "jumio-sales-solutions-engineer",
-   "title": "Sales Solutions Engineer",
-   "company": "Jumio",
-   "category": "Non-coding tech (high pay)",
-   "score": 85,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/jumio-sales-solutions-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-19",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "customer",
-    "communication",
-    "product",
-    "api",
-    "saas",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-23T21:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "affirm-customer-advocacy-associate-ii",
    "title": "Customer Advocacy Associate II",
    "company": "Affirm",
@@ -1095,32 +1043,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "hyre-ai-automation-engineer",
-   "title": "AI Automation Engineer",
-   "company": "Hyre",
-   "category": "AI-assisted developer (full stack)",
-   "score": 85,
-   "location": "Remote, Argentina, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, South Africa, Venezuela",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/hyre/jobs/ai-automation-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "ai",
-    "product",
-    "python",
-    "github",
-    "remote",
-    "react",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "zscaler-customer-support-associate-i",
    "title": "Customer Support Associate I",
    "company": "Zscaler",
@@ -1144,6 +1066,32 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "gitlab-customer-success-latam",
+   "title": "Customer Success LATAM",
+   "company": "GitLab",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-03",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "english",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-03T11:30+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
   },
   {
    "id": "beyondtrust-technical-support-engineer",
@@ -1275,7 +1223,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1407,33 +1355,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T23:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "veracode-performance-test-engineer",
-   "title": "Performance Test Engineer",
-   "company": "Veracode",
-   "category": "QA / testing",
-   "score": 81,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/veracode-performance-test-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-19",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "communication",
-    "product",
-    "sql",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-19T21:29+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1582,7 +1503,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1760,6 +1681,28 @@
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "mashreq-associate-operations-reconciliation",
+   "title": "Associate Operations - Reconciliation",
+   "company": "Mashreq",
+   "category": "Trainee / graduate program",
+   "score": 77,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/mashreq/jobs/associate-operations-reconciliation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "support",
+    "communication",
+    "prompt"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T14:59+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
