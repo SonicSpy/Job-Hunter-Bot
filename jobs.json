@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T06:50+00:00",
- "count": 67,
- "new_this_run": 8,
+ "updated": "2026-12-11T00:06+00:00",
+ "count": 71,
+ "new_this_run": 7,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -162,7 +162,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -218,6 +218,60 @@
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "supabase-software-engineer-spark-apac",
+   "title": "Software Engineer - Spark (APAC)",
+   "company": "Supabase",
+   "category": "AI-assisted developer (full stack)",
+   "score": 98,
+   "location": "Remote, APAC",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+   "source": "Company careers (Ashby)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "ai",
+    "support",
+    "product",
+    "api",
+    "sql",
+    "remote",
+    "supabase",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "quantum-strides-llc-product-business-analyst-saas-products-remote-wfh",
+   "title": "Product Business Analyst- SaaS Products (Remote, WFH)",
+   "company": "Quantum Strides LLC",
+   "category": "Non-coding tech (high pay)",
+   "score": 96,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/quantum-strides-llc/jobs/product-business-analyst-saas-products-remote-wfh?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "jira",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "reddit-front-end-software-engineer-consumer-engineering",
@@ -294,7 +348,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -321,6 +375,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "bradken-software-developer",
+   "title": "Software Developer",
+   "company": "Bradken",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/bradken/jobs/software-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "sql",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -426,7 +507,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -451,7 +532,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -560,6 +641,32 @@
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "smart-working-ai-trainer-software-engineering-remote-full-time-mv001",
+   "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
+   "company": "Smart Working",
+   "category": "AI evaluation / AI trainer",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/smart-working/jobs/ai-trainer-software-engineering-remote-full-time-mv001?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "product",
+    "github",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "vercel-customer-support-engineer",
@@ -746,58 +853,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "clipboard-onboarding-documents-associate",
-   "title": "Onboarding Documents Associate",
-   "company": "Clipboard",
-   "category": "Trainee / graduate program",
-   "score": 89,
-   "location": "Remote, APAC",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/160713-onboarding-documents-associate",
-   "source": "Jobicy (find company link before applying)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "zscaler-customer-support-associate-i",
-   "title": "Customer Support Associate I",
-   "company": "Zscaler",
-   "category": "Trainee / graduate program",
-   "score": 88,
-   "location": "Bangalore, IND; Mohali, IND",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263575007",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "gitlab-customer-success-latam",
    "title": "Customer Success LATAM",
    "company": "GitLab",
@@ -932,60 +987,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "volga-partners-ai-ml-engineer-production-ai-llm-systems-india",
-   "title": "AI/ML Engineer - Production AI & LLM Systems (India)",
-   "company": "Volga Partners",
-   "category": "AI evaluation / AI trainer",
-   "score": 86,
-   "location": "Remote, Asia Only",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-18",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "api"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-18T13:08+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "cribl-customer-success-engineer-northeast",
-   "title": "Customer Success Engineer, Northeast",
-   "company": "Cribl",
-   "category": "Non-coding tech (high pay)",
-   "score": 86,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "onboarding",
-    "remote",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "bitwarden-implementation-engineer-customer-support-apac",
    "title": "Implementation Engineer, Customer Support (APAC)",
    "company": "Bitwarden",
@@ -1094,31 +1095,55 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "cadence-health-outbound-patient-enrollment-specialist-new-college-graduate",
-   "title": "Outbound Patient Enrollment Specialist (New College Graduate)",
-   "company": "Cadence Health",
-   "category": "Trainee / graduate program",
-   "score": 84,
-   "location": "Remote, Anywhere in the World",
+   "id": "hyre-ai-automation-engineer",
+   "title": "AI Automation Engineer",
+   "company": "Hyre",
+   "category": "AI-assisted developer (full stack)",
+   "score": 85,
+   "location": "Remote, Argentina, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, South Africa, Venezuela",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-24",
+   "url": "https://himalayas.app/companies/hyre/jobs/ai-automation-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "ai",
+    "product",
+    "python",
+    "github",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "zscaler-customer-support-associate-i",
+   "title": "Customer Support Associate I",
+   "company": "Zscaler",
+   "category": "Trainee / graduate program",
+   "score": 84,
+   "location": "Bangalore, IND; Mohali, IND",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263575007",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-02",
    "matched_skills": [
     "ai",
     "quality",
     "customer",
     "support",
-    "communication",
-    "english",
     "product",
-    "gemini"
+    "analysis"
    ],
    "contract": false,
-   "first_seen": "2026-11-24T17:39+00:00",
+   "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
-   "verified": "Link checked, still open"
+   "verified": "Live on company careers page"
   },
   {
    "id": "beyondtrust-technical-support-engineer",
@@ -1143,7 +1168,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1201,31 +1226,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "carrot-software-engineer",
-   "title": "Software Engineer",
-   "company": "Carrot",
-   "category": "AI-assisted developer (full stack)",
-   "score": 83,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "samsara-customer-success-adoption-specialist",
    "title": "Customer Success Adoption Specialist",
    "company": "Samsara",
@@ -1250,6 +1250,32 @@
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "solvative-junior-boomi-developer",
+   "title": "Junior Boomi Developer",
+   "company": "Solvative",
+   "category": "Trainee / graduate program",
+   "score": 83,
+   "location": "Remote, Asia Only",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "sql",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1302,6 +1328,33 @@
    ],
    "contract": false,
    "first_seen": "2026-11-22T19:34+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "cribl-customer-success-engineer-northeast",
+   "title": "Customer Success Engineer, Northeast",
+   "company": "Cribl",
+   "category": "Non-coding tech (high pay)",
+   "score": 82,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1509,6 +1562,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "skydio-field-marketing-associate",
+   "title": "Field Marketing Associate",
+   "company": "Skydio",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "mercury-customer-support-specialist-risk",
    "title": "Customer Support Specialist - Risk",
    "company": "Mercury",
@@ -1615,6 +1692,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "carrot-software-engineer",
+   "title": "Software Engineer",
+   "company": "Carrot",
+   "category": "AI-assisted developer (full stack)",
+   "score": 79,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-02",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-03T11:30+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "paytm-service-operation-associate",
    "title": "Service Operation - Associate",
    "company": "Paytm",
@@ -1634,7 +1736,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
