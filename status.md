@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed or ghost jobs removed: 0
+Last run 2026-12-13T13:23+00:00 · raw jobs read: 13630 · matches: 69 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
@@ -8,7 +8,7 @@ Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 38
-- weworkremotely: 1926
+- weworkremotely: 1927
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -73,7 +73,7 @@ Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed
 | Dukaan | not found | 0 | add careers link manually if needed |
 | Duolingo | greenhouse | 62 | ok |
 | EA | not found | 0 | add careers link manually if needed |
-| Elastic | greenhouse | 347 | ok |
+| Elastic | greenhouse | 346 | ok |
 | Electronic Arts | not found | 0 | add careers link manually if needed |
 | Embracer | not found | 0 | add careers link manually if needed |
 | Epic Games | greenhouse | 106 | ok |
@@ -104,7 +104,7 @@ Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed
 | Go Digit | not found | 0 | add careers link manually if needed |
 | Gojek | not found | 0 | add careers link manually if needed |
 | Grab | smartrecruiters | 100 | ok |
-| Grafana Labs | greenhouse | 118 | ok |
+| Grafana Labs | greenhouse | 116 | ok |
 | Grammarly | not found | 0 | add careers link manually if needed |
 | Great Learning | not found | 0 | add careers link manually if needed |
 | Groww | greenhouse | 11 | ok |
@@ -202,7 +202,7 @@ Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 8 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 343 | ok |
+| Okta | greenhouse | 342 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
 | OpenAI | ashby | 904 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 10
+Telegram: sent 5
