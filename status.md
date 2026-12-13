@@ -1,19 +1,19 @@
 # Bot health
 
-Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed or ghost jobs removed: 0
+Last run 2026-12-13T00:04+00:00 · raw jobs read: 13633 · matches: 74 · closed or ghost jobs removed: 0
 
 ## Remote boards
-- remotive: 195
+- remotive: 180
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 39
-- weworkremotely: 1885
+- workingnomads: 38
+- weworkremotely: 1926
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
 |---|---|---|---|
-| 2K | greenhouse | 77 | ok |
+| 2K | greenhouse | 78 | ok |
 | 99 Games | not found | 0 | add careers link manually if needed |
 | Acko | not found | 0 | add careers link manually if needed |
 | Activision Blizzard | not found | 0 | add careers link manually if needed |
@@ -54,9 +54,9 @@ Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed
 | Classplus | not found | 0 | add careers link manually if needed |
 | Cleartrip | not found | 0 | add careers link manually if needed |
 | CleverTap | not found | 0 | add careers link manually if needed |
-| Cloudflare | greenhouse | 553 | ok |
+| Cloudflare | greenhouse | 551 | ok |
 | Coding Ninjas | not found | 0 | add careers link manually if needed |
-| Cohere | ashby | 114 | ok |
+| Cohere | ashby | 117 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
 | Confluent | ashby | 0 | ok |
 | Coursera | greenhouse | 44 | ok |
@@ -104,7 +104,7 @@ Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed
 | Go Digit | not found | 0 | add careers link manually if needed |
 | Gojek | not found | 0 | add careers link manually if needed |
 | Grab | smartrecruiters | 100 | ok |
-| Grafana Labs | greenhouse | 123 | ok |
+| Grafana Labs | greenhouse | 118 | ok |
 | Grammarly | not found | 0 | add careers link manually if needed |
 | Great Learning | not found | 0 | add careers link manually if needed |
 | Groww | greenhouse | 11 | ok |
@@ -202,9 +202,9 @@ Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 8 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 345 | ok |
+| Okta | greenhouse | 343 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 905 | ok |
+| OpenAI | ashby | 904 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
@@ -267,7 +267,7 @@ Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed
 | Spinny | not found | 0 | add careers link manually if needed |
 | Sprinklr | not found | 0 | add careers link manually if needed |
 | Stillfront | not found | 0 | add careers link manually if needed |
-| Stripe | greenhouse | 734 | ok |
+| Stripe | greenhouse | 732 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
 | Supabase | ashby | 80 | ok |
@@ -289,7 +289,7 @@ Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed
 | Toptal | lever | 22 | ok |
 | Treebo | not found | 0 | add careers link manually if needed |
 | Turing | greenhouse | 30 | ok |
-| Twilio | greenhouse | 109 | ok |
+| Twilio | greenhouse | 111 | ok |
 | Twitch | greenhouse | 50 | ok |
 | Uber | not found | 0 | add careers link manually if needed |
 | Ubisoft | not found | 0 | add careers link manually if needed |
@@ -321,11 +321,11 @@ Last run 2026-12-12T07:41+00:00 · raw jobs read: 13613 · matches: 66 · closed
 | Zluri | not found | 0 | add careers link manually if needed |
 | Zoho | not found | 0 | add careers link manually if needed |
 | Zomato | not found | 0 | add careers link manually if needed |
-| Zscaler | greenhouse | 347 | ok |
+| Zscaler | greenhouse | 348 | ok |
 | Zupee | not found | 0 | add careers link manually if needed |
 | Zynga | not found | 0 | add careers link manually if needed |
 | ixigo | smartrecruiters | 9 | ok |
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 5
+Telegram: sent 10
