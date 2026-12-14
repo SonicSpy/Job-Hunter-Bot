@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T05:01+00:00",
+ "updated": "2026-12-14T22:32+00:00",
  "count": 67,
- "new_this_run": 5,
+ "new_this_run": 7,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -189,62 +189,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "figma-customer-support-specialist-bengaluru-india",
-   "title": "Customer Support Specialist (Bengaluru, India)",
-   "company": "Figma",
-   "category": "Non-coding tech (high pay)",
-   "score": 98,
-   "location": "Bengaluru, India",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/figma/jobs/6280488004?gh_jid=6280488004",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "prompt",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "supabase-software-engineer-spark-apac",
-   "title": "Software Engineer - Spark (APAC)",
-   "company": "Supabase",
-   "category": "AI-assisted developer (full stack)",
-   "score": 98,
-   "location": "Remote, APAC",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
-   "source": "Company careers (Ashby)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "ai",
-    "support",
-    "product",
-    "api",
-    "sql",
-    "remote",
-    "supabase",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "mercury-software-engineer-product",
@@ -301,32 +247,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "stripe-people-support-associate-talent-mobility",
-   "title": "People Support Associate (Talent Mobility)",
-   "company": "Stripe",
-   "category": "Trainee / graduate program",
-   "score": 95,
-   "location": "Bengaluru",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://stripe.com/jobs/search?gh_jid=8447237",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "jira",
-    "remote",
-    "stripe",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "gitlab-quality-assurance-engineer",
    "title": "Quality Assurance Engineer",
    "company": "GitLab",
@@ -352,6 +272,108 @@
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "supabase-software-engineer-spark-apac",
+   "title": "Software Engineer - Spark (APAC)",
+   "company": "Supabase",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, APAC",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+   "source": "Company careers (Ashby)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "ai",
+    "support",
+    "product",
+    "api",
+    "sql",
+    "remote",
+    "supabase",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
+   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
+   "company": "Cloudflare",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-14",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "cloudflare-forward-deployed-engineer-professional-services-zero-trust-cf1",
+   "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
+   "company": "Cloudflare",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-14",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "pirsonal-node-js-developer",
+   "title": "Node.js Developer",
+   "company": "Pirsonal",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, Afghanistan, Albania, Andorra, Armenia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, Brunei Darussalam, Bulgaria, Cambodia, China, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Moldova, Monaco, Mongolia, Montenegro, Myanmar, Nepal, Netherlands, North Macedonia, Norway, Oman, Pakistan, Palestine, State of, Philippines, Poland, Portugal, Qatar, Romania, Russian Federation, San Marino, Saudi Arabia, Serbia, Singapore, Slovakia, Slovenia, South Korea, Spain, Sri Lanka, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Vietnam, Yemen, Åland Islands",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/pirsonal/jobs/node-js-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-14",
+   "matched_skills": [
+    "testing",
+    "documentation",
+    "support",
+    "english",
+    "product",
+    "remote",
+    "react",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "affirm-implementation-specialist-i",
@@ -406,56 +428,6 @@
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "stripe-people-support-associate-core-ops",
-   "title": "People Support Associate (Core Ops)",
-   "company": "Stripe",
-   "category": "Trainee / graduate program",
-   "score": 92,
-   "location": "Bangalore",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://stripe.com/jobs/search?gh_jid=8447255",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "communication",
-    "english",
-    "prompt",
-    "stripe"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "stripe-people-support-associate-recruitment-coordination",
-   "title": "People Support Associate (Recruitment Coordination)",
-   "company": "Stripe",
-   "category": "Trainee / graduate program",
-   "score": 92,
-   "location": "Bengaluru",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://stripe.com/jobs/search?gh_jid=8447243",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "support",
-    "communication",
-    "fresher",
-    "stripe",
-    "player",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "smartsheet-software-engineer-ii-ai-experience-remote-eligible",
@@ -539,6 +511,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "stripe-people-support-associate-talent-mobility",
+   "title": "People Support Associate (Talent Mobility)",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 91,
+   "location": "Bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447237",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "jira",
+    "remote",
+    "stripe",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "smartsheet-technical-support-specialist-ii-12-month-ftc",
    "title": "Technical Support Specialist II (12 month FTC)",
    "company": "Smartsheet",
@@ -587,7 +585,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -612,8 +610,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "duolingo-telugu-localization-translator-localization",
+   "title": "Telugu Localization Translator (Localization)",
+   "company": "Duolingo",
+   "category": "Gaming",
+   "score": 91,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-08",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "english",
+    "telugu",
+    "product",
+    "localization"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "supabase-software-engineer-pipelines",
@@ -694,6 +717,56 @@
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "stripe-people-support-associate-core-ops",
+   "title": "People Support Associate (Core Ops)",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Bangalore",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447255",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "english",
+    "prompt",
+    "stripe"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "stripe-people-support-associate-recruitment-coordination",
+   "title": "People Support Associate (Recruitment Coordination)",
+   "company": "Stripe",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447243",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "support",
+    "communication",
+    "fresher",
+    "stripe",
+    "player",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "samsara-associate-sales-engineer-se-desk-northeast",
@@ -803,30 +876,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "benchmark-construction-technology-corp-junior-software-engineer-backend-and-optimisation",
-   "title": "Junior Software Engineer - Backend and Optimisation",
-   "company": "Benchmark Construction Technology Corp",
-   "category": "AI-assisted developer (full stack)",
-   "score": 87,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-software-engineer-backend-and-optimisation?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-13",
-   "matched_skills": [
-    "testing",
-    "support",
-    "product",
-    "analysis",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
    "title": "Associate, Regulatory Reporting & Data Specialist",
    "company": "Upstart",
@@ -902,31 +951,6 @@
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "sage-associate-managing-editor",
-   "title": "Associate Managing Editor",
-   "company": "Sage",
-   "category": "Trainee / graduate program",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-13",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "communication",
-    "product",
-    "analysis",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1137,112 +1161,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "solvative-junior-boomi-developer",
-   "title": "Junior Boomi Developer",
-   "company": "Solvative",
-   "category": "Trainee / graduate program",
-   "score": 83,
-   "location": "Remote, Asia Only",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "testing",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "sql",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "celonis-applied-ai-value-consultant",
-   "title": "Applied AI Value Consultant",
-   "company": "Celonis",
-   "category": "AI-assisted developer (full stack)",
-   "score": 82,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/celonis-applied-ai-value-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-22",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-22T11:17+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "samsara-ai-engineer-customer-success",
-   "title": "AI Engineer, Customer Success",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 82,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-ai-engineer-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-22",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "prompt",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-22T19:34+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "cribl-customer-success-engineer-northeast",
-   "title": "Customer Success Engineer, Northeast",
-   "company": "Cribl",
-   "category": "Non-coding tech (high pay)",
-   "score": 82,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/cribl-customer-success-engineer-northeast?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "onboarding",
-    "remote",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1557,6 +1475,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "solvative-junior-boomi-developer",
+   "title": "Junior Boomi Developer",
+   "company": "Solvative",
+   "category": "Trainee / graduate program",
+   "score": 79,
+   "location": "Remote, Asia Only",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "sql",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-11T00:06+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "tebra-associate-risk-operations-analyst",
    "title": "Associate Risk Operations Analyst",
    "company": "Tebra",
@@ -1603,30 +1547,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-12T07:41+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "instacart-sales-associate",
-   "title": "Sales Associate",
-   "company": "Instacart",
-   "category": "Trainee / graduate program",
-   "score": 76,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "product",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1678,29 +1598,24 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "elation-health-sales-engineer-billing",
-   "title": "Sales Engineer - Billing",
-   "company": "Elation Health",
+   "id": "cred-business-analyst-business-finance-strategy-and-ir",
+   "title": "business analyst – business finance, strategy, and ir",
+   "company": "CRED",
    "category": "Non-coding tech (high pay)",
-   "score": 73,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
+   "score": 75,
+   "location": "bengaluru",
+   "mode": "On-site",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/elation-health-sales-engineer-billing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-22",
+   "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-11",
    "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "remote",
-    "player"
+    "community"
    ],
    "contract": false,
-   "first_seen": "2026-11-22T11:17+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
   },
   {
    "id": "alliants-limited-customer-success-executive-apac-middle-east",
@@ -1729,6 +1644,49 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "cred-associate-legal-counsel",
+   "title": "associate legal counsel",
+   "company": "CRED",
+   "category": "Trainee / graduate program",
+   "score": 73,
+   "location": "bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-10",
+   "matched_skills": [
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "hillside-assets-limited-entry-level-market-specialist-full-training-provide",
+   "title": "Entry Level Market Specialist ( Full Training Provide",
+   "company": "HILLSIDE ASSETS LIMITED",
+   "category": "Trainee / graduate program",
+   "score": 73,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "USD 50000-70000 / year",
+   "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-08",
+   "matched_skills": [
+    "support",
+    "onboarding",
+    "entry level",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "meesho-trainee-recruitment-coordinator",
    "title": "Trainee - Recruitment Coordinator",
    "company": "Meesho",
@@ -1748,6 +1706,30 @@
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "instacart-sales-associate",
+   "title": "Sales Associate",
+   "company": "Instacart",
+   "category": "Trainee / graduate program",
+   "score": 72,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-06",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "product",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-06T13:25+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
   }
  ]
 }
