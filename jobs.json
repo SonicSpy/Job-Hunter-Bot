@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T22:32+00:00",
- "count": 67,
- "new_this_run": 7,
+ "updated": "2026-12-15T16:46+00:00",
+ "count": 66,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -39,9 +39,9 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
+   "posted": "2026-12-14",
    "matched_skills": [
     "ai",
     "quality",
@@ -109,6 +109,60 @@
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "micro1-ai-trainer-physical-sciences",
+   "title": "AI Trainer (Physical Sciences)",
+   "company": "micro1",
+   "category": "AI evaluation / AI trainer",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-15",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "support",
+    "analysis",
+    "dataset",
+    "onboarding",
+    "python"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-15T16:46+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "micro1-ai-trainer-ml-engineering",
+   "title": "AI Trainer (ML Engineering)",
+   "company": "micro1",
+   "category": "AI evaluation / AI trainer",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-15",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "support",
+    "dataset",
+    "onboarding",
+    "python",
+    "github"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-15T16:46+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -190,6 +244,33 @@
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "appetiser-apps-junior-full-stack-developer",
+   "title": "Junior Full-Stack Developer",
+   "company": "Appetiser Apps",
+   "category": "AI-assisted developer (full stack)",
+   "score": 99,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "AUD 420-600 / year",
+   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-15",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "product",
+    "api",
+    "postman",
+    "sql",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-15T16:46+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -321,57 +402,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T22:32+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
-   "id": "cloudflare-forward-deployed-engineer-professional-services-zero-trust-cf1",
-   "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
-   "company": "Cloudflare",
+   "id": "omnistrate-front-end-engineer",
+   "title": "Front End Engineer",
+   "company": "Omnistrate",
    "category": "AI-assisted developer (full stack)",
    "score": 94,
-   "location": "Distributed",
+   "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-14",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": true,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "pirsonal-node-js-developer",
-   "title": "Node.js Developer",
-   "company": "Pirsonal",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Remote, Afghanistan, Albania, Andorra, Armenia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, Brunei Darussalam, Bulgaria, Cambodia, China, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Moldova, Monaco, Mongolia, Montenegro, Myanmar, Nepal, Netherlands, North Macedonia, Norway, Oman, Pakistan, Palestine, State of, Philippines, Poland, Portugal, Qatar, Romania, Russian Federation, San Marino, Saudi Arabia, Serbia, Singapore, Slovakia, Slovenia, South Korea, Spain, Sri Lanka, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Vietnam, Yemen, Åland Islands",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/pirsonal/jobs/node-js-developer?utm_source=api",
+   "url": "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-14",
+   "posted": "2026-12-15",
    "matched_skills": [
+    "quality",
+    "test case",
     "testing",
-    "documentation",
-    "support",
-    "english",
+    "communication",
     "product",
+    "saas",
     "remote",
-    "react",
-    "javascript"
+    "react"
    ],
    "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
+   "first_seen": "2026-12-15T16:46+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -561,81 +618,6 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
-   "title": "Presales Customer Engineer (based in Brisbane)",
-   "company": "Cloudflare",
-   "category": "Non-coding tech (high pay)",
-   "score": 91,
-   "location": "Distributed",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "documentation",
-    "customer",
-    "product",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "cloudflare-presales-customer-engineer-based-in-new-zealand",
-   "title": "Presales Customer Engineer (based in New Zealand)",
-   "company": "Cloudflare",
-   "category": "Non-coding tech (high pay)",
-   "score": 91,
-   "location": "Distributed",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "documentation",
-    "customer",
-    "product",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "duolingo-telugu-localization-translator-localization",
-   "title": "Telugu Localization Translator (Localization)",
-   "company": "Duolingo",
-   "category": "Gaming",
-   "score": 91,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
-   "source": "RemoteOK (find company link before applying)",
-   "posted": "2026-12-08",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "english",
-    "telugu",
-    "product",
-    "localization"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -876,6 +858,56 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
+   "title": "Presales Customer Engineer (based in Brisbane)",
+   "company": "Cloudflare",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "documentation",
+    "customer",
+    "product",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T05:01+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "cloudflare-presales-customer-engineer-based-in-new-zealand",
+   "title": "Presales Customer Engineer (based in New Zealand)",
+   "company": "Cloudflare",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "documentation",
+    "customer",
+    "product",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T05:01+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
    "title": "Associate, Regulatory Reporting & Data Specialist",
    "company": "Upstart",
@@ -950,33 +982,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "bitwarden-implementation-engineer-customer-support-apac",
-   "title": "Implementation Engineer, Customer Support (APAC)",
-   "company": "Bitwarden",
-   "category": "Non-coding tech (high pay)",
-   "score": 85,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/bitwarden-implementation-engineer-customer-support-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-23",
-   "matched_skills": [
-    "customer",
-    "support",
-    "english",
-    "product",
-    "sql",
-    "docker",
-    "github",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-23T08:59+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1598,26 +1603,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "cred-business-analyst-business-finance-strategy-and-ir",
-   "title": "business analyst – business finance, strategy, and ir",
-   "company": "CRED",
-   "category": "Non-coding tech (high pay)",
-   "score": 75,
-   "location": "bengaluru",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-   "source": "Company careers (Lever)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": true,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "alliants-limited-customer-success-executive-apac-middle-east",
    "title": "Customer Success Executive (APAC & Middle East)",
    "company": "Alliants Limited",
@@ -1660,31 +1645,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T22:32+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "hillside-assets-limited-entry-level-market-specialist-full-training-provide",
-   "title": "Entry Level Market Specialist ( Full Training Provide",
-   "company": "HILLSIDE ASSETS LIMITED",
-   "category": "Trainee / graduate program",
-   "score": 73,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "USD 50000-70000 / year",
-   "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
-   "source": "RemoteOK (find company link before applying)",
-   "posted": "2026-12-08",
-   "matched_skills": [
-    "support",
-    "onboarding",
-    "entry level",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "meesho-trainee-recruitment-coordinator",
@@ -1730,6 +1692,26 @@
    "first_seen": "2026-12-06T13:25+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "cred-business-analyst-business-finance-strategy-and-ir",
+   "title": "business analyst – business finance, strategy, and ir",
+   "company": "CRED",
+   "category": "Non-coding tech (high pay)",
+   "score": 71,
+   "location": "bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   }
  ]
 }
