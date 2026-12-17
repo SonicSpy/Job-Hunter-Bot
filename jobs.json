@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T14:23+00:00",
- "count": 59,
- "new_this_run": 2,
+ "updated": "2026-12-17T19:43+00:00",
+ "count": 58,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -39,9 +39,9 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-01",
+   "posted": "2026-12-14",
    "matched_skills": [
     "ai",
     "quality",
@@ -112,60 +112,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "sezzle-software-engineer-ii-with-accounting-experience-argentina",
-   "title": "Software Engineer II with Accounting Experience (Argentina)",
-   "company": "Sezzle",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-13",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "mercury-software-engineer-product",
-   "title": "Software Engineer - Product",
-   "company": "Mercury",
-   "category": "AI-assisted developer (full stack)",
-   "score": 97,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "product",
-    "saas",
-    "remote",
-    "react",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "mercury-software-engineer-ai-experiences",
    "title": "Software Engineer - AI Experiences",
    "company": "Mercury",
@@ -216,6 +162,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "sezzle-software-engineer-ii-with-accounting-experience-argentina",
+   "title": "Software Engineer II with Accounting Experience (Argentina)",
+   "company": "Sezzle",
+   "category": "AI-assisted developer (full stack)",
+   "score": 95,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-13",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -298,6 +271,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "mercury-software-engineer-product",
+   "title": "Software Engineer - Product",
+   "company": "Mercury",
+   "category": "AI-assisted developer (full stack)",
+   "score": 93,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "product",
+    "saas",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "databricks-forward-deployed-engineer-fde",
    "title": "Forward Deployed Engineer (FDE)",
    "company": "Databricks",
@@ -348,7 +348,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-17T14:23+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -457,33 +457,6 @@
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "smartsheet-technical-support-specialist-ii-12-month-ftc",
-   "title": "Technical Support Specialist II (12 month FTC)",
-   "company": "Smartsheet",
-   "category": "Non-coding tech (high pay)",
-   "score": 91,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "hevo-data-solutions-engineer",
@@ -695,60 +668,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "samsara-associate-sales-engineer-se-desk-northeast",
-   "title": "Associate Sales Engineer, SE Desk - Northeast",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-northeast?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-25",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-25T22:29+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "samsara-associate-sales-engineer-se-desk-mid-west",
-   "title": "Associate Sales Engineer, SE Desk - Mid West",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-mid-west?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-25",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-25T22:29+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "samsara-associate-sales-engineer-se-desk-tola",
    "title": "Associate Sales Engineer, SE Desk - TOLA",
    "company": "Samsara",
@@ -800,6 +719,33 @@
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "smartsheet-technical-support-specialist-ii-12-month-ftc",
+   "title": "Technical Support Specialist II (12 month FTC)",
+   "company": "Smartsheet",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-10T06:50+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
   },
   {
    "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
@@ -956,6 +902,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "chainguard-gsi-partner-sales-engineer-india",
+   "title": "GSI Partner Sales Engineer - India",
+   "company": "Chainguard",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/chainguard/jobs/gsi-partner-sales-engineer-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T19:43+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "tailscale-forward-deployed-engineer",
    "title": "Forward Deployed Engineer",
    "company": "Tailscale",
@@ -1107,7 +1078,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-17T14:23+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
