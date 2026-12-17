@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T07:15+00:00",
- "count": 58,
- "new_this_run": 1,
+ "updated": "2026-12-17T14:23+00:00",
+ "count": 59,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -220,33 +220,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-quality-assurance-engineer",
-   "title": "Quality Assurance Engineer",
-   "company": "GitLab",
-   "category": "QA / testing",
-   "score": 94,
-   "location": "Bangalore, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "supabase-software-engineer-spark-apac",
    "title": "Software Engineer - Spark (APAC)",
    "company": "Supabase",
@@ -352,29 +325,29 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "newsweek-qa-engineer",
-   "title": "QA Engineer",
-   "company": "Newsweek",
+   "id": "velocix-solutions-usa-inc-qa-automation-engineer",
+   "title": "QA Automation Engineer",
+   "company": "Velocix Solutions USA Inc.",
    "category": "QA / testing",
    "score": 92,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api",
+   "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/qa-automation-engineer-7422070892?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-17",
    "matched_skills": [
     "ai",
     "quality",
+    "test case",
     "testing",
-    "documentation",
+    "customer",
     "support",
-    "product",
-    "api",
-    "analysis"
+    "communication",
+    "product"
    ],
    "contract": false,
-   "first_seen": "2026-12-17T07:15+00:00",
+   "first_seen": "2026-12-17T14:23+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -563,6 +536,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "gitlab-quality-assurance-engineer",
+   "title": "Quality Assurance Engineer",
+   "company": "GitLab",
+   "category": "QA / testing",
+   "score": 90,
+   "location": "Bangalore, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-09",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
@@ -1084,6 +1084,30 @@
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "international-rescue-committee-external-evaluation-of-the-mma-strategy-implementation-2025",
+   "title": "External Evaluation of the MMA Strategy Implementation (2025–2030)",
+   "company": "International Rescue Committee",
+   "category": "AI evaluation / AI trainer",
+   "score": 82,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/international-rescue-committee/jobs/external-evaluation-of-the-mma-strategy-implementation-2025-2030?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "evaluation",
+    "communication",
+    "product",
+    "analysis",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-17T14:23+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
