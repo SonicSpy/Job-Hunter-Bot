@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T18:55+00:00",
- "count": 58,
- "new_this_run": 2,
+ "updated": "2026-12-17T00:55+00:00",
+ "count": 67,
+ "new_this_run": 10,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -109,6 +109,33 @@
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "arting-digital-full-stack-engineer",
+   "title": "Full Stack Engineer",
+   "company": "Arting Digital",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/arting-digital/jobs/full-stack-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "ai",
+    "api",
+    "sql",
+    "prompt",
+    "python",
+    "docker",
+    "remote",
+    "react"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -587,35 +614,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-16T18:55+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "proarch-qa-engineer",
-   "title": "QA Engineer",
-   "company": "ProArch",
-   "category": "QA / testing",
-   "score": 89,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/proarch/jobs/qa-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-16",
-   "matched_skills": [
-    "quality",
-    "test case",
-    "manual testing",
-    "testing",
-    "support",
-    "sql",
-    "dataset",
-    "python"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-16T18:55+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "reddit-full-stack-software-engineer-signals",
@@ -852,6 +852,30 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "ascendion-python-ai-engineer",
+   "title": "Python AI Engineer",
+   "company": "Ascendion",
+   "category": "AI-assisted developer (full stack)",
+   "score": 87,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/ascendion/jobs/python-ai-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "ai",
+    "product",
+    "prompt",
+    "python",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "carrot-it-support-specialist",
    "title": "IT Support Specialist",
    "company": "Carrot",
@@ -953,6 +977,31 @@
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "m-ller-s-solutions-presales-consultant",
+   "title": "Presales Consultant",
+   "company": "Müller`s Solutions",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/muller-s-solutions/jobs/presales-consultant?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1218,6 +1267,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "spotter-labs-driver-support-specialist",
+   "title": "Driver Support Specialist",
+   "company": "Spotter Labs",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/spotter-labs/jobs/driver-support-specialist?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "prompt",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "everpure-account-executive-federal-intelligence-community",
    "title": "Account Executive, Federal (Intelligence Community)",
    "company": "Everpure",
@@ -1374,6 +1448,28 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "saks-off-5th-trainee-bank-card-admin",
+   "title": "Trainee, Bank Card Admin",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 77,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-bank-card-admin?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "documentation",
+    "customer",
+    "communication"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "paytm-service-operation-associate",
    "title": "Service Operation - Associate",
    "company": "Paytm",
@@ -1421,6 +1517,27 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "saks-off-5th-trainee-product-copy-writer",
+   "title": "Trainee - Product copy writer",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 74,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-product-copy-writer-6854462349?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "customer",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "cred-associate-legal-counsel",
    "title": "associate legal counsel",
    "company": "CRED",
@@ -1439,6 +1556,28 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "24-hours-group-web-developer-india",
+   "title": "Web Developer (India)",
+   "company": "24 Hours Group",
+   "category": "AI-assisted developer (full stack)",
+   "score": 73,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/24-hours-group/jobs/web-developer-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "communication",
+    "english",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "meesho-trainee-recruitment-coordinator",
@@ -1504,6 +1643,66 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "saks-off-5th-trainee-expense-payables",
+   "title": "Trainee Expense Payables",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-expense-payables-2962494060?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "saks-off-5th-trainee-risk-operations",
+   "title": "Trainee, Risk Operations",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-risk-operations-7172991566?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "saks-off-5th-trainee-vendor-relations",
+   "title": "Trainee, Vendor Relations",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-vendor-relations-4542321142?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T00:55+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   }
  ]
 }
