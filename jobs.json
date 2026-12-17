@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T19:43+00:00",
- "count": 58,
- "new_this_run": 1,
+ "updated": "2026-12-17T23:36+00:00",
+ "count": 61,
+ "new_this_run": 6,
  "jobs": [
   {
    "id": "atlan-ai-native-builder-frontend",
@@ -39,9 +39,9 @@
    "location": "Remote - India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
    "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-14",
+   "posted": "2026-12-01",
    "matched_skills": [
     "ai",
     "quality",
@@ -83,6 +83,60 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "pratham-international-ai-engineer-asr-pradigi-a-pratham-initiative",
+   "title": "AI Engineer - ASR: PraDigi, a Pratham Initiative",
+   "company": "Pratham International",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/pratham-international/jobs/ai-engineer-asr-pradigi-a-pratham-initiative?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "evaluation",
+    "llm",
+    "ai",
+    "quality",
+    "testing",
+    "documentation",
+    "support",
+    "hindi"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T23:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "mintskill-hr-solutions-llp-software-engineer-zoho-developer-on-the-job-trainee",
+   "title": "Software Engineer - Zoho Developer - On the Job Trainee",
+   "company": "Mintskill HR Solutions LLP",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/mintskill-hr-solutions-llp/jobs/software-engineer-zoho-developer-on-the-job-trainee?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "support",
+    "communication",
+    "english",
+    "hindi",
+    "product",
+    "saas"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T23:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "glean-founding-forward-deployed-engineer",
@@ -321,33 +375,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "velocix-solutions-usa-inc-qa-automation-engineer",
-   "title": "QA Automation Engineer",
-   "company": "Velocix Solutions USA Inc.",
-   "category": "QA / testing",
-   "score": 92,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/qa-automation-engineer-7422070892?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-17",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "test case",
-    "testing",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-17T14:23+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -668,6 +695,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "newfold-digital-associate-sales",
+   "title": "Associate Sales",
+   "company": "Newfold Digital",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/newfold-digital/jobs/associate-sales?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "saas",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T23:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "samsara-associate-sales-engineer-se-desk-tola",
    "title": "Associate Sales Engineer, SE Desk - TOLA",
    "company": "Samsara",
@@ -798,6 +852,32 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "vulcury-sales-engineer-india",
+   "title": "Sales Engineer (INDIA)",
+   "company": "Vulcury",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/vulcury/jobs/sales-engineer-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "customer",
+    "communication",
+    "english",
+    "product",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-17T23:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "carrot-it-support-specialist",
    "title": "IT Support Specialist",
    "company": "Carrot",
@@ -822,6 +902,32 @@
    "contract": false,
    "first_seen": "2026-12-05T07:40+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "akamai-technologies-software-engineer-ii-servicenow-developer",
+   "title": "Software Engineer II (ServiceNow Developer)",
+   "company": "Akamai Technologies",
+   "category": "AI-assisted developer (full stack)",
+   "score": 85,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T23:36+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -899,31 +1005,6 @@
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "chainguard-gsi-partner-sales-engineer-india",
-   "title": "GSI Partner Sales Engineer - India",
-   "company": "Chainguard",
-   "category": "Non-coding tech (high pay)",
-   "score": 84,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/chainguard/jobs/gsi-partner-sales-engineer-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-17",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-17T19:43+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1054,30 +1135,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "international-rescue-committee-external-evaluation-of-the-mma-strategy-implementation-2025",
-   "title": "External Evaluation of the MMA Strategy Implementation (2025–2030)",
-   "company": "International Rescue Committee",
-   "category": "AI evaluation / AI trainer",
-   "score": 82,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/international-rescue-committee/jobs/external-evaluation-of-the-mma-strategy-implementation-2025-2030?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-17",
-   "matched_skills": [
-    "evaluation",
-    "communication",
-    "product",
-    "analysis",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-17T14:23+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1499,6 +1556,26 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "saks-off-5th-trainee-digital-item-set-up",
+   "title": "Trainee - Digital Item set-up",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-digital-item-set-up?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-17",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-17T23:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   }
  ]
 }
