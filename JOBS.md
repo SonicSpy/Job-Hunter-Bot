@@ -1,15 +1,15 @@
 # Job matches for Bhargav
 
-Updated 17 Dec 2026, 23:36 UTC · 61 open matches
+Updated 18 Dec 2026, 05:16 UTC · 63 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
 | 100 | [AI Native Builder - Frontend](https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638) | Atlan | Remote | Remote, India | Not listed | 2026-11-26 |
 | 100 | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8414242) | Twilio | Remote | Remote - India | Not listed | 2026-12-01 |
 | 100 | [Forward Deployed Engineer, Frontier Engineering](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6) | Snowflake | Remote | Remote, IN-Bangalore-MSO, IN-Mumbai-MSO | Not listed | 2026-12-03 |
-| 100 | [AI Engineer - ASR: PraDigi, a Pratham Initiative](https://himalayas.app/companies/pratham-international/jobs/ai-engineer-asr-pradigi-a-pratham-initiative?utm_source=api) 🆕 | Pratham International | Remote | Remote, India | Not listed | 2026-12-17 |
-| 100 | [Software Engineer - Zoho Developer - On the Job Trainee](https://himalayas.app/companies/mintskill-hr-solutions-llp/jobs/software-engineer-zoho-developer-on-the-job-trainee?utm_source=api) 🆕 | Mintskill HR Solutions LLP | Remote | Remote, India | Not listed | 2026-12-17 |
+| 100 | [AI Engineer - ASR: PraDigi, a Pratham Initiative](https://himalayas.app/companies/pratham-international/jobs/ai-engineer-asr-pradigi-a-pratham-initiative?utm_source=api) | Pratham International | Remote | Remote, India | Not listed | 2026-12-17 |
 | 99 | [Founding Forward Deployed Engineer](https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Glean | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
+| 99 | [Ubuntu Software Engineer](https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api) 🆕 | Canonical | Remote | Remote, Worldwide | Not listed | 2026-12-18 |
 | 96 | [Software Engineer - AI Experiences](https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 95 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 95 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
@@ -30,15 +30,14 @@ Updated 17 Dec 2026, 23:36 UTC · 61 open matches
 | 88 | [Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Reddit | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
 | 88 | [People Support Associate (Core Ops)](https://stripe.com/jobs/search?gh_jid=8447255) | Stripe | On-site | Bangalore | Not listed | 2026-12-10 |
 | 88 | [People Support Associate (Recruitment Coordination)](https://stripe.com/jobs/search?gh_jid=8447243) | Stripe | On-site | Bengaluru | Not listed | 2026-12-10 |
-| 88 | [Associate Sales](https://himalayas.app/companies/newfold-digital/jobs/associate-sales?utm_source=api) 🆕 | Newfold Digital | Hybrid | Remote, India | Not listed | 2026-12-17 |
+| 88 | [Associate Sales](https://himalayas.app/companies/newfold-digital/jobs/associate-sales?utm_source=api) | Newfold Digital | Hybrid | Remote, India | Not listed | 2026-12-17 |
 | 87 | [Associate Sales Engineer, SE Desk - TOLA](https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-tola?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
 | 87 | [Associate, Marketing Operations](https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432) | Elastic | On-site | Bangalore, India | Not listed | 2026-12-04 |
 | 87 | [Technical Support Specialist II (12 month FTC)](https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 87 | [Presales Customer Engineer (based in Brisbane)](https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
 | 87 | [Presales Customer Engineer (based in New Zealand)](https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
-| 87 | [Sales Engineer (INDIA)](https://himalayas.app/companies/vulcury/jobs/sales-engineer-india?utm_source=api) 🆕 | Vulcury | Remote | Remote, India | Not listed | 2026-12-17 |
 | 85 | [IT Support Specialist](https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-05 |
-| 85 | [Software Engineer II (ServiceNow Developer)](https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer?utm_source=api) 🆕 | Akamai Technologies | Remote | Remote, India | Not listed | 2026-12-17 |
+| 85 | [Software Engineer II (ServiceNow Developer)](https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-servicenow-developer?utm_source=api) | Akamai Technologies | Remote | Remote, India | Not listed | 2026-12-17 |
 | 84 | [Customer Support Associate I](https://job-boards.greenhouse.io/zscaler/jobs/5263575007) | Zscaler | Hybrid | Bangalore, IND; Mohali, IND | Not listed | 2026-12-02 |
 | 84 | [Customer Success LATAM](https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
 | 84 | [Customer Success Engineer, MEA](https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
@@ -64,4 +63,7 @@ Updated 17 Dec 2026, 23:36 UTC · 61 open matches
 | 72 | [Trainee - Recruitment Coordinator](https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c) | Meesho | On-site | Bangalore, Karnataka | Not listed | 2026-12-02 |
 | 72 | [Sales Associate](https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Instacart | Remote | Remote, Anywhere in the World | Not listed | 2026-12-06 |
 | 71 | [business analyst – business finance, strategy, and ir](https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f) | CRED | On-site | bengaluru | Not listed | 2026-12-11 |
-| 71 | [Trainee - Digital Item set-up](https://himalayas.app/companies/saks-off-5th/jobs/trainee-digital-item-set-up?utm_source=api) 🆕 | Saks OFF 5TH | Remote | Remote, India | Not listed | 2026-12-17 |
+| 71 | [Trainee - Digital Item set-up](https://himalayas.app/companies/saks-off-5th/jobs/trainee-digital-item-set-up?utm_source=api) | Saks OFF 5TH | Remote | Remote, India | Not listed | 2026-12-17 |
+| 71 | [Trainee, Capital Payables](https://himalayas.app/companies/saks-off-5th/jobs/trainee-capital-payables?utm_source=api) 🆕 | Saks OFF 5TH | Remote | Remote, India | Not listed | 2026-12-18 |
+| 71 | [Associate, Risk Operation](https://himalayas.app/companies/saks-off-5th/jobs/associate-risk-operation?utm_source=api) 🆕 | Saks OFF 5TH | Remote | Remote, India | Not listed | 2026-12-18 |
+| 71 | [Trainee - General Accounting](https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api) 🆕 | Saks OFF 5TH | Remote | Remote, India | Not listed | 2026-12-18 |
