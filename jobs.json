@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T11:23+00:00",
- "count": 56,
- "new_this_run": 3,
+ "updated": "2026-12-18T17:41+00:00",
+ "count": 55,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -56,33 +56,6 @@
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "canonical-junior-ubuntu-software-engineer",
-   "title": "Junior Ubuntu Software Engineer",
-   "company": "Canonical",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "communication",
-    "english",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T11:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "glean-founding-forward-deployed-engineer",
@@ -241,6 +214,30 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "turing-context-elicitation-conversation-evaluation-specialists-latam-southeastern",
+   "title": "Context Elicitation & Conversation Evaluation Specialists - Latam, Southeastern",
+   "company": "Turing",
+   "category": "AI evaluation / AI trainer",
+   "score": 93,
+   "location": "Remote, Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Georgia and the South Sandwich Islands, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/turing/jobs/context-elicitation-conversation-evaluation-specialists-latam-southeastern-9456764917?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "customer",
+    "support"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-18T17:41+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -511,6 +508,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "lifted-an-upwork-company-crop-annotation-specialist",
+   "title": "Crop Annotation Specialist",
+   "company": "Lifted (an Upwork Company)",
+   "category": "AI evaluation / AI trainer",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/crop-annotation-specialist-9769744288?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "quality",
+    "support",
+    "analysis",
+    "annotation",
+    "dataset",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-18T17:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "samsara-associate-sales-engineer-se-desk-tola",
    "title": "Associate Sales Engineer, SE Desk - TOLA",
    "company": "Samsara",
@@ -665,31 +687,6 @@
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "sage-associate-managing-editor",
-   "title": "Associate Managing Editor",
-   "company": "Sage",
-   "category": "Trainee / graduate program",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "communication",
-    "product",
-    "analysis",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T11:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "carrot-it-support-specialist",
@@ -1213,6 +1210,28 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "harris-associate-corporate-counsel",
+   "title": "Associate Corporate Counsel",
+   "company": "Harris",
+   "category": "Trainee / graduate program",
+   "score": 77,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/harris/jobs/associate-corporate-counsel?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "ai",
+    "support",
+    "english"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-18T17:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "paytm-service-operation-associate",
    "title": "Service Operation - Associate",
    "company": "Paytm",
@@ -1351,66 +1370,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "saks-off-5th-trainee-capital-payables",
-   "title": "Trainee, Capital Payables",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-capital-payables?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T05:16+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "saks-off-5th-associate-risk-operation",
-   "title": "Associate, Risk Operation",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/associate-risk-operation?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T05:16+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "saks-off-5th-trainee-sales-audit",
-   "title": "Trainee - Sales Audit",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-sales-audit?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T11:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cred-associate-legal-counsel",
    "title": "associate legal counsel",
    "company": "CRED",
@@ -1429,6 +1388,24 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "aries-solutions-qa-analyst-pipeline",
+   "title": "QA Analyst Pipeline",
+   "company": "Aries Solutions",
+   "category": "Non-coding tech (high pay)",
+   "score": 66,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/aries-solutions/jobs/qa-analyst-pipeline?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [],
+   "contract": false,
+   "first_seen": "2026-12-18T17:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   }
  ]
 }
