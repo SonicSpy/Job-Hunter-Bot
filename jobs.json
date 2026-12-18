@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:41+00:00",
- "count": 55,
- "new_this_run": 4,
+ "updated": "2026-12-18T21:56+00:00",
+ "count": 54,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -58,6 +58,32 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "gitlab-community-belonging-partner",
+   "title": "Community & Belonging Partner",
+   "company": "GitLab",
+   "category": "Gaming",
+   "score": 100,
+   "location": "Remote",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-18T21:56+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "glean-founding-forward-deployed-engineer",
    "title": "Founding Forward Deployed Engineer",
    "company": "Glean",
@@ -82,6 +108,33 @@
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "rise-data-labs-entry-level-remote-job-generative-ai-content-reviewer",
+   "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
+   "company": "Rise Data Labs",
+   "category": "AI evaluation / AI trainer",
+   "score": 99,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "support",
+    "product",
+    "annotation",
+    "prompt",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-18T21:56+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -166,30 +219,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
-   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
-   "company": "Cloudflare",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Distributed",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-14",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "mercury-software-engineer-product",
    "title": "Software Engineer - Product",
    "company": "Mercury",
@@ -214,30 +243,6 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "turing-context-elicitation-conversation-evaluation-specialists-latam-southeastern",
-   "title": "Context Elicitation & Conversation Evaluation Specialists - Latam, Southeastern",
-   "company": "Turing",
-   "category": "AI evaluation / AI trainer",
-   "score": 93,
-   "location": "Remote, Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Botswana, Bouvet Island, Brazil, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Cayman Islands, Central African Republic, Chad, Chile, China, Christmas Island, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard Island and McDonald Islands, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Georgia and the South Sandwich Islands, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States Minor Outlying Islands, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/turing/jobs/context-elicitation-conversation-evaluation-specialists-latam-southeastern-9456764917?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "customer",
-    "support"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-18T17:41+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -430,6 +435,30 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
+   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
+   "company": "Cloudflare",
+   "category": "AI-assisted developer (full stack)",
+   "score": 90,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-14",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
    "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
    "company": "GitLab",
@@ -505,31 +534,6 @@
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "lifted-an-upwork-company-crop-annotation-specialist",
-   "title": "Crop Annotation Specialist",
-   "company": "Lifted (an Upwork Company)",
-   "category": "AI evaluation / AI trainer",
-   "score": 88,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/crop-annotation-specialist-9769744288?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "quality",
-    "support",
-    "analysis",
-    "annotation",
-    "dataset",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-18T17:41+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -843,6 +847,31 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "makerble-hr-and-technical-support-volunteer",
+   "title": "HR and Technical Support Volunteer",
+   "company": "Makerble",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/makerble/jobs/hr-and-technical-support-volunteer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "testing",
+    "support",
+    "communication",
+    "english",
+    "analysis",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-18T21:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "tailscale-forward-deployed-engineer",
    "title": "Forward Deployed Engineer",
    "company": "Tailscale",
@@ -1053,31 +1082,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "everpure-account-executive-federal-intelligence-community",
-   "title": "Account Executive, Federal (Intelligence Community)",
-   "company": "Everpure",
-   "category": "Gaming",
-   "score": 79,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-federal-intelligence-community?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-26",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-26T23:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "tailscale-developer-relations-engineer",
    "title": "Developer Relations Engineer",
    "company": "Tailscale",
@@ -1228,7 +1232,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-18T17:41+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1388,24 +1392,6 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "aries-solutions-qa-analyst-pipeline",
-   "title": "QA Analyst Pipeline",
-   "company": "Aries Solutions",
-   "category": "Non-coding tech (high pay)",
-   "score": 66,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/aries-solutions/jobs/qa-analyst-pipeline?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [],
-   "contract": false,
-   "first_seen": "2026-12-18T17:41+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   }
  ]
 }
