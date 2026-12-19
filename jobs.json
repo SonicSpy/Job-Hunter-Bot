@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T21:56+00:00",
- "count": 54,
- "new_this_run": 3,
+ "updated": "2026-12-19T01:15+00:00",
+ "count": 61,
+ "new_this_run": 10,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -80,8 +80,35 @@
    ],
    "contract": false,
    "first_seen": "2026-12-18T21:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "canonical-junior-ubuntu-software-engineer",
+   "title": "Junior Ubuntu Software Engineer",
+   "company": "Canonical",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "documentation",
+    "customer",
+    "communication",
+    "english",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "glean-founding-forward-deployed-engineer",
@@ -111,29 +138,29 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rise-data-labs-entry-level-remote-job-generative-ai-content-reviewer",
-   "title": "Entry-Level Remote Job - Generative AI Content Reviewer",
-   "company": "Rise Data Labs",
-   "category": "AI evaluation / AI trainer",
+   "id": "canonical-ubuntu-software-engineer",
+   "title": "Ubuntu Software Engineer",
+   "company": "Canonical",
+   "category": "AI-assisted developer (full stack)",
    "score": 99,
    "location": "Remote, Worldwide",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api",
+   "url": "https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-18",
    "matched_skills": [
-    "evaluation",
     "ai",
     "quality",
-    "support",
-    "product",
-    "annotation",
-    "prompt",
-    "remote"
+    "testing",
+    "documentation",
+    "customer",
+    "communication",
+    "english",
+    "python"
    ],
-   "contract": true,
-   "first_seen": "2026-12-18T21:56+00:00",
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -219,6 +246,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "enthuziastic-react-js-svelte-engineer-remote-job",
+   "title": "React.js / Svelte Engineer - Remote Job",
+   "company": "EnthuZiastic",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/enthuziastic/jobs/react-js-svelte-engineer-remote-job?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "mercury-software-engineer-product",
    "title": "Software Engineer - Product",
    "company": "Mercury",
@@ -270,6 +324,33 @@
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "cast-automation-test-engineer-for-imaging-cloud-saas",
+   "title": "Automation Test Engineer for Imaging Cloud Saas",
+   "company": "CAST",
+   "category": "QA / testing",
+   "score": 92,
+   "location": "Remote, France, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/cast/jobs/automation-test-engineer-for-imaging-cloud-saas?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "communication",
+    "product",
+    "sql",
+    "jira",
+    "analysis",
+    "saas"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -847,31 +928,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "makerble-hr-and-technical-support-volunteer",
-   "title": "HR and Technical Support Volunteer",
-   "company": "Makerble",
-   "category": "Non-coding tech (high pay)",
-   "score": 84,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/makerble/jobs/hr-and-technical-support-volunteer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "testing",
-    "support",
-    "communication",
-    "english",
-    "analysis",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T21:56+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "tailscale-forward-deployed-engineer",
    "title": "Forward Deployed Engineer",
    "company": "Tailscale",
@@ -1214,25 +1270,25 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "harris-associate-corporate-counsel",
-   "title": "Associate Corporate Counsel",
-   "company": "Harris",
-   "category": "Trainee / graduate program",
-   "score": 77,
-   "location": "Remote, India",
+   "id": "wansom-ai-ai-engineer-llm-applications",
+   "title": "AI Engineer (LLM Applications)",
+   "company": "Wansom AI",
+   "category": "AI evaluation / AI trainer",
+   "score": 76,
+   "location": "Remote, Worldwide",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/harris/jobs/associate-corporate-counsel?utm_source=api",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-18",
    "matched_skills": [
-    "ai",
-    "support",
-    "english"
+    "evaluation",
+    "llm",
+    "ai"
    ],
    "contract": false,
-   "first_seen": "2026-12-18T17:41+00:00",
-   "new": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1372,6 +1428,106 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "saks-off-5th-associate-risk-operation",
+   "title": "Associate, Risk Operation",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/associate-risk-operation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "saks-off-5th-trainee-general-accounting",
+   "title": "Trainee - General Accounting",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "saks-off-5th-trainee-sales-audit",
+   "title": "Trainee - Sales Audit",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-sales-audit?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "saks-off-5th-trainee-digital-item-set-up",
+   "title": "Trainee - Digital Item set-up",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-digital-item-set-up?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "saks-off-5th-trainee-capital-payables",
+   "title": "Trainee, Capital Payables",
+   "company": "Saks OFF 5TH",
+   "category": "Trainee / graduate program",
+   "score": 71,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-capital-payables?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "customer"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T01:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "cred-associate-legal-counsel",
