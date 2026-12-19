@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed or ghost jobs removed: 0
+Last run 2026-12-19T20:15+00:00 · raw jobs read: 13181 · matches: 54 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
@@ -8,7 +8,7 @@ Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 38
-- weworkremotely: 1675
+- weworkremotely: 1642
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -104,7 +104,7 @@ Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed
 | Go Digit | not found | 0 | add careers link manually if needed |
 | Gojek | not found | 0 | add careers link manually if needed |
 | Grab | smartrecruiters | 100 | ok |
-| Grafana Labs | greenhouse | 110 | ok |
+| Grafana Labs | greenhouse | 104 | ok |
 | Grammarly | not found | 0 | add careers link manually if needed |
 | Great Learning | not found | 0 | add careers link manually if needed |
 | Groww | greenhouse | 10 | ok |
@@ -204,7 +204,7 @@ Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed
 | Octro | not found | 0 | add careers link manually if needed |
 | Okta | greenhouse | 331 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 907 | ok |
+| OpenAI | ashby | 906 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
@@ -261,7 +261,7 @@ Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed
 | Slice | greenhouse | 8 | ok |
 | Smallcase | not found | 0 | add careers link manually if needed |
 | Snorkel AI | greenhouse | 42 | ok |
-| Snowflake | ashby | 403 | ok |
+| Snowflake | ashby | 404 | ok |
 | Space Ape Games | not found | 0 | add careers link manually if needed |
 | Spendflo | not found | 0 | add careers link manually if needed |
 | Spinny | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 2
+Telegram: sent 5

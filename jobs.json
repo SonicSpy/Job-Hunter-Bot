@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T17:02+00:00",
+ "updated": "2026-12-19T20:15+00:00",
  "count": 54,
- "new_this_run": 2,
+ "new_this_run": 5,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,6 +84,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "browserstack-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sa",
+   "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sa",
+   "company": "BrowserStack",
+   "category": "Non-coding tech (high pay)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/browserstack/jobs/sde-customer-engineering-automation-testing-selenium-pre-sales-post-sa-3578649411?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "test case",
+    "testing",
+    "customer",
+    "support",
+    "communication"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "glean-founding-forward-deployed-engineer",
    "title": "Founding Forward Deployed Engineer",
    "company": "Glean",
@@ -111,33 +138,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "appetiser-apps-junior-full-stack-developer",
-   "title": "Junior Full-Stack Developer",
-   "company": "Appetiser Apps",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "AUD 420-600 / year",
-   "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "product",
-    "api",
-    "postman",
-    "sql",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T17:02+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "browserstack-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales",
    "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
    "company": "BrowserStack",
@@ -161,7 +161,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T17:02+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -243,6 +243,33 @@
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "code4ai-python-coding-ai-trainer",
+   "title": "Python Coding AI Trainer",
+   "company": "Code4AI",
+   "category": "AI evaluation / AI trainer",
+   "score": 94,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "english",
+    "product",
+    "sql",
+    "prompt",
+    "python",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -486,33 +513,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
-   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
-   "company": "GitLab",
-   "category": "AI-assisted developer (full stack)",
-   "score": 89,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "remote",
-    "typescript",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-12T07:41+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -643,6 +643,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "speedcast-implementation-engineer",
+   "title": "Implementation Engineer",
+   "company": "Speedcast",
+   "category": "Non-coding tech (high pay)",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/speedcast/jobs/implementation-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "saas"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "carrot-it-support-specialist",
    "title": "IT Support Specialist",
    "company": "Carrot",
@@ -666,6 +693,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-05T07:40+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "company": "GitLab",
+   "category": "AI-assisted developer (full stack)",
+   "score": 85,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "remote",
+    "typescript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -978,31 +1032,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "zscaler-commercial-sales-engineer-east",
-   "title": "Commercial Sales Engineer - East",
-   "company": "Zscaler",
-   "category": "Non-coding tech (high pay)",
-   "score": 81,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-27",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-27T18:56+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "mercury-revenue-strategy-associate-ai-solutions-consulting",
    "title": "Revenue Strategy Associate - AI Solutions Consulting",
    "company": "Mercury",
@@ -1053,56 +1082,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-04T23:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "chrysalis-services-business-development-executive-freshers",
-   "title": "Business Development Executive (Freshers)",
-   "company": "Chrysalis Services",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/chrysalis-services/jobs/business-development-executive-freshers?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "support",
-    "communication",
-    "fresher",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T06:15+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "tailscale-developer-relations-engineer",
-   "title": "Developer Relations Engineer",
-   "company": "Tailscale",
-   "category": "Non-coding tech (high pay)",
-   "score": 79,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-27",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "github",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-27T18:56+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1212,25 +1191,47 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "wansom-ai-ai-engineer-llm-applications",
-   "title": "AI Engineer (LLM Applications)",
-   "company": "Wansom AI",
-   "category": "AI evaluation / AI trainer",
-   "score": 76,
-   "location": "Remote, Worldwide",
+   "id": "pinnacle-group-associate-client-partner",
+   "title": "Associate Client Partner",
+   "company": "Pinnacle Group",
+   "category": "Trainee / graduate program",
+   "score": 77,
+   "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
+   "url": "https://himalayas.app/companies/pinnacle-group/jobs/associate-client-partner?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai"
+    "support",
+    "communication",
+    "remote"
    ],
    "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "altera-digital-health-associate-corporate-counsel",
+   "title": "Associate Corporate Counsel",
+   "company": "Altera Digital Health",
+   "category": "Trainee / graduate program",
+   "score": 77,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/altera-digital-health/jobs/associate-corporate-counsel?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "ai",
+    "support",
+    "english"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1283,30 +1284,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "affirm-client-success-support-specialist-ii",
-   "title": "Client Success Support Specialist II",
-   "company": "Affirm",
-   "category": "Non-coding tech (high pay)",
-   "score": 74,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "customer",
-    "support",
-    "product",
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-12T07:41+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "meesho-trainee-recruitment-coordinator",
    "title": "Trainee - Recruitment Coordinator",
    "company": "Meesho",
@@ -1348,6 +1325,30 @@
    ],
    "contract": false,
    "first_seen": "2026-12-06T13:25+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "affirm-client-success-support-specialist-ii",
+   "title": "Client Success Support Specialist II",
+   "company": "Affirm",
+   "category": "Non-coding tech (high pay)",
+   "score": 70,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "customer",
+    "support",
+    "product",
+    "onboarding",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
