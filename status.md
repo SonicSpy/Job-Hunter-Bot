@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-19T20:15+00:00 · raw jobs read: 13181 · matches: 54 · closed or ghost jobs removed: 0
+Last run 2026-12-19T23:03+00:00 · raw jobs read: 13182 · matches: 55 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
@@ -22,7 +22,7 @@ Last run 2026-12-19T20:15+00:00 · raw jobs read: 13181 · matches: 54 · closed
 | Airtable | greenhouse | 11 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 726 | ok |
+| Anthropic | greenhouse | 727 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |

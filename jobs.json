@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T20:15+00:00",
- "count": 54,
+ "updated": "2026-12-19T23:03+00:00",
+ "count": 55,
  "new_this_run": 5,
  "jobs": [
   {
@@ -84,33 +84,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "browserstack-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sa",
-   "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sa",
-   "company": "BrowserStack",
-   "category": "Non-coding tech (high pay)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/browserstack/jobs/sde-customer-engineering-automation-testing-selenium-pre-sales-post-sa-3578649411?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "test case",
-    "testing",
-    "customer",
-    "support",
-    "communication"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T20:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "glean-founding-forward-deployed-engineer",
    "title": "Founding Forward Deployed Engineer",
    "company": "Glean",
@@ -162,6 +135,33 @@
    "contract": false,
    "first_seen": "2026-12-19T17:02+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "vinsol-fresher",
+   "title": "Fresher",
+   "company": "Vinsol",
+   "category": "Trainee / graduate program",
+   "score": 98,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/vinsol/jobs/fresher?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "quality",
+    "manual testing",
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "jira",
+    "fresher"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T23:03+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -269,7 +269,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -324,6 +324,33 @@
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "supplyhouse-com-qa-engineer",
+   "title": "QA Engineer",
+   "company": "SupplyHouse.com",
+   "category": "QA / testing",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "USD 18482-27723 / year",
+   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/qa-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "test case",
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "english"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T23:03+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -640,33 +667,6 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "speedcast-implementation-engineer",
-   "title": "Implementation Engineer",
-   "company": "Speedcast",
-   "category": "Non-coding tech (high pay)",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/speedcast/jobs/implementation-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T20:15+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1165,6 +1165,54 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "ipsator-frontend-developer",
+   "title": "Frontend Developer",
+   "company": "Ipsator",
+   "category": "AI-assisted developer (full stack)",
+   "score": 79,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/ipsator/jobs/frontend-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "testing",
+    "api",
+    "postman",
+    "react",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T23:03+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "triocomb-software-engineer",
+   "title": "Software Engineer",
+   "company": "TrioComb",
+   "category": "AI-assisted developer (full stack)",
+   "score": 79,
+   "location": "Remote, India, Nigeria, Philippines, Ukraine, United States",
+   "mode": "Remote",
+   "salary": "USD 50000-80000 / year",
+   "url": "https://himalayas.app/companies/triocomb/jobs/software-engineer-9339612818?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "support",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-19T23:03+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "tebra-associate-risk-operations-analyst",
    "title": "Associate Risk Operations Analyst",
    "company": "Tebra",
@@ -1188,50 +1236,6 @@
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "pinnacle-group-associate-client-partner",
-   "title": "Associate Client Partner",
-   "company": "Pinnacle Group",
-   "category": "Trainee / graduate program",
-   "score": 77,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/pinnacle-group/jobs/associate-client-partner?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "support",
-    "communication",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T20:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "altera-digital-health-associate-corporate-counsel",
-   "title": "Associate Corporate Counsel",
-   "company": "Altera Digital Health",
-   "category": "Trainee / graduate program",
-   "score": 77,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/altera-digital-health/jobs/associate-corporate-counsel?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "ai",
-    "support",
-    "english"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T20:15+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1281,6 +1285,27 @@
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "enthuziastic-seo-outreach-associate-remote-job",
+   "title": "SEO Outreach Associate - Remote Job",
+   "company": "EnthuZiastic",
+   "category": "Trainee / graduate program",
+   "score": 74,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/enthuziastic/jobs/seo-outreach-associate-remote-job?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "communication",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T23:03+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
