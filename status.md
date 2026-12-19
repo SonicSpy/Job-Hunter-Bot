@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed or ghost jobs removed: 0
+Last run 2026-12-19T17:02+00:00 · raw jobs read: 13220 · matches: 54 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
 - remoteok: 99
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 39
-- weworkremotely: 1681
+- workingnomads: 38
+- weworkremotely: 1675
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -104,7 +104,7 @@ Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed
 | Go Digit | not found | 0 | add careers link manually if needed |
 | Gojek | not found | 0 | add careers link manually if needed |
 | Grab | smartrecruiters | 100 | ok |
-| Grafana Labs | greenhouse | 111 | ok |
+| Grafana Labs | greenhouse | 110 | ok |
 | Grammarly | not found | 0 | add careers link manually if needed |
 | Great Learning | not found | 0 | add careers link manually if needed |
 | Groww | greenhouse | 10 | ok |
@@ -204,7 +204,7 @@ Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed
 | Octro | not found | 0 | add careers link manually if needed |
 | Okta | greenhouse | 331 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 908 | ok |
+| OpenAI | ashby | 907 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
@@ -234,13 +234,13 @@ Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed
 | Revolut | not found | 0 | add careers link manually if needed |
 | Riot Games | greenhouse | 191 | ok |
 | Rippling | not found | 0 | add careers link manually if needed |
-| Roblox | greenhouse | 258 | ok |
+| Roblox | greenhouse | 256 | ok |
 | Rocketlane | not found | 0 | add careers link manually if needed |
 | Rockstar Games | greenhouse | 18 | ok |
 | Rollic | not found | 0 | add careers link manually if needed |
 | Rooter | not found | 0 | add careers link manually if needed |
 | Rovio | not found | 0 | add careers link manually if needed |
-| Rubrik | greenhouse | 241 | ok |
+| Rubrik | greenhouse | 240 | ok |
 | Salesforce | not found | 0 | add careers link manually if needed |
 | Sarvam | ashby | 45 | ok |
 | Sauce Labs | greenhouse | 12 | ok |
@@ -261,7 +261,7 @@ Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed
 | Slice | greenhouse | 8 | ok |
 | Smallcase | not found | 0 | add careers link manually if needed |
 | Snorkel AI | greenhouse | 42 | ok |
-| Snowflake | ashby | 404 | ok |
+| Snowflake | ashby | 403 | ok |
 | Space Ape Games | not found | 0 | add careers link manually if needed |
 | Spendflo | not found | 0 | add careers link manually if needed |
 | Spinny | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: no new jobs
+Telegram: sent 2

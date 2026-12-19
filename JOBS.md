@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 19 Dec 2026, 12:13 UTC · 54 open matches
+Updated 19 Dec 2026, 17:02 UTC · 54 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -8,11 +8,11 @@ Updated 19 Dec 2026, 12:13 UTC · 54 open matches
 | 100 | [Forward Deployed Engineer, Frontier Engineering](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6) | Snowflake | Remote | Remote, IN-Bangalore-MSO, IN-Mumbai-MSO | Not listed | 2026-12-03 |
 | 100 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974387002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
 | 99 | [Founding Forward Deployed Engineer](https://weworkremotely.com/remote-jobs/glean-founding-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Glean | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
+| 99 | [Junior Full-Stack Developer](https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api) 🆕 | Appetiser Apps | Remote | Remote, Worldwide | AUD 420-600 / year | 2026-12-19 |
+| 98 | [SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales](https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234) 🆕 | BrowserStack | Remote | Remote, Asia | Not listed | 2026-12-18 |
 | 96 | [Software Engineer - AI Experiences](https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 95 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 95 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
-| 94 | [React.js / Svelte Engineer - Remote Job](https://himalayas.app/companies/enthuziastic/jobs/react-js-svelte-engineer-remote-job?utm_source=api) | EnthuZiastic | Remote | Remote, India | Not listed | 2026-12-18 |
-| 94 | [Software Development Engineer II (Frontend) - Opportunities](https://himalayas.app/companies/highlevel/jobs/software-development-engineer-ii-frontend-opportunities?utm_source=api) | HighLevel | Remote | Remote, India | Not listed | 2026-12-18 |
 | 93 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 92 | [Forward Deployed Engineer (FDE)](https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Databricks | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 91 | [Software Engineer II, AI Experience (Remote Eligible)](https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
