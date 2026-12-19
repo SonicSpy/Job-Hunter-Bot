@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed or ghost jobs removed: 0
+Last run 2026-12-19T06:15+00:00 · raw jobs read: 13268 · matches: 54 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
@@ -8,7 +8,7 @@ Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 42
-- weworkremotely: 1732
+- weworkremotely: 1713
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -22,7 +22,7 @@ Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed
 | Airtable | greenhouse | 11 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 728 | ok |
+| Anthropic | greenhouse | 726 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -54,15 +54,15 @@ Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed
 | Classplus | not found | 0 | add careers link manually if needed |
 | Cleartrip | not found | 0 | add careers link manually if needed |
 | CleverTap | not found | 0 | add careers link manually if needed |
-| Cloudflare | greenhouse | 563 | ok |
+| Cloudflare | greenhouse | 561 | ok |
 | Coding Ninjas | not found | 0 | add careers link manually if needed |
-| Cohere | ashby | 134 | ok |
+| Cohere | ashby | 135 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
 | Confluent | ashby | 0 | ok |
 | Coursera | greenhouse | 0 | ok |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 746 | ok |
+| Databricks | greenhouse | 745 | ok |
 | Deel | ashby | 0 | ok |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 23 | ok |
@@ -204,7 +204,7 @@ Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed
 | Octro | not found | 0 | add careers link manually if needed |
 | Okta | greenhouse | 331 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 909 | ok |
+| OpenAI | ashby | 908 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
@@ -234,7 +234,7 @@ Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed
 | Revolut | not found | 0 | add careers link manually if needed |
 | Riot Games | greenhouse | 191 | ok |
 | Rippling | not found | 0 | add careers link manually if needed |
-| Roblox | greenhouse | 260 | ok |
+| Roblox | greenhouse | 258 | ok |
 | Rocketlane | not found | 0 | add careers link manually if needed |
 | Rockstar Games | greenhouse | 18 | ok |
 | Rollic | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-19T01:15+00:00 · raw jobs read: 13294 · matches: 61 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 10
+Telegram: sent 2

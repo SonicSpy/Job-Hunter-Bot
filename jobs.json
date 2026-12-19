@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T01:15+00:00",
- "count": 61,
- "new_this_run": 10,
+ "updated": "2026-12-19T06:15+00:00",
+ "count": 54,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,33 +84,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "canonical-junior-ubuntu-software-engineer",
-   "title": "Junior Ubuntu Software Engineer",
-   "company": "Canonical",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "communication",
-    "english",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "glean-founding-forward-deployed-engineer",
    "title": "Founding Forward Deployed Engineer",
    "company": "Glean",
@@ -135,33 +108,6 @@
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "canonical-ubuntu-software-engineer",
-   "title": "Ubuntu Software Engineer",
-   "company": "Canonical",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "communication",
-    "english",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -269,6 +215,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T01:15+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "highlevel-software-development-engineer-ii-frontend-opportunities",
+   "title": "Software Development Engineer II (Frontend) - Opportunities",
+   "company": "HighLevel",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/highlevel/jobs/software-development-engineer-ii-frontend-opportunities?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "product",
+    "api",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T06:15+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -324,33 +297,6 @@
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "cast-automation-test-engineer-for-imaging-cloud-saas",
-   "title": "Automation Test Engineer for Imaging Cloud Saas",
-   "company": "CAST",
-   "category": "QA / testing",
-   "score": 92,
-   "location": "Remote, France, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/cast/jobs/automation-test-engineer-for-imaging-cloud-saas?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "communication",
-    "product",
-    "sql",
-    "jira",
-    "analysis",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -618,33 +564,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "samsara-associate-sales-engineer-se-desk-tola",
-   "title": "Associate Sales Engineer, SE Desk - TOLA",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-associate-sales-engineer-se-desk-tola?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-11-27",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-11-27T08:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "elastic-associate-marketing-operations",
    "title": "Associate, Marketing Operations",
    "company": "Elastic",
@@ -722,56 +641,6 @@
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
-   "title": "Presales Customer Engineer (based in Brisbane)",
-   "company": "Cloudflare",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Distributed",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "documentation",
-    "customer",
-    "product",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "cloudflare-presales-customer-engineer-based-in-new-zealand",
-   "title": "Presales Customer Engineer (based in New Zealand)",
-   "company": "Cloudflare",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Distributed",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "documentation",
-    "customer",
-    "product",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "carrot-it-support-specialist",
@@ -953,6 +822,56 @@
    "first_seen": "2026-12-02T08:58+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
+   "title": "Presales Customer Engineer (based in Brisbane)",
+   "company": "Cloudflare",
+   "category": "Non-coding tech (high pay)",
+   "score": 83,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "documentation",
+    "customer",
+    "product",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T05:01+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "cloudflare-presales-customer-engineer-based-in-new-zealand",
+   "title": "Presales Customer Engineer (based in New Zealand)",
+   "company": "Cloudflare",
+   "category": "Non-coding tech (high pay)",
+   "score": 83,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-11",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "documentation",
+    "customer",
+    "product",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T05:01+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "meowtel-community-specialist-support-social-media-remote",
@@ -1138,6 +1057,29 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "chrysalis-services-business-development-executive-freshers",
+   "title": "Business Development Executive (Freshers)",
+   "company": "Chrysalis Services",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/chrysalis-services/jobs/business-development-executive-freshers?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "support",
+    "communication",
+    "fresher",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T06:15+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "tailscale-developer-relations-engineer",
    "title": "Developer Relations Engineer",
    "company": "Tailscale",
@@ -1288,7 +1230,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1428,106 +1370,6 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "saks-off-5th-associate-risk-operation",
-   "title": "Associate, Risk Operation",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/associate-risk-operation?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "saks-off-5th-trainee-general-accounting",
-   "title": "Trainee - General Accounting",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-general-accounting?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "saks-off-5th-trainee-sales-audit",
-   "title": "Trainee - Sales Audit",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-sales-audit?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "saks-off-5th-trainee-digital-item-set-up",
-   "title": "Trainee - Digital Item set-up",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-digital-item-set-up?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "saks-off-5th-trainee-capital-payables",
-   "title": "Trainee, Capital Payables",
-   "company": "Saks OFF 5TH",
-   "category": "Trainee / graduate program",
-   "score": 71,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/saks-off-5th/jobs/trainee-capital-payables?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "customer"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T01:15+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "cred-associate-legal-counsel",
