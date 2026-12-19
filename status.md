@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2026-12-19T06:15+00:00 · raw jobs read: 13268 · matches: 54 · closed or ghost jobs removed: 0
+Last run 2026-12-19T12:13+00:00 · raw jobs read: 13233 · matches: 54 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
 - remoteok: 99
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 42
-- weworkremotely: 1713
+- workingnomads: 39
+- weworkremotely: 1681
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -96,7 +96,7 @@ Last run 2026-12-19T06:15+00:00 · raw jobs read: 13268 · matches: 54 · closed
 | Games2win | not found | 0 | add careers link manually if needed |
 | Gameskraft | not found | 0 | add careers link manually if needed |
 | Garena | not found | 0 | add careers link manually if needed |
-| GitLab | greenhouse | 227 | ok |
+| GitLab | greenhouse | 228 | ok |
 | Glance | greenhouse | 25 | ok |
 | Glean | smartrecruiters | 1 | ok |
 | Global App Testing | not found | 0 | add careers link manually if needed |
@@ -267,7 +267,7 @@ Last run 2026-12-19T06:15+00:00 · raw jobs read: 13268 · matches: 54 · closed
 | Spinny | not found | 0 | add careers link manually if needed |
 | Sprinklr | not found | 0 | add careers link manually if needed |
 | Stillfront | not found | 0 | add careers link manually if needed |
-| Stripe | greenhouse | 742 | ok |
+| Stripe | greenhouse | 741 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
 | Supabase | ashby | 83 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-19T06:15+00:00 · raw jobs read: 13268 · matches: 54 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 2
+Telegram: no new jobs

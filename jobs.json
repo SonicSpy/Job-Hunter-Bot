@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T06:15+00:00",
+ "updated": "2026-12-19T12:13+00:00",
  "count": 54,
- "new_this_run": 2,
+ "new_this_run": 0,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -242,7 +242,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T06:15+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1038,7 +1038,7 @@
    "location": "Remote, Anywhere in the World",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "source": "We Work Remotely (find company link before applying)",
    "posted": "2026-12-04",
    "matched_skills": [
@@ -1076,7 +1076,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T06:15+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1352,26 +1352,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "cred-business-analyst-business-finance-strategy-and-ir",
-   "title": "business analyst – business finance, strategy, and ir",
-   "company": "CRED",
-   "category": "Non-coding tech (high pay)",
-   "score": 71,
-   "location": "bengaluru",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-   "source": "Company careers (Lever)",
-   "posted": "2026-12-11",
-   "matched_skills": [
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "cred-associate-legal-counsel",
    "title": "associate legal counsel",
    "company": "CRED",
@@ -1383,6 +1363,26 @@
    "url": "https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20",
    "source": "Company careers (Lever)",
    "posted": "2026-12-10",
+   "matched_skills": [
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "cred-business-analyst-business-finance-strategy-and-ir",
+   "title": "business analyst – business finance, strategy, and ir",
+   "company": "CRED",
+   "category": "Non-coding tech (high pay)",
+   "score": 67,
+   "location": "bengaluru",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-11",
    "matched_skills": [
     "community"
    ],

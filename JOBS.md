@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 19 Dec 2026, 06:15 UTC · 54 open matches
+Updated 19 Dec 2026, 12:13 UTC · 54 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 19 Dec 2026, 06:15 UTC · 54 open matches
 | 95 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 95 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
 | 94 | [React.js / Svelte Engineer - Remote Job](https://himalayas.app/companies/enthuziastic/jobs/react-js-svelte-engineer-remote-job?utm_source=api) | EnthuZiastic | Remote | Remote, India | Not listed | 2026-12-18 |
-| 94 | [Software Development Engineer II (Frontend) - Opportunities](https://himalayas.app/companies/highlevel/jobs/software-development-engineer-ii-frontend-opportunities?utm_source=api) 🆕 | HighLevel | Remote | Remote, India | Not listed | 2026-12-18 |
+| 94 | [Software Development Engineer II (Frontend) - Opportunities](https://himalayas.app/companies/highlevel/jobs/software-development-engineer-ii-frontend-opportunities?utm_source=api) | HighLevel | Remote | Remote, India | Not listed | 2026-12-18 |
 | 93 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 92 | [Forward Deployed Engineer (FDE)](https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Databricks | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 91 | [Software Engineer II, AI Experience (Remote Eligible)](https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-11-28 |
@@ -43,8 +43,8 @@ Updated 19 Dec 2026, 06:15 UTC · 54 open matches
 | 82 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
 | 81 | [Commercial Sales Engineer - East](https://weworkremotely.com/remote-jobs/zscaler-commercial-sales-engineer-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Zscaler | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
 | 81 | [Revenue Strategy Associate - AI Solutions Consulting](https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-11-29 |
-| 81 | [Customer Advocacy Associate II](https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii-1?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
-| 80 | [Business Development Executive (Freshers)](https://himalayas.app/companies/chrysalis-services/jobs/business-development-executive-freshers?utm_source=api) 🆕 | Chrysalis Services | Remote | Remote, India | Not listed | 2026-12-19 |
+| 81 | [Customer Advocacy Associate II](https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
+| 80 | [Business Development Executive (Freshers)](https://himalayas.app/companies/chrysalis-services/jobs/business-development-executive-freshers?utm_source=api) | Chrysalis Services | Remote | Remote, India | Not listed | 2026-12-19 |
 | 79 | [Developer Relations Engineer](https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tailscale | Remote | Remote, Anywhere in the World | Not listed | 2026-11-27 |
 | 79 | [Software Engineer](https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-02 |
 | 79 | [Customer Success Adoption Specialist](https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
@@ -56,5 +56,5 @@ Updated 19 Dec 2026, 06:15 UTC · 54 open matches
 | 74 | [Client Success Support Specialist II](https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
 | 72 | [Trainee - Recruitment Coordinator](https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c) | Meesho | On-site | Bangalore, Karnataka | Not listed | 2026-12-02 |
 | 72 | [Sales Associate](https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Instacart | Remote | Remote, Anywhere in the World | Not listed | 2026-12-06 |
-| 71 | [business analyst – business finance, strategy, and ir](https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f) | CRED | On-site | bengaluru | Not listed | 2026-12-11 |
 | 69 | [associate legal counsel](https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20) | CRED | On-site | bengaluru | Not listed | 2026-12-10 |
+| 67 | [business analyst – business finance, strategy, and ir](https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f) | CRED | On-site | bengaluru | Not listed | 2026-12-11 |
