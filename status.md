@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-20T14:30+00:00 · raw jobs read: 13168 · matches: 52 · closed or ghost jobs removed: 0
+Last run 2026-12-20T19:18+00:00 · raw jobs read: 13129 · matches: 51 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 210
@@ -8,7 +8,7 @@ Last run 2026-12-20T14:30+00:00 · raw jobs read: 13168 · matches: 52 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 38
-- weworkremotely: 1620
+- weworkremotely: 1583
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -202,7 +202,7 @@ Last run 2026-12-20T14:30+00:00 · raw jobs read: 13168 · matches: 52 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 7 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 331 | ok |
+| Okta | greenhouse | 330 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
 | OpenAI | ashby | 904 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
@@ -267,7 +267,7 @@ Last run 2026-12-20T14:30+00:00 · raw jobs read: 13168 · matches: 52 · closed
 | Spinny | not found | 0 | add careers link manually if needed |
 | Sprinklr | not found | 0 | add careers link manually if needed |
 | Stillfront | not found | 0 | add careers link manually if needed |
-| Stripe | greenhouse | 741 | ok |
+| Stripe | greenhouse | 740 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
 | Supabase | ashby | 83 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-20T14:30+00:00 · raw jobs read: 13168 · matches: 52 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 3
+Telegram: sent 1
