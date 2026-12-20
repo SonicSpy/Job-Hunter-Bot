@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed or ghost jobs removed: 0
+Last run 2026-12-20T08:05+00:00 · raw jobs read: 13157 · matches: 51 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
@@ -8,7 +8,7 @@ Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 38
-- weworkremotely: 1642
+- weworkremotely: 1619
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -54,7 +54,7 @@ Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed
 | Classplus | not found | 0 | add careers link manually if needed |
 | Cleartrip | not found | 0 | add careers link manually if needed |
 | CleverTap | not found | 0 | add careers link manually if needed |
-| Cloudflare | greenhouse | 561 | ok |
+| Cloudflare | greenhouse | 560 | ok |
 | Coding Ninjas | not found | 0 | add careers link manually if needed |
 | Cohere | ashby | 135 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
@@ -73,7 +73,7 @@ Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed
 | Dukaan | not found | 0 | add careers link manually if needed |
 | Duolingo | greenhouse | 61 | ok |
 | EA | not found | 0 | add careers link manually if needed |
-| Elastic | greenhouse | 324 | ok |
+| Elastic | greenhouse | 323 | ok |
 | Electronic Arts | not found | 0 | add careers link manually if needed |
 | Embracer | not found | 0 | add careers link manually if needed |
 | Epic Games | greenhouse | 105 | ok |
@@ -175,7 +175,7 @@ Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed
 | Mercor | ashby | 94 | ok |
 | Mindtickle | lever | 18 | ok |
 | Miniclip | not found | 0 | add careers link manually if needed |
-| Miro | ashby | 10 | ok |
+| Miro | ashby | 11 | ok |
 | MoEngage | not found | 0 | add careers link manually if needed |
 | MobiKwik | not found | 0 | add careers link manually if needed |
 | Mobile Premier League | not found | 0 | add careers link manually if needed |
@@ -204,7 +204,7 @@ Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed
 | Octro | not found | 0 | add careers link manually if needed |
 | Okta | greenhouse | 331 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 906 | ok |
+| OpenAI | ashby | 904 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
@@ -321,11 +321,11 @@ Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed
 | Zluri | not found | 0 | add careers link manually if needed |
 | Zoho | not found | 0 | add careers link manually if needed |
 | Zomato | not found | 0 | add careers link manually if needed |
-| Zscaler | greenhouse | 345 | ok |
+| Zscaler | greenhouse | 344 | ok |
 | Zupee | not found | 0 | add careers link manually if needed |
 | Zynga | not found | 0 | add careers link manually if needed |
 | ixigo | smartrecruiters | 10 | ok |
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 10
+Telegram: sent 2
