@@ -596,7 +596,7 @@
  },
  "Jagex": {
   "ats": null,
-  "checked": "2026-12-06T21:50:47.832484+00:00",
+  "checked": "2026-12-20T23:30:27.403982+00:00",
   "slug": null
  },
  "Jam City": {
@@ -1180,9 +1180,9 @@
   "slug": "scopely"
  },
  "ServiceNow": {
-  "ats": null,
-  "checked": "2026-12-06T21:50:47.832484+00:00",
-  "slug": null
+  "ats": "smartrecruiters",
+  "checked": "2026-12-20T23:30:27.403982+00:00",
+  "slug": "servicenow"
  },
  "Setu": {
   "ats": null,
@@ -1391,7 +1391,7 @@
  },
  "Uber": {
   "ats": null,
-  "checked": "2026-12-06T21:50:47.832484+00:00",
+  "checked": "2026-12-20T23:30:27.403982+00:00",
   "slug": null
  },
  "Ubisoft": {

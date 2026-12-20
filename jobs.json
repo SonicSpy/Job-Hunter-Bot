@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T19:18+00:00",
- "count": 51,
- "new_this_run": 1,
+ "updated": "2026-12-20T23:30+00:00",
+ "count": 50,
+ "new_this_run": 0,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -66,7 +66,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -482,33 +482,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "albert-learning-full-stack-web-developer",
-   "title": "Full stack web developer",
-   "company": "Albert-Learning",
-   "category": "AI-assisted developer (full stack)",
-   "score": 88,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/albert-learning/jobs/full-stack-web-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-20",
-   "matched_skills": [
-    "communication",
-    "english",
-    "product",
-    "api",
-    "python",
-    "react",
-    "javascript",
-    "full stack"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-20T14:30+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1291,7 +1264,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-20T19:18+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {

@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-20T19:18+00:00 · raw jobs read: 13129 · matches: 51 · closed or ghost jobs removed: 0
+Last run 2026-12-20T23:30+00:00 · raw jobs read: 13129 · matches: 50 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 210
@@ -22,7 +22,7 @@ Last run 2026-12-20T19:18+00:00 · raw jobs read: 13129 · matches: 51 · closed
 | Airtable | greenhouse | 11 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 725 | ok |
+| Anthropic | greenhouse | 724 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -249,7 +249,7 @@ Last run 2026-12-20T19:18+00:00 · raw jobs read: 13129 · matches: 51 · closed
 | Scaler | ashby | 3 | ok |
 | Sciplay | not found | 0 | add careers link manually if needed |
 | Scopely | greenhouse | 154 | ok |
-| ServiceNow | not found | 0 | add careers link manually if needed |
+| ServiceNow | smartrecruiters | 1 | ok |
 | Setu | not found | 0 | add careers link manually if needed |
 | ShareChat | not found | 0 | add careers link manually if needed |
 | Shiprocket | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-20T19:18+00:00 · raw jobs read: 13129 · matches: 51 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 1
+Telegram: no new jobs
