@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T08:05+00:00",
- "count": 51,
- "new_this_run": 2,
+ "updated": "2026-12-20T14:30+00:00",
+ "count": 52,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -108,33 +108,6 @@
    "contract": false,
    "first_seen": "2026-11-28T18:54+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "tan-pan-first-american-india-pvt-ltd-software-engineer-ii",
-   "title": "Software Engineer II",
-   "company": "TAN: PAN: First American India Pvt Ltd",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/tan-pan-first-american-india-pvt-ltd/jobs/software-engineer-ii?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-20",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-20T08:05+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -381,6 +354,60 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "walmart-internal-distinguished-software-engineer",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "company": "Walmart - Internal",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/distinguished-software-engineer-6247359892?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-20",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "testing",
+    "customer",
+    "support",
+    "product",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-20T14:30+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "birda-product-engineer",
+   "title": "Product Engineer",
+   "company": "Birda",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, Albania, Algeria, Andorra, Angola, Austria, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, British Indian Ocean Territory, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, Gabon, Gambia, Germany, Ghana, Gibraltar, Greece, Guernsey, Guinea, Guinea-Bissau, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kenya, Kosovo, Latvia, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Poland, Portugal, Romania, Rwanda, Réunion, Saint Helena, Ascension and Tristan da Cunha, San Marino, Sao Tome and Principe, Senegal, Serbia, Seychelles, Sierra Leone, Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Tanzania, Togo, Tunisia, Uganda, Ukraine, United Kingdom, Western Sahara, Zambia, Zimbabwe, Åland Islands",
+   "mode": "Remote",
+   "salary": "GBP 60000-90000 / year",
+   "url": "https://himalayas.app/companies/birda/jobs/product-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-20",
+   "matched_skills": [
+    "ai",
+    "communication",
+    "product",
+    "remote",
+    "react",
+    "typescript",
+    "javascript",
+    "postgresql"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-20T14:30+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "supabase-software-engineer-pipelines",
    "title": "Software Engineer - Pipelines",
    "company": "Supabase",
@@ -486,30 +513,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "groww-associate-enterprise-risk-management",
-   "title": "Associate - Enterprise Risk Management",
-   "company": "Groww",
-   "category": "Trainee / graduate program",
-   "score": 89,
-   "location": "Bengaluru, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-16",
-   "matched_skills": [
-    "quality",
-    "customer",
-    "communication",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-16T18:55+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "reddit-full-stack-software-engineer-signals",
    "title": "Full-Stack Software Engineer, Signals",
    "company": "Reddit",
@@ -534,6 +537,33 @@
    "contract": false,
    "first_seen": "2026-12-03T11:30+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "albert-learning-full-stack-web-developer",
+   "title": "Full stack web developer",
+   "company": "Albert-Learning",
+   "category": "AI-assisted developer (full stack)",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/albert-learning/jobs/full-stack-web-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-20",
+   "matched_skills": [
+    "communication",
+    "english",
+    "product",
+    "api",
+    "python",
+    "react",
+    "javascript",
+    "full stack"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-20T14:30+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -616,31 +646,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "sage-associate-managing-editor",
-   "title": "Associate Managing Editor",
-   "company": "Sage",
-   "category": "Trainee / graduate program",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-20",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "communication",
-    "product",
-    "analysis",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-20T08:05+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "carrot-it-support-specialist",
    "title": "IT Support Specialist",
    "company": "Carrot",
@@ -693,6 +698,30 @@
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "groww-associate-enterprise-risk-management",
+   "title": "Associate - Enterprise Risk Management",
+   "company": "Groww",
+   "category": "Trainee / graduate program",
+   "score": 85,
+   "location": "Bengaluru, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "quality",
+    "customer",
+    "communication",
+    "product",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-16T18:55+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "zscaler-customer-support-associate-i",
