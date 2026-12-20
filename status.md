@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-19T23:03+00:00 · raw jobs read: 13182 · matches: 55 · closed or ghost jobs removed: 0
+Last run 2026-12-20T01:54+00:00 · raw jobs read: 13184 · matches: 63 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 195
@@ -196,7 +196,7 @@ Last run 2026-12-19T23:03+00:00 · raw jobs read: 13182 · matches: 55 · closed
 | Niantic | ashby | 0 | ok |
 | Nodding Heads Games | not found | 0 | add careers link manually if needed |
 | Nodwin Gaming | not found | 0 | add careers link manually if needed |
-| Notion | ashby | 173 | ok |
+| Notion | ashby | 172 | ok |
 | Nutanix | not found | 0 | add careers link manually if needed |
 | Nykaa | not found | 0 | add careers link manually if needed |
 | OYO | not found | 0 | add careers link manually if needed |
@@ -234,7 +234,7 @@ Last run 2026-12-19T23:03+00:00 · raw jobs read: 13182 · matches: 55 · closed
 | Revolut | not found | 0 | add careers link manually if needed |
 | Riot Games | greenhouse | 191 | ok |
 | Rippling | not found | 0 | add careers link manually if needed |
-| Roblox | greenhouse | 256 | ok |
+| Roblox | greenhouse | 257 | ok |
 | Rocketlane | not found | 0 | add careers link manually if needed |
 | Rockstar Games | greenhouse | 18 | ok |
 | Rollic | not found | 0 | add careers link manually if needed |
@@ -248,7 +248,7 @@ Last run 2026-12-19T23:03+00:00 · raw jobs read: 13182 · matches: 55 · closed
 | Scale AI | greenhouse | 152 | ok |
 | Scaler | ashby | 3 | ok |
 | Sciplay | not found | 0 | add careers link manually if needed |
-| Scopely | greenhouse | 152 | ok |
+| Scopely | greenhouse | 154 | ok |
 | ServiceNow | not found | 0 | add careers link manually if needed |
 | Setu | not found | 0 | add careers link manually if needed |
 | ShareChat | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-19T23:03+00:00 · raw jobs read: 13182 · matches: 55 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 5
+Telegram: sent 10
