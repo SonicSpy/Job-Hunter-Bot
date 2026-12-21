@@ -1,17 +1,17 @@
 # Job matches for Bhargav
 
-Updated 21 Dec 2026, 05:33 UTC · 48 open matches
+Updated 21 Dec 2026, 15:09 UTC · 47 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
-| 100 | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8414242) | Twilio | Remote | Remote - India | Not listed | 2026-12-01 |
+| 100 | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8473209) | Twilio | Remote | Remote - India | Not listed | 2026-12-14 |
 | 100 | [Forward Deployed Engineer, Frontier Engineering](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6) | Snowflake | Remote | Remote, IN-Bangalore-MSO, IN-Mumbai-MSO | Not listed | 2026-12-03 |
-| 100 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8976375002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
-| 98 | [SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales](https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234) | BrowserStack | Remote | Remote, Asia | Not listed | 2026-12-18 |
+| 100 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974387002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
 | 96 | [Software Engineer - AI Experiences](https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 95 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
 | 94 | [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Remote | Remote, Anywhere in the World | Not listed | 2026-12-19 |
 | 93 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
+| 93 | [Software Engineer- Frontend](https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api) 🆕 | WebEngage | Remote | Remote, India | Not listed | 2026-12-21 |
 | 91 | [Full-Stack Developer](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) | Fluence International, Inc. | Remote | Remote, Worldwide | $3.5k–$5k/month | 2026-11-29 |
 | 91 | [Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Reddit | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
 | 91 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
@@ -21,7 +21,7 @@ Updated 21 Dec 2026, 05:33 UTC · 48 open matches
 | 90 | [Forward Deployed Engineer, Professional Services - App Services & Dev](https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824) | Cloudflare | Remote | Distributed | Not listed | 2026-12-14 |
 | 88 | [Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Reddit | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
 | 88 | [Forward Deployed Engineer (FDE)](https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Databricks | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
-| 87 | [Associate, Marketing Operations](https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432) | Elastic | On-site | Bangalore, India | Not listed | 2026-12-04 |
+| 88 | [Growth Associate, Mar-tech](https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api) 🆕 | WebEngage | Remote | Remote, India | Not listed | 2026-12-21 |
 | 87 | [People Support Associate (Talent Mobility)](https://stripe.com/jobs/search?gh_jid=8447237) | Stripe | On-site | Bengaluru | Not listed | 2026-12-10 |
 | 87 | [Technical Support Specialist II (12 month FTC)](https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 85 | [IT Support Specialist](https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-05 |
@@ -32,15 +32,14 @@ Updated 21 Dec 2026, 05:33 UTC · 48 open matches
 | 84 | [Customer Success Engineer, MEA](https://weworkremotely.com/remote-jobs/gitlab-customer-success-engineer-mea?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
 | 84 | [People Support Associate (Core Ops)](https://stripe.com/jobs/search?gh_jid=8447255) | Stripe | On-site | Bangalore | Not listed | 2026-12-10 |
 | 84 | [People Support Associate (Recruitment Coordination)](https://stripe.com/jobs/search?gh_jid=8447243) | Stripe | On-site | Bengaluru | Not listed | 2026-12-10 |
-| 84 | [Developer Support Engineer](https://jobicy.com/jobs/163453-developer-support-engineer-2) 🆕 | RevenueCat | Remote | Remote, APAC,  EMEA,  LATAM,  Canada,  U | Not listed | 2026-12-21 |
 | 83 | [Forward Deployed Engineer](https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Tailscale | Remote | Remote, Anywhere in the World | Not listed | 2026-12-01 |
 | 83 | [Presales Customer Engineer (based in Brisbane)](https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
 | 83 | [Presales Customer Engineer (based in New Zealand)](https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
+| 83 | [Associate Machine Learning Scientist](https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api) 🆕 | Wadhwani AI | Remote | Remote, India | Not listed | 2026-12-21 |
 | 82 | [Community Specialist (Support & Social Media) - Remote](https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Meowtel | Remote | Remote, Anywhere in the World | Not listed | 2026-12-01 |
 | 82 | [Associate, Regulatory Reporting & Data Specialist](https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Upstart | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
 | 82 | [Enterprise Core Sales Engineer - DACH](https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
 | 82 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
-| 81 | [Revenue Strategy Associate - AI Solutions Consulting](https://weworkremotely.com/remote-jobs/mercury-revenue-strategy-associate-ai-solutions-consulting?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-11-29 |
 | 81 | [Customer Advocacy Associate II](https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
 | 79 | [Software Engineer](https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-02 |
 | 79 | [Customer Success Adoption Specialist](https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
