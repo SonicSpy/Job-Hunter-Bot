@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T23:30+00:00",
- "count": 50,
- "new_this_run": 0,
+ "updated": "2026-12-21T05:33+00:00",
+ "count": 48,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -66,7 +66,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -296,33 +296,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "walmart-internal-distinguished-software-engineer",
-   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
-   "company": "Walmart - Internal",
-   "category": "AI-assisted developer (full stack)",
-   "score": 91,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/walmart-com/jobs/distinguished-software-engineer-6247359892?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-20",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-20T14:30+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -770,6 +743,32 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "revenuecat-developer-support-engineer",
+   "title": "Developer Support Engineer",
+   "company": "RevenueCat",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, APAC,  EMEA,  LATAM,  Canada,  USA",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
+   "source": "Jobicy (find company link before applying)",
+   "posted": "2026-12-21",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "bug"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-21T05:33+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "tailscale-forward-deployed-engineer",
    "title": "Forward Deployed Engineer",
    "company": "Tailscale",
@@ -1159,27 +1158,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "meesho-trainee-recruitment-coordinator",
-   "title": "Trainee - Recruitment Coordinator",
-   "company": "Meesho",
-   "category": "Trainee / graduate program",
-   "score": 72,
-   "location": "Bangalore, Karnataka",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
-   "source": "Company careers (Lever)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "support",
-    "communication"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "instacart-sales-associate",
    "title": "Sales Associate",
    "company": "Instacart",
@@ -1246,26 +1224,6 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "kognitiv-inc-workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work",
-   "title": "Workday Support Specialist / Workday Functional Analyst (Tier 2 and Tier 3 work",
-   "company": "Kognitiv Inc.",
-   "category": "Non-coding tech (high pay)",
-   "score": 69,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/kognitiv-inc/jobs/workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-20",
-   "matched_skills": [
-    "support"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-20T19:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "cred-business-analyst-business-finance-strategy-and-ir",
