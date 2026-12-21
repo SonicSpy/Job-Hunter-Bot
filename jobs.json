@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T15:09+00:00",
+ "updated": "2026-12-21T22:36+00:00",
  "count": 47,
- "new_this_run": 3,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,6 +84,60 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "zenara-health-ai-native-platform-engineer-devops-security-compliance-zenara-health",
+   "title": "AI-Native Platform Engineer - DevOps, Security & Compliance | Zenara Health",
+   "company": "Zenara Health",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/zenara-health/jobs/ai-native-platform-engineer-devops-security-compliance-zenara-health?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-21",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "product",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-21T22:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "zenara-health-ai-native-software-engineer-qa-automation",
+   "title": "AI-Native Software Engineer, QA Automation",
+   "company": "Zenara Health",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/zenara-health/jobs/ai-native-software-engineer-qa-automation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-21",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "test case",
+    "manual testing",
+    "testing",
+    "customer",
+    "support",
+    "communication"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-21T22:36+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "mercury-software-engineer-ai-experiences",
    "title": "Software Engineer - AI Experiences",
    "company": "Mercury",
@@ -107,33 +161,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "sezzle-software-engineer-ii-with-accounting-experience-argentina",
-   "title": "Software Engineer II with Accounting Experience (Argentina)",
-   "company": "Sezzle",
-   "category": "AI-assisted developer (full stack)",
-   "score": 95,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-13",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -192,59 +219,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "webengage-software-engineer-frontend",
-   "title": "Software Engineer- Frontend",
-   "company": "WebEngage",
-   "category": "AI-assisted developer (full stack)",
-   "score": 93,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "testing",
-    "customer",
-    "communication",
-    "product",
-    "saas",
-    "react",
-    "javascript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-21T15:09+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "fluence-international-inc-full-stack-developer",
-   "title": "Full-Stack Developer",
-   "company": "Fluence International, Inc.",
-   "category": "AI-assisted developer (full stack)",
-   "score": 91,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "$3.5k–$5k/month",
-   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "source": "Remotive (find company link before applying)",
-   "posted": "2026-11-29",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "quality",
-    "documentation",
-    "communication",
-    "product",
-    "api",
-    "docker"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-01T10:51+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "reddit-front-end-software-engineer-consumer-engineering",
    "title": "Front End Software Engineer, Consumer Engineering",
    "company": "Reddit",
@@ -295,6 +269,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-13T00:04+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "sezzle-software-engineer-ii-with-accounting-experience-argentina",
+   "title": "Software Engineer II with Accounting Experience (Argentina)",
+   "company": "Sezzle",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-13",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "support",
+    "communication",
+    "product",
+    "api",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -458,25 +459,29 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "webengage-growth-associate-mar-tech",
-   "title": "Growth Associate, Mar-tech",
-   "company": "WebEngage",
-   "category": "Trainee / graduate program",
+   "id": "fastjobs-io-react-js-mumbai",
+   "title": "React.JS - Mumbai",
+   "company": "Fastjobs.io",
+   "category": "AI-assisted developer (full stack)",
    "score": 88,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api",
+   "url": "https://himalayas.app/companies/fastjobs-io/jobs/react-js-mumbai?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-21",
    "matched_skills": [
-    "customer",
+    "quality",
+    "testing",
     "communication",
-    "product",
-    "steam"
+    "postman",
+    "react",
+    "typescript",
+    "javascript",
+    "node"
    ],
    "contract": false,
-   "first_seen": "2026-12-21T15:09+00:00",
+   "first_seen": "2026-12-21T22:36+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -816,30 +821,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "wadhwani-ai-associate-machine-learning-scientist",
-   "title": "Associate Machine Learning Scientist",
-   "company": "Wadhwani AI",
-   "category": "Trainee / graduate program",
-   "score": 83,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "analysis",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-21T15:09+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "meowtel-community-specialist-support-social-media-remote",
    "title": "Community Specialist (Support & Social Media) - Remote",
    "company": "Meowtel",
@@ -1147,6 +1128,26 @@
    "first_seen": "2026-12-06T13:25+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "ixigo-product-analyst",
+   "title": "Product Analyst",
+   "company": "ixigo",
+   "category": "Non-coding tech (high pay)",
+   "score": 72,
+   "location": "New Delhi, in",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.smartrecruiters.com/ixigo/744000168266110",
+   "source": "Company careers (SmartRecruiters)",
+   "posted": "2026-12-21",
+   "matched_skills": [
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-21T22:36+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
   },
   {
    "id": "affirm-client-success-support-specialist-ii",
