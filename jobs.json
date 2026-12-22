@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T22:36+00:00",
- "count": 47,
+ "updated": "2026-12-22T03:54+00:00",
+ "count": 49,
  "new_this_run": 4,
  "jobs": [
   {
@@ -66,7 +66,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -82,60 +82,6 @@
    "first_seen": "2026-12-18T21:56+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "zenara-health-ai-native-platform-engineer-devops-security-compliance-zenara-health",
-   "title": "AI-Native Platform Engineer - DevOps, Security & Compliance | Zenara Health",
-   "company": "Zenara Health",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/zenara-health/jobs/ai-native-platform-engineer-devops-security-compliance-zenara-health?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "remote",
-    "react",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-21T22:36+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "zenara-health-ai-native-software-engineer-qa-automation",
-   "title": "AI-Native Software Engineer, QA Automation",
-   "company": "Zenara Health",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/zenara-health/jobs/ai-native-software-engineer-qa-automation?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "test case",
-    "manual testing",
-    "testing",
-    "customer",
-    "support",
-    "communication"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-21T22:36+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-software-engineer-ai-experiences",
@@ -189,6 +135,33 @@
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "vvents-remote-india-brazil-only-full-stack-developer",
+   "title": "[Remote - India/Brazil Only] Full Stack Developer",
+   "company": "vVents",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, Brazil, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/vvents/jobs/remote-india-brazil-only-full-stack-developer-1396262361?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-21",
+   "matched_skills": [
+    "testing",
+    "documentation",
+    "product",
+    "api",
+    "sql",
+    "github",
+    "remote",
+    "react"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T03:54+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -300,6 +273,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "micro1-junior-lawyer",
+   "title": "Junior Lawyer",
+   "company": "micro1",
+   "category": "Trainee / graduate program",
+   "score": 91,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/junior-lawyer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-21",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "analysis",
+    "dataset",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-22T03:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "supabase-software-engineer-pipelines",
    "title": "Software Engineer - Pipelines",
    "company": "Supabase",
@@ -405,6 +403,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "oscar-health-associate-competitive-intelligence",
+   "title": "Associate, Competitive Intelligence",
+   "company": "Oscar Health",
+   "category": "Trainee / graduate program",
+   "score": 89,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/oscar-health-associate-competitive-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "support",
+    "product",
+    "sql",
+    "analysis",
+    "dataset",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T03:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "reddit-full-stack-software-engineer-signals",
    "title": "Full-Stack Software Engineer, Signals",
    "company": "Reddit",
@@ -482,7 +507,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-21T22:36+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -952,6 +977,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "oscar-health-associate-insurance-product-strategy-innovation",
+   "title": "Associate, Insurance Product Strategy & Innovation",
+   "company": "Oscar Health",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/oscar-health-associate-insurance-product-strategy-innovation?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "product",
+    "analysis",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T03:54+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "carrot-software-engineer",
    "title": "Software Engineer",
    "company": "Carrot",
@@ -1146,7 +1195,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-21T22:36+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
