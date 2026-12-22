@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T11:31+00:00",
- "count": 44,
- "new_this_run": 2,
+ "updated": "2026-12-22T19:16+00:00",
+ "count": 50,
+ "new_this_run": 7,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -66,7 +66,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -106,8 +106,35 @@
    ],
    "contract": false,
    "first_seen": "2026-12-22T11:31+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "jumpcloud-software-engineer-developer-experience-india",
+   "title": "Software Engineer, Developer Experience - India",
+   "company": "JumpCloud",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/jumpcloud/jobs/software-engineer-developer-experience-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T19:16+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-software-engineer-ai-experiences",
@@ -188,6 +215,33 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "vulcury-manufacturing-partnerships-associate",
+   "title": "Manufacturing Partnerships Associate",
+   "company": "Vulcury",
+   "category": "Trainee / graduate program",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/vulcury/jobs/manufacturing-partnerships-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "support",
+    "communication",
+    "english",
+    "product",
+    "onboarding",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T19:16+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -353,30 +407,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
-   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
-   "company": "Cloudflare",
-   "category": "AI-assisted developer (full stack)",
-   "score": 90,
-   "location": "Distributed",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-14",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-14T22:32+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "reddit-full-stack-software-engineer-signals",
    "title": "Full-Stack Software Engineer, Signals",
    "company": "Reddit",
@@ -431,29 +461,28 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "alkira-inc-software-engineer-site-reliability-engineer",
-   "title": "Software Engineer - Site Reliability Engineer",
-   "company": "Alkira, Inc.",
-   "category": "AI-assisted developer (full stack)",
+   "id": "rmteam-monitoring-and-evaluation-expert",
+   "title": "Monitoring and Evaluation Expert",
+   "company": "RMTeam",
+   "category": "AI evaluation / AI trainer",
    "score": 88,
-   "location": "Remote, India",
+   "location": "Remote, Worldwide",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/alkira-inc/jobs/software-engineer-site-reliability-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/rmteam/jobs/monitoring-and-evaluation-expert?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-22",
    "matched_skills": [
-    "ai",
-    "customer",
+    "evaluation",
+    "quality",
     "support",
-    "product",
-    "jira",
-    "remote",
-    "gcp",
-    "community"
+    "communication",
+    "english",
+    "analysis",
+    "remote"
    ],
-   "contract": false,
-   "first_seen": "2026-12-22T11:31+00:00",
+   "contract": true,
+   "first_seen": "2026-12-22T19:16+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -508,6 +537,55 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
+   "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
+   "company": "Cloudflare",
+   "category": "AI-assisted developer (full stack)",
+   "score": 86,
+   "location": "Distributed",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-14",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-14T22:32+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "sage-associate-managing-editor",
+   "title": "Associate Managing Editor",
+   "company": "Sage",
+   "category": "Trainee / graduate program",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T19:16+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -714,6 +792,31 @@
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "dripworks-inc-zohoone-crm-consultant-and-support-specialist",
+   "title": "ZohoOne CRM Consultant and Support Specialist",
+   "company": "DripWorks, Inc",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/dripworks-inc/jobs/zohoone-crm-consultant-and-support-specialist?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "test case",
+    "support",
+    "product",
+    "api",
+    "saas",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T19:16+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "tailscale-forward-deployed-engineer",
@@ -1071,6 +1174,24 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "swiggy-business-analyst",
+   "title": "Business Analyst",
+   "company": "SWIGGY",
+   "category": "Non-coding tech (high pay)",
+   "score": 72,
+   "location": "Bengaluru, in",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001668925",
+   "source": "Company careers (SmartRecruiters)",
+   "posted": "2026-12-22",
+   "matched_skills": [],
+   "contract": false,
+   "first_seen": "2026-12-22T19:16+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "affirm-client-success-support-specialist-ii",
    "title": "Client Success Support Specialist II",
    "company": "Affirm",
@@ -1092,6 +1213,28 @@
    "contract": false,
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "sofueled-front-end-developer-remote",
+   "title": "Front End Developer | Remote",
+   "company": "Sofueled",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/sofueled/jobs/front-end-developer-remote?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "api",
+    "remote",
+    "react"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T19:16+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
