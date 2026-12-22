@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T19:16+00:00",
- "count": 50,
- "new_this_run": 7,
+ "updated": "2026-12-22T23:51+00:00",
+ "count": 48,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -58,32 +58,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "gitlab-community-belonging-partner",
-   "title": "Community & Belonging Partner",
-   "company": "GitLab",
-   "category": "Gaming",
-   "score": 100,
-   "location": "Remote",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "onboarding",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T21:56+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "roblox-support-escalations-specialist",
    "title": "Support Escalations Specialist",
    "company": "Roblox",
@@ -110,29 +84,29 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "jumpcloud-software-engineer-developer-experience-india",
-   "title": "Software Engineer, Developer Experience - India",
-   "company": "JumpCloud",
+   "id": "bottomline-technologies-forward-deployed-ai-engineer",
+   "title": "Forward-Deployed AI Engineer",
+   "company": "Bottomline Technologies",
    "category": "AI-assisted developer (full stack)",
    "score": 100,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/jumpcloud/jobs/software-engineer-developer-experience-india?utm_source=api",
+   "url": "https://himalayas.app/companies/bottomline-technologies/jobs/forward-deployed-ai-engineer?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-22",
    "matched_skills": [
+    "evaluation",
+    "llm",
     "ai",
     "quality",
-    "documentation",
+    "testing",
     "customer",
     "support",
-    "communication",
-    "english",
-    "product"
+    "communication"
    ],
    "contract": false,
-   "first_seen": "2026-12-22T19:16+00:00",
+   "first_seen": "2026-12-22T23:51+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -162,6 +136,32 @@
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "gitlab-community-belonging-partner",
+   "title": "Community & Belonging Partner",
+   "company": "GitLab",
+   "category": "Gaming",
+   "score": 96,
+   "location": "Remote",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-18T21:56+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "code4ai-python-coding-ai-trainer",
@@ -215,33 +215,6 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "vulcury-manufacturing-partnerships-associate",
-   "title": "Manufacturing Partnerships Associate",
-   "company": "Vulcury",
-   "category": "Trainee / graduate program",
-   "score": 92,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/vulcury/jobs/manufacturing-partnerships-associate?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "support",
-    "communication",
-    "english",
-    "product",
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T19:16+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -461,28 +434,29 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rmteam-monitoring-and-evaluation-expert",
-   "title": "Monitoring and Evaluation Expert",
-   "company": "RMTeam",
-   "category": "AI evaluation / AI trainer",
+   "id": "texau-frontend-developer",
+   "title": "Frontend Developer",
+   "company": "TexAu",
+   "category": "AI-assisted developer (full stack)",
    "score": 88,
-   "location": "Remote, Worldwide",
+   "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rmteam/jobs/monitoring-and-evaluation-expert?utm_source=api",
+   "url": "https://himalayas.app/companies/texau/jobs/frontend-developer?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-22",
    "matched_skills": [
-    "evaluation",
-    "quality",
-    "support",
+    "customer",
     "communication",
     "english",
-    "analysis",
-    "remote"
+    "product",
+    "github",
+    "remote",
+    "react",
+    "javascript"
    ],
-   "contract": true,
-   "first_seen": "2026-12-22T19:16+00:00",
+   "contract": false,
+   "first_seen": "2026-12-22T23:51+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -562,31 +536,6 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "sage-associate-managing-editor",
-   "title": "Associate Managing Editor",
-   "company": "Sage",
-   "category": "Trainee / graduate program",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "communication",
-    "product",
-    "analysis",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T19:16+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "carrot-it-support-specialist",
@@ -794,31 +743,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "dripworks-inc-zohoone-crm-consultant-and-support-specialist",
-   "title": "ZohoOne CRM Consultant and Support Specialist",
-   "company": "DripWorks, Inc",
-   "category": "Non-coding tech (high pay)",
-   "score": 84,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/dripworks-inc/jobs/zohoone-crm-consultant-and-support-specialist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "test case",
-    "support",
-    "product",
-    "api",
-    "saas",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T19:16+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "tailscale-forward-deployed-engineer",
    "title": "Forward Deployed Engineer",
    "company": "Tailscale",
@@ -894,6 +818,32 @@
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "prescient-security-penetration-testing",
+   "title": "Penetration Testing",
+   "company": "Prescient Security",
+   "category": "QA / testing",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/prescient-security/jobs/penetration-testing-7924693472?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "support",
+    "communication",
+    "sql",
+    "python",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T23:51+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "meowtel-community-specialist-support-social-media-remote",
@@ -997,6 +947,30 @@
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "texau-support-engineer",
+   "title": "Support Engineer",
+   "company": "TexAu",
+   "category": "Non-coding tech (high pay)",
+   "score": 81,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/texau/jobs/support-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "customer",
+    "support",
+    "product",
+    "remote",
+    "bugs"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T23:51+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1188,7 +1162,7 @@
    "matched_skills": [],
    "contract": false,
    "first_seen": "2026-12-22T19:16+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -1213,28 +1187,6 @@
    "contract": false,
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "sofueled-front-end-developer-remote",
-   "title": "Front End Developer | Remote",
-   "company": "Sofueled",
-   "category": "AI-assisted developer (full stack)",
-   "score": 70,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sofueled/jobs/front-end-developer-remote?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "api",
-    "remote",
-    "react"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T19:16+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
