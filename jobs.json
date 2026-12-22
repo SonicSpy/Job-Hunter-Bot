@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T03:54+00:00",
- "count": 49,
- "new_this_run": 4,
+ "updated": "2026-12-22T11:31+00:00",
+ "count": 44,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,6 +84,32 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "roblox-support-escalations-specialist",
+   "title": "Support Escalations Specialist",
+   "company": "Roblox",
+   "category": "Gaming",
+   "score": 100,
+   "location": "Gurugram, Haryana, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://careers.roblox.com/jobs/8496858?gh_jid=8496858",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "quality",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "player",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-22T11:31+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "mercury-software-engineer-ai-experiences",
    "title": "Software Engineer - AI Experiences",
    "company": "Mercury",
@@ -135,33 +161,6 @@
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "vvents-remote-india-brazil-only-full-stack-developer",
-   "title": "[Remote - India/Brazil Only] Full Stack Developer",
-   "company": "vVents",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Remote, Brazil, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/vvents/jobs/remote-india-brazil-only-full-stack-developer-1396262361?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "testing",
-    "documentation",
-    "product",
-    "api",
-    "sql",
-    "github",
-    "remote",
-    "react"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T03:54+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -273,31 +272,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "micro1-junior-lawyer",
-   "title": "Junior Lawyer",
-   "company": "micro1",
-   "category": "Trainee / graduate program",
-   "score": 91,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/micro1/jobs/junior-lawyer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "analysis",
-    "dataset",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-22T03:54+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "supabase-software-engineer-pipelines",
    "title": "Software Engineer - Pipelines",
    "company": "Supabase",
@@ -403,33 +377,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "oscar-health-associate-competitive-intelligence",
-   "title": "Associate, Competitive Intelligence",
-   "company": "Oscar Health",
-   "category": "Trainee / graduate program",
-   "score": 89,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/oscar-health-associate-competitive-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "support",
-    "product",
-    "sql",
-    "analysis",
-    "dataset",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T03:54+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "reddit-full-stack-software-engineer-signals",
    "title": "Full-Stack Software Engineer, Signals",
    "company": "Reddit",
@@ -484,30 +431,30 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "fastjobs-io-react-js-mumbai",
-   "title": "React.JS - Mumbai",
-   "company": "Fastjobs.io",
+   "id": "alkira-inc-software-engineer-site-reliability-engineer",
+   "title": "Software Engineer - Site Reliability Engineer",
+   "company": "Alkira, Inc.",
    "category": "AI-assisted developer (full stack)",
    "score": 88,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/fastjobs-io/jobs/react-js-mumbai?utm_source=api",
+   "url": "https://himalayas.app/companies/alkira-inc/jobs/software-engineer-site-reliability-engineer?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "matched_skills": [
-    "quality",
-    "testing",
-    "communication",
-    "postman",
-    "react",
-    "typescript",
-    "javascript",
-    "node"
+    "ai",
+    "customer",
+    "support",
+    "product",
+    "jira",
+    "remote",
+    "gcp",
+    "community"
    ],
    "contract": false,
-   "first_seen": "2026-12-21T22:36+00:00",
-   "new": false,
+   "first_seen": "2026-12-22T11:31+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -950,57 +897,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "affirm-customer-advocacy-associate-ii",
-   "title": "Customer Advocacy Associate II",
-   "company": "Affirm",
-   "category": "Trainee / graduate program",
-   "score": 81,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/affirm-customer-advocacy-associate-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "quality",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "onboarding",
-    "remote",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "oscar-health-associate-insurance-product-strategy-innovation",
-   "title": "Associate, Insurance Product Strategy & Innovation",
-   "company": "Oscar Health",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/oscar-health-associate-insurance-product-strategy-innovation?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "product",
-    "analysis",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T03:54+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "carrot-software-engineer",
    "title": "Software Engineer",
    "company": "Carrot",
@@ -1151,30 +1047,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "instacart-sales-associate",
-   "title": "Sales Associate",
-   "company": "Instacart",
-   "category": "Trainee / graduate program",
-   "score": 72,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/instacart-sales-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-06",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "product",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-06T13:25+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
