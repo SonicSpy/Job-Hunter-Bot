@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T23:51+00:00",
+ "updated": "2026-12-23T05:56+00:00",
  "count": 48,
- "new_this_run": 4,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,31 +84,30 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "bottomline-technologies-forward-deployed-ai-engineer",
-   "title": "Forward-Deployed AI Engineer",
-   "company": "Bottomline Technologies",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
+   "id": "sarvam-audio-data-annotators",
+   "title": "Audio Data Annotators",
+   "company": "Sarvam",
+   "category": "AI evaluation / AI trainer",
+   "score": 98,
+   "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/bottomline-technologies/jobs/forward-deployed-ai-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/sarvam/d473648c-ce2f-4611-b547-5615d50cc531",
+   "source": "Company careers (Ashby)",
+   "posted": "2026-12-23",
    "matched_skills": [
     "evaluation",
-    "llm",
     "ai",
     "quality",
-    "testing",
-    "customer",
-    "support",
-    "communication"
+    "communication",
+    "english",
+    "hindi",
+    "annotation"
    ],
-   "contract": false,
-   "first_seen": "2026-12-22T23:51+00:00",
+   "contract": true,
+   "first_seen": "2026-12-23T05:56+00:00",
    "new": true,
-   "verified": "Link checked, still open"
+   "verified": "Live on company careers page"
   },
   {
    "id": "mercury-software-engineer-ai-experiences",
@@ -457,7 +456,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-22T23:51+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -536,6 +535,33 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "skycell-ag-2nd-level-support-specialist",
+   "title": "2nd Level Support Specialist",
+   "company": "SkyCell AG",
+   "category": "Non-coding tech (high pay)",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/skycell-ag/jobs/2nd-level-support-specialist?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-22",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "postman",
+    "sql",
+    "onboarding",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T05:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "carrot-it-support-specialist",
@@ -820,32 +846,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "prescient-security-penetration-testing",
-   "title": "Penetration Testing",
-   "company": "Prescient Security",
-   "category": "QA / testing",
-   "score": 83,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/prescient-security/jobs/penetration-testing-7924693472?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "support",
-    "communication",
-    "sql",
-    "python",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T23:51+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "meowtel-community-specialist-support-social-media-remote",
    "title": "Community Specialist (Support & Social Media) - Remote",
    "company": "Meowtel",
@@ -950,6 +950,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "people10-technologies-inc-quality-analyst",
+   "title": "Quality Analyst",
+   "company": "People10 Technologies, Inc.",
+   "category": "QA / testing",
+   "score": 82,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/people10-technologies-inc/jobs/quality-analyst?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "quality",
+    "test case",
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T05:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "texau-support-engineer",
    "title": "Support Engineer",
    "company": "TexAu",
@@ -970,7 +997,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-22T23:51+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1144,24 +1171,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-21T22:36+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "swiggy-business-analyst",
-   "title": "Business Analyst",
-   "company": "SWIGGY",
-   "category": "Non-coding tech (high pay)",
-   "score": 72,
-   "location": "Bengaluru, in",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.smartrecruiters.com/swiggy/6000000001668925",
-   "source": "Company careers (SmartRecruiters)",
-   "posted": "2026-12-22",
-   "matched_skills": [],
-   "contract": false,
-   "first_seen": "2026-12-22T19:16+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
