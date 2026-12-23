@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T13:43+00:00",
- "count": 49,
- "new_this_run": 5,
+ "updated": "2026-12-23T19:57+00:00",
+ "count": 45,
+ "new_this_run": 0,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -133,7 +133,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T13:43+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -145,7 +145,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -161,33 +161,6 @@
    "first_seen": "2026-12-18T21:56+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "code4ai-python-coding-ai-trainer",
-   "title": "Python Coding AI Trainer",
-   "company": "Code4AI",
-   "category": "AI evaluation / AI trainer",
-   "score": 94,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "english",
-    "product",
-    "sql",
-    "prompt",
-    "python",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T20:15+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-software-engineer-product",
@@ -240,7 +213,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T13:43+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -406,6 +379,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "code4ai-python-coding-ai-trainer",
+   "title": "Python Coding AI Trainer",
+   "company": "Code4AI",
+   "category": "AI evaluation / AI trainer",
+   "score": 90,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "english",
+    "product",
+    "sql",
+    "prompt",
+    "python",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "reddit-full-stack-software-engineer-signals",
    "title": "Full-Stack Software Engineer, Signals",
    "company": "Reddit",
@@ -508,33 +508,6 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "skycell-ag-2nd-level-support-specialist",
-   "title": "2nd Level Support Specialist",
-   "company": "SkyCell AG",
-   "category": "Non-coding tech (high pay)",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/skycell-ag/jobs/2nd-level-support-specialist?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "postman",
-    "sql",
-    "onboarding",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T05:56+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "carrot-it-support-specialist",
@@ -742,33 +715,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "tailscale-forward-deployed-engineer",
-   "title": "Forward Deployed Engineer",
-   "company": "Tailscale",
-   "category": "AI-assisted developer (full stack)",
-   "score": 83,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-forward-deployed-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
    "title": "Presales Customer Engineer (based in Brisbane)",
    "company": "Cloudflare",
@@ -839,7 +785,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T13:43+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -866,32 +812,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T13:43+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "meowtel-community-specialist-support-social-media-remote",
-   "title": "Community Specialist (Support & Social Media) - Remote",
-   "company": "Meowtel",
-   "category": "Gaming",
-   "score": 82,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -970,33 +890,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T02:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "people10-technologies-inc-quality-analyst",
-   "title": "Quality Analyst",
-   "company": "People10 Technologies, Inc.",
-   "category": "QA / testing",
-   "score": 82,
-   "location": "Remote, India",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/people10-technologies-inc/jobs/quality-analyst?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "quality",
-    "test case",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T05:56+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1125,7 +1018,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T13:43+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
