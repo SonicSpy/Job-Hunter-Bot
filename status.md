@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed or ghost jobs removed: 0
+Last run 2026-12-23T13:43+00:00 · raw jobs read: 12871 · matches: 49 · closed or ghost jobs removed: 0
 
 ## Remote boards
-- remotive: 195
+- remotive: 180
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 39
-- weworkremotely: 1485
+- workingnomads: 37
+- weworkremotely: 1458
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -54,7 +54,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Classplus | not found | 0 | add careers link manually if needed |
 | Cleartrip | not found | 0 | add careers link manually if needed |
 | CleverTap | not found | 0 | add careers link manually if needed |
-| Cloudflare | greenhouse | 551 | ok |
+| Cloudflare | greenhouse | 546 | ok |
 | Coding Ninjas | not found | 0 | add careers link manually if needed |
 | Cohere | ashby | 137 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
@@ -62,14 +62,14 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Coursera | greenhouse | 0 | ok |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 727 | ok |
+| Databricks | greenhouse | 729 | ok |
 | Deel | ashby | 0 | HTTP Error 404: Not Found |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 27 | ok |
 | Dream Games | greenhouse | 1 | ok |
 | Dream Sports | not found | 0 | add careers link manually if needed |
 | Dream11 | not found | 0 | add careers link manually if needed |
-| Druva | greenhouse | 18 | ok |
+| Druva | greenhouse | 17 | ok |
 | Dukaan | not found | 0 | add careers link manually if needed |
 | Duolingo | greenhouse | 61 | ok |
 | EA | not found | 0 | add careers link manually if needed |
@@ -82,7 +82,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Exotel | not found | 0 | add careers link manually if needed |
 | Expedia | not found | 0 | add careers link manually if needed |
 | Facilio | not found | 0 | add careers link manually if needed |
-| Fampay | lever | 8 | ok |
+| Fampay | lever | 9 | ok |
 | Fi Money | not found | 0 | add careers link manually if needed |
 | Figma | greenhouse | 152 | ok |
 | Flipkart | not found | 0 | add careers link manually if needed |
@@ -96,7 +96,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Games2win | not found | 0 | add careers link manually if needed |
 | Gameskraft | not found | 0 | add careers link manually if needed |
 | Garena | not found | 0 | add careers link manually if needed |
-| GitLab | greenhouse | 231 | ok |
+| GitLab | greenhouse | 232 | ok |
 | Glance | greenhouse | 24 | ok |
 | Glean | smartrecruiters | 1 | ok |
 | Global App Testing | not found | 0 | add careers link manually if needed |
@@ -104,7 +104,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Go Digit | not found | 0 | add careers link manually if needed |
 | Gojek | not found | 0 | add careers link manually if needed |
 | Grab | smartrecruiters | 100 | ok |
-| Grafana Labs | greenhouse | 102 | ok |
+| Grafana Labs | greenhouse | 97 | ok |
 | Grammarly | not found | 0 | add careers link manually if needed |
 | Great Learning | not found | 0 | add careers link manually if needed |
 | Groww | greenhouse | 8 | ok |
@@ -116,7 +116,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | HashiCorp | not found | 0 | add careers link manually if needed |
 | Hasura | not found | 0 | add careers link manually if needed |
 | HealthifyMe | not found | 0 | add careers link manually if needed |
-| Hevo Data | lever | 39 | ok |
+| Hevo Data | lever | 38 | ok |
 | Hitwicket | not found | 0 | add careers link manually if needed |
 | Homa Games | not found | 0 | add careers link manually if needed |
 | HubSpot | not found | 0 | add careers link manually if needed |
@@ -125,10 +125,10 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Huuuge Games | not found | 0 | add careers link manually if needed |
 | INDmoney | not found | 0 | add careers link manually if needed |
 | Icertis | not found | 0 | add careers link manually if needed |
-| InMobi | greenhouse | 53 | ok |
+| InMobi | greenhouse | 54 | ok |
 | InVideo | not found | 0 | add careers link manually if needed |
 | Innovaccer | not found | 0 | add careers link manually if needed |
-| Intercom | greenhouse | 161 | ok |
+| Intercom | greenhouse | 163 | ok |
 | Internshala | not found | 0 | add careers link manually if needed |
 | Intuit | not found | 0 | add careers link manually if needed |
 | Invisible Technologies | smartrecruiters | 10 | ok |
@@ -148,7 +148,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Kissflow | not found | 0 | add careers link manually if needed |
 | Kongregate | not found | 0 | add careers link manually if needed |
 | Krafton India | greenhouse | 5 | ok |
-| Krafton | greenhouse | 60 | ok |
+| Krafton | greenhouse | 59 | ok |
 | Krutrim | not found | 0 | add careers link manually if needed |
 | Kuku FM | not found | 0 | add careers link manually if needed |
 | Kwalee | not found | 0 | add careers link manually if needed |
@@ -171,7 +171,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Masai School | not found | 0 | add careers link manually if needed |
 | Mastercard | not found | 0 | add careers link manually if needed |
 | Mech Mocha | not found | 0 | add careers link manually if needed |
-| Meesho | lever | 62 | ok |
+| Meesho | lever | 63 | ok |
 | Mercor | ashby | 96 | ok |
 | Mindtickle | lever | 18 | ok |
 | Miniclip | not found | 0 | add careers link manually if needed |
@@ -180,7 +180,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | MobiKwik | not found | 0 | add careers link manually if needed |
 | Mobile Premier League | not found | 0 | add careers link manually if needed |
 | Mojang | not found | 0 | add careers link manually if needed |
-| MongoDB | greenhouse | 446 | ok |
+| MongoDB | greenhouse | 450 | ok |
 | Moon Active | ashby | 0 | ok |
 | Moonfrog | not found | 0 | add careers link manually if needed |
 | Myntra | not found | 0 | add careers link manually if needed |
@@ -202,13 +202,13 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 7 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 327 | ok |
+| Okta | greenhouse | 326 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
-| OpenAI | ashby | 892 | ok |
+| OpenAI | ashby | 890 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
-| Paytm | lever | 185 | ok |
+| Paytm | lever | 186 | ok |
 | Perplexity | ashby | 148 | ok |
 | PharmEasy | not found | 0 | add careers link manually if needed |
 | PhonePe | not found | 0 | add careers link manually if needed |
@@ -234,13 +234,13 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Revolut | not found | 0 | add careers link manually if needed |
 | Riot Games | greenhouse | 189 | ok |
 | Rippling | not found | 0 | add careers link manually if needed |
-| Roblox | greenhouse | 257 | ok |
+| Roblox | greenhouse | 256 | ok |
 | Rocketlane | not found | 0 | add careers link manually if needed |
 | Rockstar Games | greenhouse | 18 | ok |
 | Rollic | not found | 0 | add careers link manually if needed |
 | Rooter | not found | 0 | add careers link manually if needed |
 | Rovio | not found | 0 | add careers link manually if needed |
-| Rubrik | greenhouse | 237 | ok |
+| Rubrik | greenhouse | 236 | ok |
 | Salesforce | not found | 0 | add careers link manually if needed |
 | Sarvam | ashby | 47 | ok |
 | Sauce Labs | greenhouse | 12 | ok |
@@ -261,7 +261,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Slice | greenhouse | 5 | ok |
 | Smallcase | not found | 0 | add careers link manually if needed |
 | Snorkel AI | greenhouse | 40 | ok |
-| Snowflake | ashby | 399 | ok |
+| Snowflake | ashby | 401 | ok |
 | Space Ape Games | not found | 0 | add careers link manually if needed |
 | Spendflo | not found | 0 | add careers link manually if needed |
 | Spinny | not found | 0 | add careers link manually if needed |
@@ -289,7 +289,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Toptal | lever | 17 | ok |
 | Treebo | not found | 0 | add careers link manually if needed |
 | Turing | greenhouse | 31 | ok |
-| Twilio | greenhouse | 109 | ok |
+| Twilio | greenhouse | 110 | ok |
 | Twitch | greenhouse | 46 | ok |
 | Uber | not found | 0 | add careers link manually if needed |
 | Ubisoft | not found | 0 | add careers link manually if needed |
@@ -303,7 +303,7 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Vercel | greenhouse | 81 | ok |
 | Verloop.io | not found | 0 | add careers link manually if needed |
 | Visa | not found | 0 | add careers link manually if needed |
-| Voodoo | ashby | 98 | ok |
+| Voodoo | ashby | 96 | ok |
 | Walmart Global Tech | not found | 0 | add careers link manually if needed |
 | Wargaming | not found | 0 | add careers link manually if needed |
 | WebEngage | not found | 0 | add careers link manually if needed |
@@ -314,18 +314,18 @@ Last run 2026-12-23T05:56+00:00 · raw jobs read: 12923 · matches: 48 · closed
 | Yellow.ai | not found | 0 | add careers link manually if needed |
 | Zapier | ashby | 2 | ok |
 | Zendesk | not found | 0 | add careers link manually if needed |
-| Zenoti | greenhouse | 49 | ok |
+| Zenoti | greenhouse | 48 | ok |
 | Zepto | not found | 0 | add careers link manually if needed |
 | Zerodha | not found | 0 | add careers link manually if needed |
 | Zeta | lever | 30 | ok |
 | Zluri | not found | 0 | add careers link manually if needed |
 | Zoho | not found | 0 | add careers link manually if needed |
 | Zomato | not found | 0 | add careers link manually if needed |
-| Zscaler | greenhouse | 331 | ok |
+| Zscaler | greenhouse | 328 | ok |
 | Zupee | not found | 0 | add careers link manually if needed |
 | Zynga | not found | 0 | add careers link manually if needed |
 | ixigo | smartrecruiters | 10 | ok |
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 3
+Telegram: sent 5

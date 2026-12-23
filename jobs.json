@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T05:56+00:00",
- "count": 48,
- "new_this_run": 3,
+ "updated": "2026-12-23T13:43+00:00",
+ "count": 49,
+ "new_this_run": 5,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -106,35 +106,35 @@
    ],
    "contract": true,
    "first_seen": "2026-12-23T05:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
-   "id": "mercury-software-engineer-ai-experiences",
-   "title": "Software Engineer - AI Experiences",
-   "company": "Mercury",
-   "category": "AI-assisted developer (full stack)",
-   "score": 96,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
+   "id": "mongodb-associate-technical-services-engineer-cloud",
+   "title": "Associate Technical Services Engineer, Cloud",
+   "company": "MongoDB",
+   "category": "Trainee / graduate program",
+   "score": 98,
+   "location": "Bengaluru",
+   "mode": "Hybrid",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-09",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-23",
    "matched_skills": [
-    "llm",
     "ai",
-    "quality",
     "customer",
+    "support",
+    "communication",
     "product",
-    "saas",
-    "remote",
-    "react"
+    "python",
+    "javascript",
+    "node"
    ],
    "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
   },
   {
    "id": "gitlab-community-belonging-partner",
@@ -214,6 +214,33 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "refold-ai-strategic-finance-associate",
+   "title": "Strategic Finance Associate",
+   "company": "Refold AI",
+   "category": "Trainee / graduate program",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "saas"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -406,60 +433,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "databricks-forward-deployed-engineer-fde",
-   "title": "Forward Deployed Engineer (FDE)",
-   "company": "Databricks",
-   "category": "AI-assisted developer (full stack)",
-   "score": 88,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-12",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "python",
-    "remote",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-13T00:04+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "texau-frontend-developer",
-   "title": "Frontend Developer",
-   "company": "TexAu",
-   "category": "AI-assisted developer (full stack)",
-   "score": 88,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/texau/jobs/frontend-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "customer",
-    "communication",
-    "english",
-    "product",
-    "github",
-    "remote",
-    "react",
-    "javascript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T23:51+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "stripe-people-support-associate-talent-mobility",
    "title": "People Support Associate (Talent Mobility)",
    "company": "Stripe",
@@ -560,7 +533,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T05:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -846,6 +819,57 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "mactores-operations-associate",
+   "title": "Operations Associate",
+   "company": "Mactores",
+   "category": "Trainee / graduate program",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/mactores/jobs/operations-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "evaluation",
+    "support",
+    "communication",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "Crowdstrike",
+   "category": "Non-coding tech (high pay)",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "product",
+    "python",
+    "remote",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "meowtel-community-specialist-support-social-media-remote",
    "title": "Community Specialist (Support & Social Media) - Remote",
    "company": "Meowtel",
@@ -973,30 +997,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T05:56+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "texau-support-engineer",
-   "title": "Support Engineer",
-   "company": "TexAu",
-   "category": "Non-coding tech (high pay)",
-   "score": 81,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/texau/jobs/support-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "customer",
-    "support",
-    "product",
-    "remote",
-    "bugs"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T23:51+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -1104,6 +1104,29 @@
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
+   "title": "Specialist Sales Engineer, Cloud (India)",
+   "company": "Rubrik Job Board",
+   "category": "Non-coding tech (high pay)",
+   "score": 76,
+   "location": "Bengaluru, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
   },
   {
    "id": "paytm-service-operation-associate",
