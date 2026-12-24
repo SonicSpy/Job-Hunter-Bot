@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T00:18+00:00",
- "count": 44,
- "new_this_run": 3,
+ "updated": "2026-12-24T07:24+00:00",
+ "count": 46,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -184,7 +184,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-24T00:18+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -211,7 +211,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-24T00:18+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -481,6 +481,33 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "CrowdStrike",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, Asia",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "product",
+    "python",
+    "remote",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T07:24+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -968,7 +995,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-24T00:18+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1041,6 +1068,27 @@
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "micro1-gpu-programming-software-engineer",
+   "title": "GPU Programming Software Engineer",
+   "company": "micro1",
+   "category": "AI-assisted developer (full stack)",
+   "score": 75,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "onboarding",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T07:24+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {

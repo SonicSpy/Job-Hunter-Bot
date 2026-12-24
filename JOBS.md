@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 24 Dec 2026, 00:18 UTC · 44 open matches
+Updated 24 Dec 2026, 07:24 UTC · 46 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -10,8 +10,8 @@ Updated 24 Dec 2026, 00:18 UTC · 44 open matches
 | 98 | [Audio Data Annotators](https://jobs.ashbyhq.com/sarvam/d473648c-ce2f-4611-b547-5615d50cc531) | Sarvam | Remote | Remote | Not listed | 2026-12-23 |
 | 98 | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | MongoDB | Hybrid | Bengaluru | Not listed | 2026-12-23 |
 | 96 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8976375002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
-| 96 | [Android Personal Account Rater](https://himalayas.app/companies/turing/jobs/android-personal-account-rater?utm_source=api) 🆕 | Turing | Remote | Remote, Afghanistan, Algeria, Angola, Ar | Not listed | 2026-12-23 |
-| 95 | [Associate Clinical Operations Leader](https://himalayas.app/companies/parexel/jobs/associate-clinical-operations-leader?utm_source=api) 🆕 | Parexel | Remote | Remote, India | Not listed | 2026-12-23 |
+| 96 | [Android Personal Account Rater](https://himalayas.app/companies/turing/jobs/android-personal-account-rater?utm_source=api) | Turing | Remote | Remote, Afghanistan, Algeria, Angola, Ar | Not listed | 2026-12-23 |
+| 95 | [Associate Clinical Operations Leader](https://himalayas.app/companies/parexel/jobs/associate-clinical-operations-leader?utm_source=api) | Parexel | Remote | Remote, India | Not listed | 2026-12-23 |
 | 93 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 91 | [Front End Software Engineer, Consumer Engineering](https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs) | Reddit | Remote | Remote, Anywhere in the World | Not listed | 2026-12-04 |
 | 91 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
@@ -22,6 +22,7 @@ Updated 24 Dec 2026, 00:18 UTC · 44 open matches
 | 88 | [Full-Stack Software Engineer, Signals](https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Reddit | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
 | 87 | [People Support Associate (Talent Mobility)](https://stripe.com/jobs/search?gh_jid=8447237) | Stripe | On-site | Bengaluru | Not listed | 2026-12-10 |
 | 87 | [Technical Support Specialist II (12 month FTC)](https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
+| 87 | [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) 🆕 | CrowdStrike | Remote | Remote, Asia | Not listed | 2026-12-23 |
 | 86 | [Forward Deployed Engineer, Professional Services - App Services & Dev](https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824) | Cloudflare | Remote | Distributed | Not listed | 2026-12-14 |
 | 85 | [IT Support Specialist](https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Carrot | Remote | Remote, Anywhere in the World | Not listed | 2026-12-05 |
 | 85 | [Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK](https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
@@ -40,10 +41,11 @@ Updated 24 Dec 2026, 00:18 UTC · 44 open matches
 | 79 | [Customer Success Adoption Specialist](https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Samsara | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
 | 79 | [Consulting Pre-Sales Systems Engineer, Strategics - Comcast](https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 78 | [Associate Risk Operations Analyst](https://weworkremotely.com/remote-jobs/tebra-associate-risk-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Tebra | Remote | Remote, Anywhere in the World | Not listed | 2026-12-03 |
-| 77 | [Pre-Sales Engineer – Bangalore India](https://himalayas.app/companies/holistic-ai/jobs/pre-sales-engineer-bangalore-india-3858486794?utm_source=api) 🆕 | Holistic AI | Hybrid | Remote, India | USD 50000-50000 / year | 2026-12-23 |
+| 77 | [Pre-Sales Engineer – Bangalore India](https://himalayas.app/companies/holistic-ai/jobs/pre-sales-engineer-bangalore-india-3858486794?utm_source=api) | Holistic AI | Hybrid | Remote, India | USD 50000-50000 / year | 2026-12-23 |
 | 76 | [Specialist Sales Engineer, Cloud (India)](https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852) | Rubrik Job Board | On-site | Bengaluru, India | Not listed | 2026-12-23 |
 | 75 | [Service Operation - Associate](https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d) | Paytm | On-site | Noida, Uttar Pradesh | Not listed | 2026-12-04 |
 | 75 | [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Remote | Remote, Asia Only | Not listed | 2026-12-10 |
+| 75 | [GPU Programming Software Engineer](https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer?utm_source=api) 🆕 | micro1 | Remote | Remote, Worldwide | Not listed | 2026-12-24 |
 | 72 | [Product Analyst](https://jobs.smartrecruiters.com/ixigo/744000168266110) | ixigo | On-site | New Delhi, in | Not listed | 2026-12-21 |
 | 70 | [Client Success Support Specialist II](https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
 | 69 | [associate legal counsel](https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20) | CRED | On-site | bengaluru | Not listed | 2026-12-10 |
