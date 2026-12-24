@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T19:57+00:00",
- "count": 45,
- "new_this_run": 0,
+ "updated": "2026-12-24T00:18+00:00",
+ "count": 44,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -145,7 +145,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -161,6 +161,58 @@
    "first_seen": "2026-12-18T21:56+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "turing-android-personal-account-rater",
+   "title": "Android Personal Account Rater",
+   "company": "Turing",
+   "category": "AI evaluation / AI trainer",
+   "score": 96,
+   "location": "Remote, Afghanistan, Algeria, Angola, Armenia, Azerbaijan, Bahrain, Bangladesh, Benin, Bhutan, Botswana, British Indian Ocean Territory, Brunei Darussalam, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, China, Comoros, Congo, Congo, The Democratic Republic of the, Côte d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Georgia, Ghana, Guinea, Guinea-Bissau, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kenya, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Lesotho, Liberia, Libya, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Mauritania, Mauritius, Mayotte, Mongolia, Morocco, Mozambique, Myanmar, Namibia, Nepal, Niger, Nigeria, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Rwanda, Réunion, Saint Helena, Ascension and Tristan da Cunha, Sao Tome and Principe, Saudi Arabia, Senegal, Seychelles, Sierra Leone, Singapore, Somalia, South Africa, South Korea, South Sudan, Sri Lanka, Sudan, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tunisia, Turkey, Turkmenistan, Uganda, United Arab Emirates, Uzbekistan, Vietnam, Western Sahara, Yemen, Zambia, Zimbabwe",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/turing/jobs/android-personal-account-rater?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "evaluation",
+    "communication",
+    "english",
+    "gemini",
+    "onboarding",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-24T00:18+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "parexel-associate-clinical-operations-leader",
+   "title": "Associate Clinical Operations Leader",
+   "company": "Parexel",
+   "category": "Trainee / graduate program",
+   "score": 95,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/parexel/jobs/associate-clinical-operations-leader?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "quality",
+    "customer",
+    "support",
+    "communication",
+    "english",
+    "product",
+    "analysis",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T00:18+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-software-engineer-product",
@@ -186,33 +238,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "refold-ai-strategic-finance-associate",
-   "title": "Strategic Finance Associate",
-   "company": "Refold AI",
-   "category": "Trainee / graduate program",
-   "score": 92,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/refold-ai/jobs/strategic-finance-associate-4215493913?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "analysis",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -296,33 +321,6 @@
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "supabase-software-engineer-pipelines",
-   "title": "Software Engineer - Pipelines",
-   "company": "Supabase",
-   "category": "AI-assisted developer (full stack)",
-   "score": 90,
-   "location": "Remote, Global",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
-   "source": "Company careers (Ashby)",
-   "posted": "2026-12-01",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "remote",
-    "supabase",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "gitlab-quality-assurance-engineer",
@@ -765,57 +763,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "mactores-operations-associate",
-   "title": "Operations Associate",
-   "company": "Mactores",
-   "category": "Trainee / graduate program",
-   "score": 83,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/mactores/jobs/operations-associate?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "evaluation",
-    "support",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
-   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "company": "Crowdstrike",
-   "category": "Non-coding tech (high pay)",
-   "score": 83,
-   "location": "Remote, India",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "python",
-    "remote",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
    "title": "Associate, Regulatory Reporting & Data Specialist",
    "company": "Upstart",
@@ -996,6 +943,32 @@
    "contract": false,
    "first_seen": "2026-12-04T07:53+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "holistic-ai-pre-sales-engineer-bangalore-india",
+   "title": "Pre-Sales Engineer – Bangalore India",
+   "company": "Holistic AI",
+   "category": "Non-coding tech (high pay)",
+   "score": 77,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "USD 50000-50000 / year",
+   "url": "https://himalayas.app/companies/holistic-ai/jobs/pre-sales-engineer-bangalore-india-3858486794?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "english",
+    "product",
+    "saas",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T00:18+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
