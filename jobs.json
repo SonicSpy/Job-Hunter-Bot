@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T07:24+00:00",
- "count": 46,
- "new_this_run": 2,
+ "updated": "2026-12-24T15:41+00:00",
+ "count": 48,
+ "new_this_run": 7,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -145,7 +145,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -163,55 +163,57 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "turing-android-personal-account-rater",
-   "title": "Android Personal Account Rater",
-   "company": "Turing",
+   "id": "volga-partners-tamil-tax-accounting-auditing-specialist-sme-ai-evaluator",
+   "title": "Tamil | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+   "company": "Volga Partners",
    "category": "AI evaluation / AI trainer",
-   "score": 96,
-   "location": "Remote, Afghanistan, Algeria, Angola, Armenia, Azerbaijan, Bahrain, Bangladesh, Benin, Bhutan, Botswana, British Indian Ocean Territory, Brunei Darussalam, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, China, Comoros, Congo, Congo, The Democratic Republic of the, Côte d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Eswatini, Ethiopia, Gabon, Gambia, Georgia, Ghana, Guinea, Guinea-Bissau, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kenya, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Lesotho, Liberia, Libya, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Mauritania, Mauritius, Mayotte, Mongolia, Morocco, Mozambique, Myanmar, Namibia, Nepal, Niger, Nigeria, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Rwanda, Réunion, Saint Helena, Ascension and Tristan da Cunha, Sao Tome and Principe, Saudi Arabia, Senegal, Seychelles, Sierra Leone, Singapore, Somalia, South Africa, South Korea, South Sudan, Sri Lanka, Sudan, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tunisia, Turkey, Turkmenistan, Uganda, United Arab Emirates, Uzbekistan, Vietnam, Western Sahara, Yemen, Zambia, Zimbabwe",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/turing/jobs/android-personal-account-rater?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "evaluation",
-    "communication",
-    "english",
-    "gemini",
-    "onboarding",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-24T00:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "parexel-associate-clinical-operations-leader",
-   "title": "Associate Clinical Operations Leader",
-   "company": "Parexel",
-   "category": "Trainee / graduate program",
-   "score": 95,
+   "score": 94,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/parexel/jobs/associate-clinical-operations-leader?utm_source=api",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/tamil-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "matched_skills": [
+    "evaluation",
+    "ai",
     "quality",
-    "customer",
+    "documentation",
     "support",
-    "communication",
-    "english",
-    "product",
-    "analysis",
-    "remote"
+    "hindi",
+    "telugu",
+    "onboarding"
    ],
-   "contract": false,
-   "first_seen": "2026-12-24T00:18+00:00",
-   "new": false,
+   "contract": true,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "volga-partners-hindi-tax-accounting-auditing-specialist-sme-ai-evaluator",
+   "title": "Hindi | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+   "company": "Volga Partners",
+   "category": "AI evaluation / AI trainer",
+   "score": 94,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/hindi-tax-accounting-auditing-specialist-sme-ai-evaluator?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "documentation",
+    "support",
+    "hindi",
+    "telugu",
+    "onboarding"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -239,6 +241,59 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "webengage-software-engineer-frontend",
+   "title": "Software Engineer- Frontend",
+   "company": "WebEngage",
+   "category": "AI-assisted developer (full stack)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "communication",
+    "product",
+    "saas",
+    "react",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "gigmos-it-support-associate",
+   "title": "IT Support Associate",
+   "company": "Gigmos",
+   "category": "Trainee / graduate program",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/gigmos/jobs/it-support-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "jira",
+    "onboarding",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -431,6 +486,29 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "webengage-growth-associate-mar-tech",
+   "title": "Growth Associate, Mar-tech",
+   "company": "WebEngage",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "customer",
+    "communication",
+    "product",
+    "steam"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "stripe-people-support-associate-talent-mobility",
    "title": "People Support Associate (Talent Mobility)",
    "company": "Stripe",
@@ -507,7 +585,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-24T07:24+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -587,55 +665,6 @@
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
    "verified": "Link checked, still open"
-  },
-  {
-   "id": "groww-associate-enterprise-risk-management",
-   "title": "Associate - Enterprise Risk Management",
-   "company": "Groww",
-   "category": "Trainee / graduate program",
-   "score": 85,
-   "location": "Bengaluru, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-16",
-   "matched_skills": [
-    "quality",
-    "customer",
-    "communication",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-16T18:55+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "zscaler-customer-support-associate-i",
-   "title": "Customer Support Associate I",
-   "company": "Zscaler",
-   "category": "Trainee / graduate program",
-   "score": 84,
-   "location": "Bangalore, IND; Mohali, IND",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263575007",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-02",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
   },
   {
    "id": "gitlab-customer-success-latam",
@@ -740,6 +769,31 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "supportyourapp-fluent-english-technical-support-consultant-vpn-networking",
+   "title": "(Fluent English) Technical Support Consultant (VPN & Networking)",
+   "company": "SupportYourApp",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/supportyourapp/jobs/fluent-english-technical-support-consultant-vpn-networking-1088189940?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "customer",
+    "support",
+    "english",
+    "saas",
+    "remote",
+    "community"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
    "title": "Presales Customer Engineer (based in Brisbane)",
    "company": "Cloudflare",
@@ -788,6 +842,30 @@
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "wadhwani-ai-associate-machine-learning-scientist",
+   "title": "Associate Machine Learning Scientist",
+   "company": "Wadhwani AI",
+   "category": "Trainee / graduate program",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "analysis",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T15:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
@@ -866,6 +944,30 @@
    "first_seen": "2026-12-09T02:35+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "groww-associate-enterprise-risk-management",
+   "title": "Associate - Enterprise Risk Management",
+   "company": "Groww",
+   "category": "Trainee / graduate program",
+   "score": 81,
+   "location": "Bengaluru, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-16",
+   "matched_skills": [
+    "quality",
+    "customer",
+    "communication",
+    "product",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-16T18:55+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "carrot-software-engineer",
@@ -973,32 +1075,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "holistic-ai-pre-sales-engineer-bangalore-india",
-   "title": "Pre-Sales Engineer – Bangalore India",
-   "company": "Holistic AI",
-   "category": "Non-coding tech (high pay)",
-   "score": 77,
-   "location": "Remote, India",
-   "mode": "Hybrid",
-   "salary": "USD 50000-50000 / year",
-   "url": "https://himalayas.app/companies/holistic-ai/jobs/pre-sales-engineer-bangalore-india-3858486794?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "english",
-    "product",
-    "saas",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T00:18+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
    "title": "Specialist Sales Engineer, Cloud (India)",
    "company": "Rubrik Job Board",
@@ -1068,27 +1144,6 @@
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "micro1-gpu-programming-software-engineer",
-   "title": "GPU Programming Software Engineer",
-   "company": "micro1",
-   "category": "AI-assisted developer (full stack)",
-   "score": 75,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T07:24+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
