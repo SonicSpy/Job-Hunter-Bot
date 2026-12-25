@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-25T16:32+00:00 · raw jobs read: 12671 · matches: 38 · closed or ghost jobs removed: 0
+Last run 2026-12-25T21:56+00:00 · raw jobs read: 12645 · matches: 39 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
@@ -8,7 +8,7 @@ Last run 2026-12-25T16:32+00:00 · raw jobs read: 12671 · matches: 38 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1341
+- weworkremotely: 1316
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -234,7 +234,7 @@ Last run 2026-12-25T16:32+00:00 · raw jobs read: 12671 · matches: 38 · closed
 | Revolut | not found | 0 | add careers link manually if needed |
 | Riot Games | greenhouse | 189 | ok |
 | Rippling | not found | 0 | add careers link manually if needed |
-| Roblox | greenhouse | 255 | ok |
+| Roblox | greenhouse | 254 | ok |
 | Rocketlane | not found | 0 | add careers link manually if needed |
 | Rockstar Games | greenhouse | 18 | ok |
 | Rollic | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-25T16:32+00:00 · raw jobs read: 12671 · matches: 38 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 2
+Telegram: sent 4

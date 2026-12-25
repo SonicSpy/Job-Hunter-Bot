@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T16:32+00:00",
- "count": 38,
- "new_this_run": 2,
+ "updated": "2026-12-25T21:56+00:00",
+ "count": 39,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -136,6 +136,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "parexel-rpa-copilot-automation-developer-and-support-engineer",
+   "title": "RPA-CoPilot Automation Developer and Support Engineer",
+   "company": "Parexel",
+   "category": "Non-coding tech (high pay)",
+   "score": 96,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/parexel/jobs/rpa-copilot-automation-developer-and-support-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "api"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T21:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "mercury-software-engineer-product",
    "title": "Software Engineer - Product",
    "company": "Mercury",
@@ -160,33 +187,6 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "avid-technical-support-engineer",
-   "title": "Technical Support Engineer",
-   "company": "Avid",
-   "category": "Non-coding tech (high pay)",
-   "score": 93,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/avid/jobs/technical-support-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-25",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-25T16:32+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -268,6 +268,33 @@
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "pixibo-frontend-engineer-india",
+   "title": "Frontend Engineer - India",
+   "company": "Pixibo",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/pixibo/jobs/frontend-engineer-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "remote",
+    "react",
+    "typescript",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T21:56+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -375,7 +402,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-25T16:32+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -714,6 +741,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "interview-mocha-full-stack-developer",
+   "title": "Full stack developer",
+   "company": "Interview Mocha",
+   "category": "AI-assisted developer (full stack)",
+   "score": 82,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/interview-mocha/jobs/full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "sql",
+    "analysis",
+    "full stack"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T21:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -736,33 +788,6 @@
    "first_seen": "2026-12-16T18:55+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "samsara-customer-success-adoption-specialist",
-   "title": "Customer Success Adoption Specialist",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 79,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-03",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "saas",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "everpure-consulting-pre-sales-systems-engineer-strategics-comcast",
@@ -792,32 +817,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "tebra-associate-risk-operations-analyst",
-   "title": "Associate Risk Operations Analyst",
-   "company": "Tebra",
-   "category": "Trainee / graduate program",
-   "score": 78,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/tebra-associate-risk-operations-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-03",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "analysis",
-    "saas",
-    "onboarding",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T07:53+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
    "title": "Specialist Sales Engineer, Cloud (India)",
    "company": "Rubrik Job Board",
@@ -839,6 +838,29 @@
    "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "coditation-systems-software-developer-node-js",
+   "title": "Software Developer (Node.js)",
+   "company": "Coditation Systems",
+   "category": "AI-assisted developer (full stack)",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/coditation-systems/jobs/software-developer-node-js?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "support",
+    "product",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T21:56+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "paytm-service-operation-associate",
