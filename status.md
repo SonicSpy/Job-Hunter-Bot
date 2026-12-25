@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed or ghost jobs removed: 0
+Last run 2026-12-25T08:58+00:00 · raw jobs read: 12689 · matches: 55 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
@@ -8,7 +8,7 @@ Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 37
-- weworkremotely: 1368
+- weworkremotely: 1347
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -54,7 +54,7 @@ Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed
 | Classplus | not found | 0 | add careers link manually if needed |
 | Cleartrip | not found | 0 | add careers link manually if needed |
 | CleverTap | not found | 0 | add careers link manually if needed |
-| Cloudflare | greenhouse | 543 | ok |
+| Cloudflare | greenhouse | 542 | ok |
 | Coding Ninjas | not found | 0 | add careers link manually if needed |
 | Cohere | ashby | 141 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
@@ -202,7 +202,7 @@ Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 6 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 317 | ok |
+| Okta | greenhouse | 314 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
 | OpenAI | ashby | 878 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
@@ -267,7 +267,7 @@ Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed
 | Spinny | not found | 0 | add careers link manually if needed |
 | Sprinklr | not found | 0 | add careers link manually if needed |
 | Stillfront | not found | 0 | add careers link manually if needed |
-| Stripe | greenhouse | 723 | ok |
+| Stripe | greenhouse | 721 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
 | Supabase | ashby | 78 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 9
+Telegram: sent 10

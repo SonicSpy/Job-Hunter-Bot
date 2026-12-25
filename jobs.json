@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T01:23+00:00",
- "count": 51,
- "new_this_run": 9,
+ "updated": "2026-12-25T08:58+00:00",
+ "count": 55,
+ "new_this_run": 13,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,33 +84,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "supabase-support-engineer-apac",
-   "title": "Support Engineer (APAC)",
-   "company": "Supabase",
-   "category": "Non-coding tech (high pay)",
-   "score": 100,
-   "location": "Remote, APAC",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
-   "source": "Jobicy (find company link before applying)",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "test case",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T21:17+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "sarvam-audio-data-annotators",
    "title": "Audio Data Annotators",
    "company": "Sarvam",
@@ -190,33 +163,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "canonical-c-rust-graphics-and-windowing-system-software-engineer-mir",
-   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
-   "company": "Canonical",
-   "category": "AI-assisted developer (full stack)",
-   "score": 96,
-   "location": "Remote, APAC,  EMEA",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
-   "source": "Jobicy (find company link before applying)",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "harris-associate-technical-support-consultant",
    "title": "Associate Technical Support Consultant",
    "company": "Harris",
@@ -239,34 +185,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "acrobyte-technologies-full-stack-developer",
-   "title": "Full Stack Developer",
-   "company": "Acrobyte Technologies",
-   "category": "AI-assisted developer (full stack)",
-   "score": 94,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "quality",
-    "testing",
-    "product",
-    "python",
-    "react",
-    "typescript",
-    "javascript",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -294,6 +213,33 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "vertex-inc-software-support-engineer-ii",
+   "title": "Software Support Engineer II",
+   "company": "Vertex Inc.",
+   "category": "Non-coding tech (high pay)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/vertex-inc/jobs/software-support-engineer-ii?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "english",
+    "product",
+    "sql",
+    "jira"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -459,33 +405,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "reddit-full-stack-software-engineer-signals",
-   "title": "Full-Stack Software Engineer, Signals",
-   "company": "Reddit",
-   "category": "AI-assisted developer (full stack)",
-   "score": 88,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-03",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "api",
-    "prompt",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "stripe-people-support-associate-talent-mobility",
    "title": "People Support Associate (Talent Mobility)",
    "company": "Stripe",
@@ -644,58 +563,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "coditation-systems-software-developer",
-   "title": "Software Developer",
-   "company": "Coditation Systems",
-   "category": "AI-assisted developer (full stack)",
-   "score": 85,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/coditation-systems/jobs/software-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "support",
-    "product",
-    "react",
-    "typescript",
-    "javascript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "gitlab-customer-success-latam",
-   "title": "Customer Success LATAM",
-   "company": "GitLab",
-   "category": "Non-coding tech (high pay)",
-   "score": 84,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-03",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "english",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-03T11:30+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "gitlab-customer-success-engineer-mea",
    "title": "Customer Success Engineer, MEA",
    "company": "GitLab",
@@ -838,33 +705,6 @@
     "quality",
     "customer",
     "support",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-08T16:40+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "samsara-enterprise-core-sales-engineer-dach",
-   "title": "Enterprise Core Sales Engineer - DACH",
-   "company": "Samsara",
-   "category": "Non-coding tech (high pay)",
-   "score": 82,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-core-sales-engineer-dach?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-08",
-   "matched_skills": [
-    "evaluation",
-    "testing",
-    "customer",
-    "support",
-    "communication",
-    "english",
-    "product",
     "remote"
    ],
    "contract": false,
@@ -1027,29 +867,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "astreya-golang-software-engineer-ii",
-   "title": "Golang Software Engineer II",
-   "company": "Astreya",
-   "category": "AI-assisted developer (full stack)",
-   "score": 76,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/astreya/jobs/golang-software-engineer-ii?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "support",
-    "python",
-    "docker",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "paytm-service-operation-associate",
    "title": "Service Operation - Associate",
    "company": "Paytm",
@@ -1099,25 +916,26 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "first-advantage-customer-success-partner",
-   "title": "Customer Success Partner",
-   "company": "First Advantage",
-   "category": "Non-coding tech (high pay)",
-   "score": 75,
-   "location": "Remote, India",
+   "id": "g2i-inc-software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
+   "title": "Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 73,
+   "location": "Remote, Worldwide",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/first-advantage/jobs/customer-success-partner-7174759884?utm_source=api",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "matched_skills": [
-    "customer",
-    "communication",
-    "product"
+    "ai",
+    "english",
+    "product",
+    "remote"
    ],
-   "contract": false,
-   "first_seen": "2026-12-24T21:17+00:00",
-   "new": false,
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -1183,7 +1001,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1205,7 +1023,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1227,7 +1045,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-25T01:23+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1249,6 +1067,248 @@
    ],
    "contract": true,
    "first_seen": "2026-12-25T01:23+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-medical-devices-ai-task-creation",
+   "title": "Software Engineer, Medical Devices (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-data-databases-and-storage-ai-task-creation",
+   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-bioinformatics-ai-task-creation",
+   "title": "Software Engineer, Bioinformatics (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-navigation-and-positioning-ai-task-creation",
+   "title": "Software Engineer, Navigation and Positioning (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-quantum-computing-ai-task-creation",
+   "title": "Software Engineer, Quantum Computing (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-physics-ai-task-creation",
+   "title": "Software Engineer, Physics (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-machine-learning-and-accelerators-ai-task-creation",
+   "title": "Software Engineer, Machine Learning and Accelerators (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-robotics-and-manufacturing-ai-task-creation",
+   "title": "Software Engineer, Robotics and Manufacturing (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-aerospace-ai-task-creation",
+   "title": "Software Engineer, Aerospace (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-systems-compilers-and-runtimes-ai-task-creation",
+   "title": "Software Engineer, Systems, Compilers and Runtimes (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-electronic-design-automation-ai-task-creation",
+   "title": "Software Engineer, Electronic Design Automation (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T08:58+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
