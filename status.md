@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2026-12-25T08:58+00:00 · raw jobs read: 12689 · matches: 55 · closed or ghost jobs removed: 0
+Last run 2026-12-25T16:32+00:00 · raw jobs read: 12671 · matches: 38 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 37
-- weworkremotely: 1347
+- workingnomads: 36
+- weworkremotely: 1341
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -175,7 +175,7 @@ Last run 2026-12-25T08:58+00:00 · raw jobs read: 12689 · matches: 55 · closed
 | Mercor | ashby | 97 | ok |
 | Mindtickle | lever | 17 | ok |
 | Miniclip | not found | 0 | add careers link manually if needed |
-| Miro | ashby | 11 | ok |
+| Miro | ashby | 0 | ok |
 | MoEngage | not found | 0 | add careers link manually if needed |
 | MobiKwik | not found | 0 | add careers link manually if needed |
 | Mobile Premier League | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-25T08:58+00:00 · raw jobs read: 12689 · matches: 55 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 10
+Telegram: sent 2
