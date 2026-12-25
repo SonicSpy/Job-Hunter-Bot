@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-24T21:17+00:00 · raw jobs read: 12715 · matches: 46 · closed or ghost jobs removed: 0
+Last run 2026-12-25T01:23+00:00 · raw jobs read: 12716 · matches: 51 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
@@ -8,7 +8,7 @@ Last run 2026-12-24T21:17+00:00 · raw jobs read: 12715 · matches: 46 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 37
-- weworkremotely: 1366
+- weworkremotely: 1368
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -62,7 +62,7 @@ Last run 2026-12-24T21:17+00:00 · raw jobs read: 12715 · matches: 46 · closed
 | Coursera | greenhouse | 0 | HTTP Error 404: Not Found |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 720 | ok |
+| Databricks | greenhouse | 719 | ok |
 | Deel | ashby | 0 | HTTP Error 404: Not Found |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 27 | ok |
@@ -261,13 +261,13 @@ Last run 2026-12-24T21:17+00:00 · raw jobs read: 12715 · matches: 46 · closed
 | Slice | greenhouse | 5 | ok |
 | Smallcase | not found | 0 | add careers link manually if needed |
 | Snorkel AI | greenhouse | 40 | ok |
-| Snowflake | ashby | 398 | ok |
+| Snowflake | ashby | 399 | ok |
 | Space Ape Games | not found | 0 | add careers link manually if needed |
 | Spendflo | not found | 0 | add careers link manually if needed |
 | Spinny | not found | 0 | add careers link manually if needed |
 | Sprinklr | not found | 0 | add careers link manually if needed |
 | Stillfront | not found | 0 | add careers link manually if needed |
-| Stripe | greenhouse | 724 | ok |
+| Stripe | greenhouse | 723 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
 | Supabase | ashby | 78 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-24T21:17+00:00 · raw jobs read: 12715 · matches: 46 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 6
+Telegram: sent 9

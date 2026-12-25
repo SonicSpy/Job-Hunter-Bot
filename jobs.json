@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T21:17+00:00",
- "count": 46,
- "new_this_run": 6,
+ "updated": "2026-12-25T01:23+00:00",
+ "count": 51,
+ "new_this_run": 9,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,33 +84,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "the-leadership-thread-full-stack-developer-remote-open-across-india",
-   "title": "Full Stack Developer - Remote | Open Across India",
-   "company": "The Leadership Thread",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "USD 35000-55000 / year",
-   "url": "https://himalayas.app/companies/the-leadership-thread/jobs/full-stack-developer-remote-open-across-india?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "support",
-    "communication",
-    "english",
-    "product",
-    "sql",
-    "python"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-24T21:17+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "supabase-support-engineer-apac",
    "title": "Support Engineer (APAC)",
    "company": "Supabase",
@@ -134,7 +107,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-24T21:17+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -217,29 +190,82 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "dotmatics-pre-sales-engineer-chemistry-luma",
-   "title": "Pre-sales Engineer, Chemistry | Luma",
-   "company": "Dotmatics",
-   "category": "Non-coding tech (high pay)",
+   "id": "canonical-c-rust-graphics-and-windowing-system-software-engineer-mir",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "company": "Canonical",
+   "category": "AI-assisted developer (full stack)",
    "score": 96,
-   "location": "Remote, India",
+   "location": "Remote, APAC,  EMEA",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/dotmatics/jobs/pre-sales-engineer-chemistry-luma?utm_source=api",
-   "source": "Himalayas",
+   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+   "source": "Jobicy (find company link before applying)",
    "posted": "2026-12-24",
    "matched_skills": [
-    "evaluation",
     "ai",
+    "testing",
+    "documentation",
     "customer",
     "support",
     "communication",
     "product",
-    "sql",
-    "analysis"
+    "remote"
    ],
    "contract": false,
-   "first_seen": "2026-12-24T21:17+00:00",
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "harris-associate-technical-support-consultant",
+   "title": "Associate Technical Support Consultant",
+   "company": "Harris",
+   "category": "Non-coding tech (high pay)",
+   "score": 95,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/harris/jobs/associate-technical-support-consultant?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "sql",
+    "prompt"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "acrobyte-technologies-full-stack-developer",
+   "title": "Full Stack Developer",
+   "company": "Acrobyte Technologies",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "product",
+    "python",
+    "react",
+    "typescript",
+    "javascript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T01:23+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -618,6 +644,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "coditation-systems-software-developer",
+   "title": "Software Developer",
+   "company": "Coditation Systems",
+   "category": "AI-assisted developer (full stack)",
+   "score": 85,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/coditation-systems/jobs/software-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "support",
+    "product",
+    "react",
+    "typescript",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-customer-success-latam",
    "title": "Customer Success LATAM",
    "company": "GitLab",
@@ -718,29 +770,6 @@
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "fusefx-production-coordinator",
-   "title": "Production Coordinator",
-   "company": "FuseFX",
-   "category": "Gaming",
-   "score": 84,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/fusefx/jobs/production-coordinator?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "quality",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T21:17+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
@@ -895,28 +924,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "rajyug-it-solutions-pvt-ltd-react-js-developer",
-   "title": "React JS Developer",
-   "company": "Rajyug IT Solutions Pvt Ltd",
-   "category": "AI-assisted developer (full stack)",
-   "score": 81,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rajyug-it-solutions-pvt-ltd/jobs/react-js-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-24",
-   "matched_skills": [
-    "customer",
-    "react",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T21:17+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "samsara-customer-success-adoption-specialist",
    "title": "Customer Success Adoption Specialist",
    "company": "Samsara",
@@ -1020,6 +1027,29 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "astreya-golang-software-engineer-ii",
+   "title": "Golang Software Engineer II",
+   "company": "Astreya",
+   "category": "AI-assisted developer (full stack)",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/astreya/jobs/golang-software-engineer-ii?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-24",
+   "matched_skills": [
+    "support",
+    "python",
+    "docker",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "paytm-service-operation-associate",
    "title": "Service Operation - Associate",
    "company": "Paytm",
@@ -1087,7 +1117,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-24T21:17+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -1132,6 +1162,94 @@
    "contract": false,
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-weather-and-climate-ai-task-creation",
+   "title": "Software Engineer, Weather and Climate (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-graphics-media-and-signal-processing-ai-task-creation",
+   "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-chemistry-and-materials-science-ai-task-creation",
+   "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "g2i-inc-software-engineer-embedded-systems-ai-task-creation",
+   "title": "Software Engineer, Embedded Systems (AI Task Creation)",
+   "company": "G2i Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 70,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-25",
+   "matched_skills": [
+    "ai",
+    "english",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-25T01:23+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
