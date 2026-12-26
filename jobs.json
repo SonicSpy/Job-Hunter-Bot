@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T21:56+00:00",
- "count": 39,
- "new_this_run": 4,
+ "updated": "2026-12-26T02:19+00:00",
+ "count": 38,
+ "new_this_run": 0,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -159,7 +159,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-25T21:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -294,7 +294,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-25T21:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -375,33 +375,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "citibank-switzerland-ag-quality-assurance-and-user-acceptance-testing-analyst",
-   "title": "Quality Assurance and User Acceptance Testing Analyst",
-   "company": "Citibank (Switzerland) AG",
-   "category": "QA / testing",
-   "score": 89,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/citibank-switzerland-ag/jobs/quality-assurance-and-user-acceptance-testing-analyst?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-25",
-   "matched_skills": [
-    "evaluation",
-    "quality",
-    "test case",
-    "testing",
-    "documentation",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-25T16:32+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -762,7 +735,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-25T21:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -859,7 +832,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-25T21:56+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {

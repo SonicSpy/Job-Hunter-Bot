@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-25T21:56+00:00 · raw jobs read: 12645 · matches: 39 · closed or ghost jobs removed: 0
+Last run 2026-12-26T02:19+00:00 · raw jobs read: 12649 · matches: 38 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
@@ -8,7 +8,7 @@ Last run 2026-12-25T21:56+00:00 · raw jobs read: 12645 · matches: 39 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1316
+- weworkremotely: 1319
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -248,7 +248,7 @@ Last run 2026-12-25T21:56+00:00 · raw jobs read: 12645 · matches: 39 · closed
 | Scale AI | greenhouse | 145 | ok |
 | Scaler | ashby | 3 | ok |
 | Sciplay | not found | 0 | add careers link manually if needed |
-| Scopely | greenhouse | 158 | ok |
+| Scopely | greenhouse | 159 | ok |
 | ServiceNow | smartrecruiters | 1 | ok |
 | Setu | not found | 0 | add careers link manually if needed |
 | ShareChat | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-25T21:56+00:00 · raw jobs read: 12645 · matches: 39 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 4
+Telegram: no new jobs
