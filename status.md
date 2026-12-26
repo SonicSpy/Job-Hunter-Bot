@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-26T16:20+00:00 · raw jobs read: 12627 · matches: 36 · closed or ghost jobs removed: 0
+Last run 2026-12-26T20:51+00:00 · raw jobs read: 12602 · matches: 35 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 165
@@ -8,7 +8,7 @@ Last run 2026-12-26T16:20+00:00 · raw jobs read: 12627 · matches: 36 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1320
+- weworkremotely: 1296
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -202,7 +202,7 @@ Last run 2026-12-26T16:20+00:00 · raw jobs read: 12627 · matches: 36 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 6 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 314 | ok |
+| Okta | greenhouse | 313 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
 | OpenAI | ashby | 878 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-26T16:20+00:00 · raw jobs read: 12627 · matches: 36 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 2
+Telegram: no new jobs

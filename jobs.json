@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T16:20+00:00",
- "count": 36,
- "new_this_run": 2,
+ "updated": "2026-12-26T20:51+00:00",
+ "count": 35,
+ "new_this_run": 0,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -110,32 +110,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "gitlab-community-belonging-partner",
-   "title": "Community & Belonging Partner",
-   "company": "GitLab",
-   "category": "Gaming",
-   "score": 96,
-   "location": "Remote",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-18",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "onboarding",
-    "remote",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-18T21:56+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "mercury-software-engineer-product",
    "title": "Software Engineer - Product",
    "company": "Mercury",
@@ -163,6 +137,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "gitlab-community-belonging-partner",
+   "title": "Community & Belonging Partner",
+   "company": "GitLab",
+   "category": "Gaming",
+   "score": 92,
+   "location": "Remote",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-18",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "product",
+    "onboarding",
+    "remote",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-18T21:56+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
    "id": "refold-ai-sdet-automation",
    "title": "SDET - Automation",
    "company": "Refold AI",
@@ -186,33 +186,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-26T09:52+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "reddit-front-end-software-engineer-consumer-engineering",
-   "title": "Front End Software Engineer, Consumer Engineering",
-   "company": "Reddit",
-   "category": "AI-assisted developer (full stack)",
-   "score": 91,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-04",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "testing",
-    "support",
-    "product",
-    "api",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-04T23:54+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -371,7 +344,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-26T16:20+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -679,7 +652,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-26T16:20+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
