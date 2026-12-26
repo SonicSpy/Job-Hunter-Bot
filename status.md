@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2026-12-26T09:52+00:00 · raw jobs read: 12621 · matches: 34 · closed or ghost jobs removed: 0
+Last run 2026-12-26T16:20+00:00 · raw jobs read: 12627 · matches: 36 · closed or ghost jobs removed: 0
 
 ## Remote boards
-- remotive: 180
+- remotive: 165
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1299
+- weworkremotely: 1320
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -22,7 +22,7 @@ Last run 2026-12-26T09:52+00:00 · raw jobs read: 12621 · matches: 34 · closed
 | Airtable | greenhouse | 10 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 736 | ok |
+| Anthropic | greenhouse | 737 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -270,7 +270,7 @@ Last run 2026-12-26T09:52+00:00 · raw jobs read: 12621 · matches: 34 · closed
 | Stripe | greenhouse | 721 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
-| Supabase | ashby | 78 | ok |
+| Supabase | ashby | 77 | ok |
 | SuperGaming | not found | 0 | add careers link manually if needed |
 | Supercell | ashby | 30 | ok |
 | Surge AI | ashby | 35 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-26T09:52+00:00 · raw jobs read: 12621 · matches: 34 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 1
+Telegram: sent 2
