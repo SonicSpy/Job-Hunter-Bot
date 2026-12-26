@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-26T02:19+00:00 · raw jobs read: 12649 · matches: 38 · closed or ghost jobs removed: 0
+Last run 2026-12-26T09:52+00:00 · raw jobs read: 12621 · matches: 34 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 180
@@ -8,7 +8,7 @@ Last run 2026-12-26T02:19+00:00 · raw jobs read: 12649 · matches: 38 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1319
+- weworkremotely: 1299
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -254,14 +254,14 @@ Last run 2026-12-26T02:19+00:00 · raw jobs read: 12649 · matches: 38 · closed
 | ShareChat | not found | 0 | add careers link manually if needed |
 | Shiprocket | not found | 0 | add careers link manually if needed |
 | Shopify | not found | 0 | add careers link manually if needed |
-| SigNoz | ashby | 17 | ok |
+| SigNoz | ashby | 10 | ok |
 | Simplilearn | not found | 0 | add careers link manually if needed |
 | Skill-Lync | smartrecruiters | 3 | ok |
 | Sky Mavis | ashby | 5 | ok |
 | Slice | greenhouse | 5 | ok |
 | Smallcase | not found | 0 | add careers link manually if needed |
 | Snorkel AI | greenhouse | 40 | ok |
-| Snowflake | ashby | 399 | ok |
+| Snowflake | ashby | 398 | ok |
 | Space Ape Games | not found | 0 | add careers link manually if needed |
 | Spendflo | not found | 0 | add careers link manually if needed |
 | Spinny | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-26T02:19+00:00 · raw jobs read: 12649 · matches: 38 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: no new jobs
+Telegram: sent 1
