@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-27T19:43+00:00 · raw jobs read: 12532 · matches: 35 · closed or ghost jobs removed: 0
+Last run 2026-12-27T23:49+00:00 · raw jobs read: 12530 · matches: 38 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 165
@@ -8,7 +8,7 @@ Last run 2026-12-27T19:43+00:00 · raw jobs read: 12532 · matches: 35 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 34
-- weworkremotely: 1230
+- weworkremotely: 1228
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -328,4 +328,4 @@ Last run 2026-12-27T19:43+00:00 · raw jobs read: 12532 · matches: 35 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: no new jobs
+Telegram: sent 5

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:43+00:00",
- "count": 35,
- "new_this_run": 0,
+ "updated": "2026-12-27T23:49+00:00",
+ "count": 38,
+ "new_this_run": 5,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -55,33 +55,6 @@
    "first_seen": "2026-12-22T11:31+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "alkira-inc-software-engineer-backend-engineer-india",
-   "title": "Software Engineer - Backend Engineer (India)",
-   "company": "Alkira, Inc.",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/alkira-inc/jobs/software-engineer-backend-engineer-india-1883162452?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-26",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "postgresql",
-    "bug"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T00:42+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "skycell-ag-full-stack-software-engineer",
@@ -199,7 +172,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -271,6 +244,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "vicara-full-stack-developer",
+   "title": "Full Stack Developer",
+   "company": "Vicara",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 1000000-1600000 / year",
+   "url": "https://himalayas.app/companies/vicara/jobs/full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-27",
+   "matched_skills": [
+    "quality",
+    "support",
+    "communication",
+    "api",
+    "python",
+    "react",
+    "typescript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-27T23:49+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-quality-assurance-engineer",
    "title": "Quality Assurance Engineer",
    "company": "GitLab",
@@ -325,30 +325,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "first-advantage-associate-customer-success-partner",
-   "title": "Associate Customer Success Partner",
-   "company": "First Advantage",
-   "category": "Non-coding tech (high pay)",
-   "score": 89,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/first-advantage/jobs/associate-customer-success-partner-7135078804?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-26",
-   "matched_skills": [
-    "quality",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T00:42+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "stripe-people-support-associate-talent-mobility",
    "title": "People Support Associate (Talent Mobility)",
    "company": "Stripe",
@@ -399,6 +375,33 @@
    "contract": false,
    "first_seen": "2026-12-10T06:50+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "rapiddev-sales-engineer",
+   "title": "Sales Engineer",
+   "company": "RapidDev",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-27",
+   "matched_skills": [
+    "ai",
+    "support",
+    "communication",
+    "product",
+    "python",
+    "react",
+    "supabase",
+    "firebase"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-27T23:49+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -684,6 +687,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "icore-frontend-developers",
+   "title": "Frontend Developers",
+   "company": "iCore",
+   "category": "AI-assisted developer (full stack)",
+   "score": 82,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/icorepioneer/jobs/frontend-developers?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-27",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "react",
+    "javascript"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-27T23:49+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -706,6 +734,29 @@
    "first_seen": "2026-12-16T18:55+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "jabil-risk-intelligence-associate",
+   "title": "Risk Intelligence Associate",
+   "company": "Jabil",
+   "category": "Trainee / graduate program",
+   "score": 80,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/jabil/jobs/risk-intelligence-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-27",
+   "matched_skills": [
+    "customer",
+    "communication",
+    "analysis",
+    "dataset"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-27T23:49+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "everpure-consulting-pre-sales-systems-engineer-strategics-comcast",
@@ -784,6 +835,28 @@
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "icore-react-native-developer",
+   "title": "React Native Developer",
+   "company": "iCore",
+   "category": "AI-assisted developer (full stack)",
+   "score": 73,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/icorepioneer/jobs/react-native-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-27",
+   "matched_skills": [
+    "customer",
+    "support",
+    "react"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-27T23:49+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
