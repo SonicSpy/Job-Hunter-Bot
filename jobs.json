@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T00:42+00:00",
+ "updated": "2026-12-27T07:09+00:00",
  "count": 36,
- "new_this_run": 4,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -80,7 +80,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -107,7 +107,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -134,34 +134,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "sarvam-audio-data-annotators",
-   "title": "Audio Data Annotators",
-   "company": "Sarvam",
-   "category": "AI evaluation / AI trainer",
-   "score": 98,
-   "location": "Remote",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobs.ashbyhq.com/sarvam/d473648c-ce2f-4611-b547-5615d50cc531",
-   "source": "Company careers (Ashby)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "communication",
-    "english",
-    "hindi",
-    "annotation"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-23T05:56+00:00",
    "new": false,
-   "verified": "Live on company careers page"
+   "verified": "Link checked, still open"
   },
   {
    "id": "mongodb-associate-technical-services-engineer-cloud",
@@ -187,6 +161,32 @@
    ],
    "contract": false,
    "first_seen": "2026-12-23T13:43+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "sarvam-audio-data-annotators",
+   "title": "Audio Data Annotators",
+   "company": "Sarvam",
+   "category": "AI evaluation / AI trainer",
+   "score": 94,
+   "location": "Remote",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobs.ashbyhq.com/sarvam/d473648c-ce2f-4611-b547-5615d50cc531",
+   "source": "Company careers (Ashby)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "communication",
+    "english",
+    "hindi",
+    "annotation"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-23T05:56+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
@@ -399,7 +399,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -456,33 +456,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
-   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "company": "CrowdStrike",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Asia",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-   "source": "RemoteOK (find company link before applying)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "python",
-    "remote",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T07:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
    "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
    "company": "Cloudflare",
@@ -505,33 +478,6 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "carrot-it-support-specialist",
-   "title": "IT Support Specialist",
-   "company": "Carrot",
-   "category": "Non-coding tech (high pay)",
-   "score": 85,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-05",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "jira"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-05T07:40+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
@@ -687,6 +633,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "CrowdStrike",
+   "category": "Non-coding tech (high pay)",
+   "score": 83,
+   "location": "Remote, Asia",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "product",
+    "python",
+    "remote",
+    "gcp"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-24T07:24+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
    "title": "Associate, Regulatory Reporting & Data Specialist",
    "company": "Upstart",
@@ -786,6 +759,32 @@
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "ema-solutions-engineer",
+   "title": "Solutions Engineer",
+   "company": "Ema",
+   "category": "Non-coding tech (high pay)",
+   "score": 77,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/ema/jobs/solutions-engineer-9484272383?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-27",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "customer",
+    "product",
+    "saas",
+    "onboarding",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-27T07:09+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {

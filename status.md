@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed or ghost jobs removed: 0
+Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 165
@@ -8,7 +8,7 @@ Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1293
+- weworkremotely: 1275
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -54,7 +54,7 @@ Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed
 | Classplus | not found | 0 | add careers link manually if needed |
 | Cleartrip | not found | 0 | add careers link manually if needed |
 | CleverTap | not found | 0 | add careers link manually if needed |
-| Cloudflare | greenhouse | 542 | ok |
+| Cloudflare | greenhouse | 541 | ok |
 | Coding Ninjas | not found | 0 | add careers link manually if needed |
 | Cohere | ashby | 141 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
@@ -62,7 +62,7 @@ Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed
 | Coursera | greenhouse | 0 | HTTP Error 404: Not Found |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 719 | ok |
+| Databricks | greenhouse | 717 | ok |
 | Deel | ashby | 0 | HTTP Error 404: Not Found |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 27 | ok |
@@ -148,7 +148,7 @@ Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed
 | Kissflow | not found | 0 | add careers link manually if needed |
 | Kongregate | not found | 0 | add careers link manually if needed |
 | Krafton India | greenhouse | 5 | ok |
-| Krafton | greenhouse | 59 | ok |
+| Krafton | greenhouse | 57 | ok |
 | Krutrim | not found | 0 | add careers link manually if needed |
 | Kuku FM | not found | 0 | add careers link manually if needed |
 | Kwalee | not found | 0 | add careers link manually if needed |
@@ -245,7 +245,7 @@ Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed
 | Sarvam | ashby | 47 | ok |
 | Sauce Labs | greenhouse | 12 | ok |
 | SayGames | not found | 0 | add careers link manually if needed |
-| Scale AI | greenhouse | 145 | ok |
+| Scale AI | greenhouse | 150 | ok |
 | Scaler | ashby | 3 | ok |
 | Sciplay | not found | 0 | add careers link manually if needed |
 | Scopely | greenhouse | 159 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 4
+Telegram: sent 1
