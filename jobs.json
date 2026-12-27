@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T14:30+00:00",
- "count": 36,
+ "updated": "2026-12-27T19:43+00:00",
+ "count": 35,
  "new_this_run": 0,
  "jobs": [
   {
@@ -77,33 +77,6 @@
     "api",
     "postgresql",
     "bug"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T00:42+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "revvity-ai-developer-finance-automation-enterprise-integration",
-   "title": "AI Developer - Finance Automation & Enterprise Integration",
-   "company": "Revvity",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/revvity/jobs/ai-developer-finance-automation-enterprise-integration?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-26",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "testing",
-    "communication",
-    "english",
-    "product",
-    "api"
    ],
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
@@ -226,7 +199,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -352,33 +325,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "code4ai-python-coding-ai-trainer",
-   "title": "Python Coding AI Trainer",
-   "company": "Code4AI",
-   "category": "AI evaluation / AI trainer",
-   "score": 90,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-19",
-   "matched_skills": [
-    "ai",
-    "testing",
-    "english",
-    "product",
-    "sql",
-    "prompt",
-    "python",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-19T20:15+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "first-advantage-associate-customer-success-partner",
    "title": "Associate Customer Success Partner",
    "company": "First Advantage",
@@ -478,6 +424,33 @@
    "first_seen": "2026-12-14T22:32+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "code4ai-python-coding-ai-trainer",
+   "title": "Python Coding AI Trainer",
+   "company": "Code4AI",
+   "category": "AI evaluation / AI trainer",
+   "score": 86,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-19",
+   "matched_skills": [
+    "ai",
+    "testing",
+    "english",
+    "product",
+    "sql",
+    "prompt",
+    "python",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-19T20:15+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
   },
   {
    "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
