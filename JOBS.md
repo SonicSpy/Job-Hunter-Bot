@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 27 Dec 2026, 07:09 UTC · 36 open matches
+Updated 27 Dec 2026, 14:30 UTC · 36 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -9,10 +9,10 @@ Updated 27 Dec 2026, 07:09 UTC · 36 open matches
 | 100 | [Software Engineer - Backend Engineer (India)](https://himalayas.app/companies/alkira-inc/jobs/software-engineer-backend-engineer-india-1883162452?utm_source=api) | Alkira, Inc. | Remote | Remote, India | Not listed | 2026-12-26 |
 | 100 | [AI Developer - Finance Automation & Enterprise Integration](https://himalayas.app/companies/revvity/jobs/ai-developer-finance-automation-enterprise-integration?utm_source=api) | Revvity | Remote | Remote, India | Not listed | 2026-12-26 |
 | 99 | [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote | Remote, Worldwide | Not listed | 2026-12-26 |
-| 98 | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | MongoDB | Hybrid | Bengaluru | Not listed | 2026-12-23 |
 | 94 | [Audio Data Annotators](https://jobs.ashbyhq.com/sarvam/d473648c-ce2f-4611-b547-5615d50cc531) | Sarvam | Remote | Remote | Not listed | 2026-12-23 |
+| 94 | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | MongoDB | Hybrid | Bengaluru | Not listed | 2026-12-23 |
 | 93 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
-| 92 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974387002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
+| 92 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974434002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
 | 91 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 91 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
 | 90 | [Quality Assurance Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8970804002) | GitLab | On-site | Bangalore, India | Not listed | 2026-12-09 |
@@ -33,9 +33,9 @@ Updated 27 Dec 2026, 07:09 UTC · 36 open matches
 | 82 | [Pre-Sales Systems Engineer, Commercial - AL/TN/GA](https://weworkremotely.com/remote-jobs/everpure-pre-sales-systems-engineer-commercial-al-tn-ga?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-12-08 |
 | 81 | [Associate - Enterprise Risk Management](https://job-boards.eu.greenhouse.io/groww/jobs/5079986101) | Groww | On-site | Bengaluru, India | Not listed | 2026-12-16 |
 | 79 | [Consulting Pre-Sales Systems Engineer, Strategics - Comcast](https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
-| 77 | [Solutions Engineer](https://himalayas.app/companies/ema/jobs/solutions-engineer-9484272383?utm_source=api) 🆕 | Ema | Hybrid | Remote, India | Not listed | 2026-12-27 |
-| 76 | [Specialist Sales Engineer, Cloud (India)](https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852) | Rubrik Job Board | On-site | Bengaluru, India | Not listed | 2026-12-23 |
+| 77 | [Solutions Engineer](https://himalayas.app/companies/ema/jobs/solutions-engineer-9484272383?utm_source=api) | Ema | Hybrid | Remote, India | Not listed | 2026-12-27 |
 | 75 | [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Remote | Remote, Asia Only | Not listed | 2026-12-10 |
+| 72 | [Specialist Sales Engineer, Cloud (India)](https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852) | Rubrik Job Board | On-site | Bengaluru, India | Not listed | 2026-12-23 |
 | 70 | [Client Success Support Specialist II](https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
 | 69 | [associate legal counsel](https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20) | CRED | On-site | bengaluru | Not listed | 2026-12-10 |
 | 68 | [Product Analyst](https://jobs.smartrecruiters.com/ixigo/744000168266110) | ixigo | On-site | New Delhi, in | Not listed | 2026-12-21 |

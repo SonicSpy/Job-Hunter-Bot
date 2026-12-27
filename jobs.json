@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T07:09+00:00",
+ "updated": "2026-12-27T14:30+00:00",
  "count": 36,
- "new_this_run": 1,
+ "new_this_run": 0,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -138,33 +138,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "mongodb-associate-technical-services-engineer-cloud",
-   "title": "Associate Technical Services Engineer, Cloud",
-   "company": "MongoDB",
-   "category": "Trainee / graduate program",
-   "score": 98,
-   "location": "Bengaluru",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "python",
-    "javascript",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "sarvam-audio-data-annotators",
    "title": "Audio Data Annotators",
    "company": "Sarvam",
@@ -187,6 +160,33 @@
    ],
    "contract": true,
    "first_seen": "2026-12-23T05:56+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "mongodb-associate-technical-services-engineer-cloud",
+   "title": "Associate Technical Services Engineer, Cloud",
+   "company": "MongoDB",
+   "category": "Trainee / graduate program",
+   "score": 94,
+   "location": "Bengaluru",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "python",
+    "javascript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
@@ -226,7 +226,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -784,31 +784,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T07:09+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
-   "title": "Specialist Sales Engineer, Cloud (India)",
-   "company": "Rubrik Job Board",
-   "category": "Non-coding tech (high pay)",
-   "score": 76,
-   "location": "Bengaluru, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
-   "verified": "Live on company careers page"
+   "verified": "Link checked, still open"
   },
   {
    "id": "solvative-junior-boomi-developer",
@@ -835,6 +812,29 @@
    "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
+   "title": "Specialist Sales Engineer, Cloud (India)",
+   "company": "Rubrik Job Board",
+   "category": "Non-coding tech (high pay)",
+   "score": 72,
+   "location": "Bengaluru, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   },
   {
    "id": "affirm-client-success-support-specialist-ii",

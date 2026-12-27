@@ -1,19 +1,19 @@
 # Bot health
 
-Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed or ghost jobs removed: 0
+Last run 2026-12-27T14:30+00:00 · raw jobs read: 12480 · matches: 36 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 165
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 36
-- weworkremotely: 1275
+- workingnomads: 35
+- weworkremotely: 1265
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
 |---|---|---|---|
-| 2K | greenhouse | 68 | ok |
+| 2K | greenhouse | 0 | HTTP Error 429: Too Many Requests |
 | 99 Games | not found | 0 | add careers link manually if needed |
 | Acko | not found | 0 | add careers link manually if needed |
 | Activision Blizzard | not found | 0 | add careers link manually if needed |
@@ -40,7 +40,7 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | Blizzard Entertainment | not found | 0 | add careers link manually if needed |
 | Booking.com | not found | 0 | add careers link manually if needed |
 | BrowserStack | not found | 0 | add careers link manually if needed |
-| Bungie | greenhouse | 1 | ok |
+| Bungie | greenhouse | 0 | HTTP Error 429: Too Many Requests |
 | CD Projekt | not found | 0 | add careers link manually if needed |
 | CRED | lever | 15 | ok |
 | Calendly | greenhouse | 2 | ok |
@@ -59,14 +59,14 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | Cohere | ashby | 141 | ok |
 | Cohesity | not found | 0 | add careers link manually if needed |
 | Confluent | ashby | 0 | ok |
-| Coursera | greenhouse | 0 | HTTP Error 404: Not Found |
+| Coursera | not found | 0 | add careers link manually if needed |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
 | Databricks | greenhouse | 717 | ok |
-| Deel | ashby | 0 | HTTP Error 404: Not Found |
+| Deel | not found | 0 | add careers link manually if needed |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 27 | ok |
-| Dream Games | greenhouse | 1 | ok |
+| Dream Games | greenhouse | 0 | HTTP Error 429: Too Many Requests |
 | Dream Sports | not found | 0 | add careers link manually if needed |
 | Dream11 | not found | 0 | add careers link manually if needed |
 | Druva | greenhouse | 17 | ok |
@@ -147,7 +147,7 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | King | not found | 0 | add careers link manually if needed |
 | Kissflow | not found | 0 | add careers link manually if needed |
 | Kongregate | not found | 0 | add careers link manually if needed |
-| Krafton India | greenhouse | 5 | ok |
+| Krafton India | greenhouse | 0 | HTTP Error 429: Too Many Requests |
 | Krafton | greenhouse | 57 | ok |
 | Krutrim | not found | 0 | add careers link manually if needed |
 | Kuku FM | not found | 0 | add careers link manually if needed |
@@ -208,7 +208,7 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | Ozonetel | not found | 0 | add careers link manually if needed |
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
-| Paytm | lever | 188 | ok |
+| Paytm | lever | 187 | ok |
 | Perplexity | ashby | 153 | ok |
 | PharmEasy | not found | 0 | add careers link manually if needed |
 | PhonePe | not found | 0 | add careers link manually if needed |
@@ -220,7 +220,7 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | Playtika | not found | 0 | add careers link manually if needed |
 | Plivo | not found | 0 | add careers link manually if needed |
 | Pocket FM | lever | 9 | ok |
-| Pocket Gems | greenhouse | 0 | ok |
+| Pocket Gems | greenhouse | 0 | HTTP Error 429: Too Many Requests |
 | PolicyBazaar | not found | 0 | add careers link manually if needed |
 | Postman | not found | 0 | add careers link manually if needed |
 | Practo | not found | 0 | add careers link manually if needed |
@@ -228,7 +228,7 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | Quizizz | not found | 0 | add careers link manually if needed |
 | Rapido | not found | 0 | add careers link manually if needed |
 | Razorpay | not found | 0 | add careers link manually if needed |
-| Remedy | greenhouse | 15 | ok |
+| Remedy | greenhouse | 0 | HTTP Error 429: Too Many Requests |
 | Remote | greenhouse | 2 | ok |
 | Replit | ashby | 31 | ok |
 | Revolut | not found | 0 | add careers link manually if needed |
@@ -321,11 +321,11 @@ Last run 2026-12-27T07:09+00:00 · raw jobs read: 12583 · matches: 36 · closed
 | Zluri | not found | 0 | add careers link manually if needed |
 | Zoho | not found | 0 | add careers link manually if needed |
 | Zomato | not found | 0 | add careers link manually if needed |
-| Zscaler | greenhouse | 320 | ok |
+| Zscaler | greenhouse | 319 | ok |
 | Zupee | not found | 0 | add careers link manually if needed |
 | Zynga | not found | 0 | add careers link manually if needed |
 | ixigo | smartrecruiters | 9 | ok |
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 1
+Telegram: no new jobs
