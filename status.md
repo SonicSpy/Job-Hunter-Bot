@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2026-12-26T20:51+00:00 · raw jobs read: 12602 · matches: 35 · closed or ghost jobs removed: 0
+Last run 2026-12-27T00:42+00:00 · raw jobs read: 12601 · matches: 36 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 165
@@ -8,7 +8,7 @@ Last run 2026-12-26T20:51+00:00 · raw jobs read: 12602 · matches: 35 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 1296
+- weworkremotely: 1293
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -22,7 +22,7 @@ Last run 2026-12-26T20:51+00:00 · raw jobs read: 12602 · matches: 35 · closed
 | Airtable | greenhouse | 10 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 737 | ok |
+| Anthropic | greenhouse | 738 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -209,7 +209,7 @@ Last run 2026-12-26T20:51+00:00 · raw jobs read: 12602 · matches: 35 · closed
 | Paradox Interactive | not found | 0 | add careers link manually if needed |
 | PayPal | not found | 0 | add careers link manually if needed |
 | Paytm | lever | 188 | ok |
-| Perplexity | ashby | 152 | ok |
+| Perplexity | ashby | 153 | ok |
 | PharmEasy | not found | 0 | add careers link manually if needed |
 | PhonePe | not found | 0 | add careers link manually if needed |
 | Physics Wallah | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2026-12-26T20:51+00:00 · raw jobs read: 12602 · matches: 35 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: no new jobs
+Telegram: sent 4
