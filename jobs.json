@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T06:20+00:00",
- "count": 40,
+ "updated": "2026-12-28T17:44+00:00",
+ "count": 41,
  "new_this_run": 3,
  "jobs": [
   {
@@ -57,6 +57,59 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "roblox-moderation-escalation-specialist",
+   "title": "Moderation Escalation Specialist",
+   "company": "Roblox",
+   "category": "Gaming",
+   "score": 100,
+   "location": "Gurugram, Haryana, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://careers.roblox.com/jobs/8517398?gh_jid=8517398",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-28T17:44+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "canibuild-au-pty-ltd-ai-native-product-engineer",
+   "title": "AI-Native Product Engineer",
+   "company": "Canibuild Au Pty Ltd",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "evaluation",
+    "llm",
+    "ai",
+    "customer",
+    "support",
+    "product",
+    "api",
+    "analysis"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-28T17:44+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "skycell-ag-full-stack-software-engineer",
    "title": "Full Stack Software Engineer",
    "company": "SkyCell AG",
@@ -107,7 +160,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-28T06:20+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -199,7 +252,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -352,29 +405,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "webengage-growth-associate-mar-tech",
-   "title": "Growth Associate, Mar-tech",
-   "company": "WebEngage",
-   "category": "Trainee / graduate program",
-   "score": 88,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-28",
-   "matched_skills": [
-    "customer",
-    "communication",
-    "product",
-    "steam"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-28T06:20+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "stripe-people-support-associate-talent-mobility",
    "title": "People Support Associate (Talent Mobility)",
    "company": "Stripe",
@@ -477,7 +507,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-28T06:20+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -529,6 +559,31 @@
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "sage-associate-managing-editor",
+   "title": "Associate Managing Editor",
+   "company": "Sage",
+   "category": "Trainee / graduate program",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-28T17:44+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -973,26 +1028,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T22:32+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "ixigo-product-analyst",
-   "title": "Product Analyst",
-   "company": "ixigo",
-   "category": "Non-coding tech (high pay)",
-   "score": 68,
-   "location": "New Delhi, in",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://jobs.smartrecruiters.com/ixigo/744000168266110",
-   "source": "Company careers (SmartRecruiters)",
-   "posted": "2026-12-21",
-   "matched_skills": [
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-21T22:36+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
