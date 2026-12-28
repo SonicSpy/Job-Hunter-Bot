@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T23:49+00:00",
- "count": 38,
- "new_this_run": 5,
+ "updated": "2026-12-28T06:20+00:00",
+ "count": 40,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -81,6 +81,33 @@
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "hercules-technical-customer-support-engineer-apac-weekend-coverage",
+   "title": "Technical Customer Support Engineer, APAC (Weekend Coverage)",
+   "company": "Hercules",
+   "category": "Non-coding tech (high pay)",
+   "score": 96,
+   "location": "Remote, American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "mode": "Remote",
+   "salary": "USD 60000-125000 / year",
+   "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-apac-weekend-coverage-7441570408?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "ai",
+    "test case",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "docker",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-28T06:20+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -172,7 +199,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -267,7 +294,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T23:49+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -323,6 +350,29 @@
    "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "webengage-growth-associate-mar-tech",
+   "title": "Growth Associate, Mar-tech",
+   "company": "WebEngage",
+   "category": "Trainee / graduate program",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "customer",
+    "communication",
+    "product",
+    "steam"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-28T06:20+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "stripe-people-support-associate-talent-mobility",
@@ -401,6 +451,32 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T23:49+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "claroty-product-support-engineer",
+   "title": "Product Support Engineer",
+   "company": "Claroty",
+   "category": "Non-coding tech (high pay)",
+   "score": 87,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/claroty/jobs/product-support-engineer-2635847783?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "saas",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-28T06:20+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -708,7 +784,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-27T23:49+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -755,7 +831,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T23:49+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -782,32 +858,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "ema-solutions-engineer",
-   "title": "Solutions Engineer",
-   "company": "Ema",
-   "category": "Non-coding tech (high pay)",
-   "score": 77,
-   "location": "Remote, India",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/ema/jobs/solutions-engineer-9484272383?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "customer",
-    "product",
-    "saas",
-    "onboarding",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T07:09+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -856,7 +906,7 @@
    ],
    "contract": true,
    "first_seen": "2026-12-27T23:49+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
