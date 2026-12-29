@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T09:29+00:00",
- "count": 33,
- "new_this_run": 2,
+ "updated": "2026-12-29T17:57+00:00",
+ "count": 42,
+ "new_this_run": 10,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -83,29 +83,83 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "supabase-support-engineer-apac-weekends",
-   "title": "Support Engineer (APAC - Weekends)",
-   "company": "Supabase",
+   "id": "gusti-leder-gmbh-customer-support-specialist-backup-support",
+   "title": "Customer Support Specialist (Backup Support)",
+   "company": "Gusti Leder GmbH",
    "category": "Non-coding tech (high pay)",
    "score": 100,
-   "location": "Remote, APAC",
+   "location": "Remote, India",
    "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
-   "source": "Jobicy (find company link before applying)",
+   "salary": "INR 187-187 / year",
+   "url": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/customer-support-specialist-backup-support?utm_source=api",
+   "source": "Himalayas",
    "posted": "2026-12-29",
    "matched_skills": [
-    "test case",
-    "testing",
-    "documentation",
+    "quality",
     "customer",
     "support",
     "communication",
     "english",
-    "product"
+    "product",
+    "prompt",
+    "onboarding"
    ],
    "contract": false,
-   "first_seen": "2026-12-29T09:29+00:00",
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "rezifi-full-stack-developer-fresher",
+   "title": "Full Stack Developer Fresher",
+   "company": "Rezifi",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 800000-1000000 / year",
+   "url": "https://himalayas.app/companies/rezifi/jobs/fresher-software-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "ai",
+    "product",
+    "api",
+    "sql",
+    "fresher",
+    "remote",
+    "react",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "rezifi-ai-engineer-fresher",
+   "title": "AI Engineer Fresher",
+   "company": "Rezifi",
+   "category": "AI-assisted developer (full stack)",
+   "score": 100,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 800000-1000000 / year",
+   "url": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "api",
+    "prompt",
+    "fresher",
+    "python",
+    "remote",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -164,6 +218,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "rezifi-generative-ai-developer",
+   "title": "Generative AI Developer",
+   "company": "Rezifi",
+   "category": "AI-assisted developer (full stack)",
+   "score": 96,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 2000000-3000000 / year",
+   "url": "https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "quality",
+    "prompt",
+    "python",
+    "remote",
+    "typescript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "mongodb-associate-technical-services-engineer-cloud",
    "title": "Associate Technical Services Engineer, Cloud",
    "company": "MongoDB",
@@ -189,6 +270,33 @@
    "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "rezifi-full-stack-node-js-developer",
+   "title": "Full Stack Node.js Developer",
+   "company": "Rezifi",
+   "category": "AI-assisted developer (full stack)",
+   "score": 94,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 2000000-3000000 / year",
+   "url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "ai",
+    "product",
+    "api",
+    "sql",
+    "remote",
+    "react",
+    "next.js",
+    "typescript"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "mercury-software-engineer-product",
@@ -242,6 +350,33 @@
    "first_seen": "2026-12-18T21:56+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "rezifi-backend-developer-fresher",
+   "title": "Backend Developer Fresher",
+   "company": "Rezifi",
+   "category": "Trainee / graduate program",
+   "score": 92,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 800000-1000000 / year",
+   "url": "https://himalayas.app/companies/rezifi/jobs/fresher-back-end-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "ai",
+    "api",
+    "sql",
+    "fresher",
+    "docker",
+    "remote",
+    "typescript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "sezzle-software-engineer-ii-with-accounting-experience",
@@ -374,7 +509,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-29T09:29+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -479,6 +614,33 @@
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "hach-sales-engineer-east-municipal",
+   "title": "Sales Engineer East- Municipal",
+   "company": "Hach",
+   "category": "Non-coding tech (high pay)",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/hach/jobs/sales-engineer-east-municipal?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -662,6 +824,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "rezifi-content-writer-fresher",
+   "title": "Content Writer Fresher",
+   "company": "Rezifi",
+   "category": "Trainee / graduate program",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/rezifi/jobs/fresher-content-writer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "ai",
+    "english",
+    "product",
+    "fresher",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "upstart-associate-regulatory-reporting-data-specialist",
    "title": "Associate, Regulatory Reporting & Data Specialist",
    "company": "Upstart",
@@ -713,6 +899,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "rezifi-backend-node-js-developer",
+   "title": "Backend Node.js Developer",
+   "company": "Rezifi",
+   "category": "AI-assisted developer (full stack)",
+   "score": 82,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "INR 2000000-3000000 / year",
+   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "product",
+    "api",
+    "docker",
+    "remote",
+    "typescript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -761,6 +972,31 @@
    "contract": false,
    "first_seen": "2026-12-09T16:35+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "yestonite-ltd-frontend-developer",
+   "title": "Frontend Developer",
+   "company": "Yestonite LTD",
+   "category": "AI-assisted developer (full stack)",
+   "score": 79,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "product",
+    "remote",
+    "react",
+    "next.js",
+    "typescript",
+    "tailwind"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-29T17:57+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
