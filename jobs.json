@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T17:44+00:00",
- "count": 41,
- "new_this_run": 3,
+ "updated": "2026-12-29T01:51+00:00",
+ "count": 36,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -79,35 +79,8 @@
    ],
    "contract": false,
    "first_seen": "2026-12-28T17:44+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "canibuild-au-pty-ltd-ai-native-product-engineer",
-   "title": "AI-Native Product Engineer",
-   "company": "Canibuild Au Pty Ltd",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-28",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-28T17:44+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "skycell-ag-full-stack-software-engineer",
@@ -137,30 +110,30 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "hercules-technical-customer-support-engineer-apac-weekend-coverage",
-   "title": "Technical Customer Support Engineer, APAC (Weekend Coverage)",
-   "company": "Hercules",
-   "category": "Non-coding tech (high pay)",
-   "score": 96,
-   "location": "Remote, American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "id": "crewbloom-community-manager-b2b-social-media-content-marketing",
+   "title": "Community Manager (B2B Social Media & Content Marketing)",
+   "company": "CrewBloom",
+   "category": "Gaming",
+   "score": 99,
+   "location": "Remote, India, Mexico",
    "mode": "Remote",
-   "salary": "USD 60000-125000 / year",
-   "url": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-apac-weekend-coverage-7441570408?utm_source=api",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/crewbloom/jobs/community-manager-b2b-social-media-content-marketing?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-28",
    "matched_skills": [
     "ai",
-    "test case",
+    "quality",
     "customer",
     "support",
     "communication",
+    "english",
     "product",
-    "docker",
-    "remote"
+    "saas"
    ],
    "contract": false,
-   "first_seen": "2026-12-28T06:20+00:00",
-   "new": false,
+   "first_seen": "2026-12-29T01:51+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -244,6 +217,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "atscale-inc-support-engineer",
+   "title": "Support Engineer",
+   "company": "AtScale, Inc.",
+   "category": "Non-coding tech (high pay)",
+   "score": 93,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/atscale-inc/jobs/support-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "customer",
+    "support",
+    "communication",
+    "sql",
+    "analysis",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-29T01:51+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-community-belonging-partner",
    "title": "Community & Belonging Partner",
    "company": "GitLab",
@@ -320,33 +320,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "vicara-full-stack-developer",
-   "title": "Full Stack Developer",
-   "company": "Vicara",
-   "category": "AI-assisted developer (full stack)",
-   "score": 91,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "INR 1000000-1600000 / year",
-   "url": "https://himalayas.app/companies/vicara/jobs/full-stack-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27",
-   "matched_skills": [
-    "quality",
-    "support",
-    "communication",
-    "api",
-    "python",
-    "react",
-    "typescript",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T23:49+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -458,59 +431,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rapiddev-sales-engineer",
-   "title": "Sales Engineer",
-   "company": "RapidDev",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27",
-   "matched_skills": [
-    "ai",
-    "support",
-    "communication",
-    "product",
-    "python",
-    "react",
-    "supabase",
-    "firebase"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T23:49+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "claroty-product-support-engineer",
-   "title": "Product Support Engineer",
-   "company": "Claroty",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/claroty/jobs/product-support-engineer-2635847783?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-28",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "saas",
-    "player"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-28T06:20+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
    "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
    "company": "Cloudflare",
@@ -559,31 +479,6 @@
    "contract": false,
    "first_seen": "2026-12-19T20:15+00:00",
    "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "sage-associate-managing-editor",
-   "title": "Associate Managing Editor",
-   "company": "Sage",
-   "category": "Trainee / graduate program",
-   "score": 86,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-28",
-   "matched_skills": [
-    "documentation",
-    "support",
-    "communication",
-    "product",
-    "analysis",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-28T17:44+00:00",
-   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -818,31 +713,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "icore-frontend-developers",
-   "title": "Frontend Developers",
-   "company": "iCore",
-   "category": "AI-assisted developer (full stack)",
-   "score": 82,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/icorepioneer/jobs/frontend-developers?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27",
-   "matched_skills": [
-    "testing",
-    "customer",
-    "support",
-    "communication",
-    "react",
-    "javascript"
-   ],
-   "contract": true,
-   "first_seen": "2026-12-27T23:49+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -865,29 +735,6 @@
    "first_seen": "2026-12-16T18:55+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "jabil-risk-intelligence-associate",
-   "title": "Risk Intelligence Associate",
-   "company": "Jabil",
-   "category": "Trainee / graduate program",
-   "score": 80,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/jabil/jobs/risk-intelligence-associate?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-27",
-   "matched_skills": [
-    "customer",
-    "communication",
-    "analysis",
-    "dataset"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-27T23:49+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "everpure-consulting-pre-sales-systems-engineer-strategics-comcast",
@@ -917,6 +764,31 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "yestonite-ltd-frontend-developer",
+   "title": "Frontend Developer",
+   "company": "Yestonite LTD",
+   "category": "AI-assisted developer (full stack)",
+   "score": 79,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-28",
+   "matched_skills": [
+    "product",
+    "remote",
+    "react",
+    "next.js",
+    "typescript",
+    "tailwind"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-29T01:51+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "solvative-junior-boomi-developer",
    "title": "Junior Boomi Developer",
    "company": "Solvative",
@@ -943,25 +815,24 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "icore-react-native-developer",
-   "title": "React Native Developer",
-   "company": "iCore",
-   "category": "AI-assisted developer (full stack)",
-   "score": 73,
+   "id": "first-advantage-process-associate",
+   "title": "Process Associate",
+   "company": "First Advantage",
+   "category": "Trainee / graduate program",
+   "score": 74,
    "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/icorepioneer/jobs/react-native-developer?utm_source=api",
+   "url": "https://himalayas.app/companies/first-advantage/jobs/process-associate?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "matched_skills": [
-    "customer",
     "support",
-    "react"
+    "communication"
    ],
-   "contract": true,
-   "first_seen": "2026-12-27T23:49+00:00",
-   "new": false,
+   "contract": false,
+   "first_seen": "2026-12-29T01:51+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
