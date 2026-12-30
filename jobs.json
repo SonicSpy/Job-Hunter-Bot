@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T06:16+00:00",
- "count": 33,
- "new_this_run": 5,
+ "updated": "2026-12-30T14:24+00:00",
+ "count": 35,
+ "new_this_run": 4,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -27,32 +27,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-02T08:58+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "roblox-support-escalations-specialist",
-   "title": "Support Escalations Specialist",
-   "company": "Roblox",
-   "category": "Gaming",
-   "score": 100,
-   "location": "Gurugram, Haryana, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://careers.roblox.com/jobs/8496858?gh_jid=8496858",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-22",
-   "matched_skills": [
-    "quality",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "player",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-22T11:31+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
@@ -106,7 +80,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T06:16+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -133,33 +107,86 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T06:16+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "utility-profit-full-stack-software-engineer-ai-automation",
+   "title": "Full Stack Software Engineer — AI & Automation",
+   "company": "Utility Profit",
+   "category": "AI-assisted developer (full stack)",
+   "score": 99,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-30",
+   "matched_skills": [
+    "evaluation",
+    "llm",
+    "ai",
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "english"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-30T14:24+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
   {
-   "id": "creative-chaos-full-stack-engineer-python-react",
-   "title": "Full Stack Engineer - Python+React",
-   "company": "Creative Chaos",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, India",
-   "mode": "Remote",
+   "id": "roblox-support-escalations-specialist",
+   "title": "Support Escalations Specialist",
+   "company": "Roblox",
+   "category": "Gaming",
+   "score": 98,
+   "location": "Gurugram, Haryana, India",
+   "mode": "On-site",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/csquareonline/jobs/full-stack-engineer-python-react-314413368?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-29",
+   "url": "https://careers.roblox.com/jobs/8496858?gh_jid=8496858",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-22",
    "matched_skills": [
-    "llm",
-    "ai",
     "quality",
+    "customer",
+    "support",
     "communication",
     "product",
-    "python",
-    "react",
-    "javascript"
+    "player",
+    "community"
    ],
    "contract": false,
-   "first_seen": "2026-12-30T06:16+00:00",
+   "first_seen": "2026-12-22T11:31+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "flex-software-engineer-ii-risk-engineering",
+   "title": "Software Engineer II, Risk Engineering",
+   "company": "Flex",
+   "category": "AI-assisted developer (full stack)",
+   "score": 96,
+   "location": "Remote, Anywhere",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+   "source": "Jobicy (find company link before applying)",
+   "posted": "2026-12-30",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "customer",
+    "support",
+    "product",
+    "github",
+    "react"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-30T14:24+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -322,6 +349,33 @@
    "contract": false,
    "first_seen": "2026-12-14T05:01+00:00",
    "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "rackspace-us-inc-software-developer-iv-in",
+   "title": "Software Developer IV-IN",
+   "company": "Rackspace US, Inc.",
+   "category": "AI-assisted developer (full stack)",
+   "score": 91,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/rackspace-us-inc/jobs/software-developer-iv-in?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-30",
+   "matched_skills": [
+    "quality",
+    "testing",
+    "customer",
+    "communication",
+    "product",
+    "analysis",
+    "python",
+    "bug"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-30T14:24+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -663,6 +717,30 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "sago-incentive-processing-associate",
+   "title": "Incentive Processing Associate",
+   "company": "Sago",
+   "category": "Trainee / graduate program",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/sago/jobs/incentive-processing-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-30",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "remote",
+    "player"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-30T14:24+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "everpure-pre-sales-systems-engineer-commercial-al-tn-ga",
    "title": "Pre-Sales Systems Engineer, Commercial - AL/TN/GA",
    "company": "Everpure",
@@ -711,7 +789,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T06:16+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -737,30 +815,6 @@
    "first_seen": "2026-12-16T18:55+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "transaction-network-services-application-support-engineer-ii",
-   "title": "Application Support Engineer II",
-   "company": "Transaction Network Services",
-   "category": "Non-coding tech (high pay)",
-   "score": 81,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/transaction-network-services/jobs/application-support-engineer-ii?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-29",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "analysis"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-30T06:16+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "everpure-consulting-pre-sales-systems-engineer-strategics-comcast",
