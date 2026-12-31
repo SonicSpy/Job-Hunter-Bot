@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T02:38+00:00",
- "count": 33,
- "new_this_run": 1,
+ "updated": "2026-12-31T10:48+00:00",
+ "count": 30,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,30 +84,30 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "fortive-software-engineering-p17",
-   "title": "Software Engineering P17",
-   "company": "Fortive",
+   "id": "supplyhouse-com-frontend-engineer",
+   "title": "Frontend Engineer",
+   "company": "SupplyHouse.com",
    "category": "AI-assisted developer (full stack)",
    "score": 100,
    "location": "Remote, India",
    "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/fortive/jobs/software-engineering-p17?utm_source=api",
+   "salary": "USD 23313-29142 / year",
+   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/frontend-engineer?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-30",
+   "posted": "2026-12-31",
    "matched_skills": [
     "ai",
     "quality",
     "testing",
+    "documentation",
     "customer",
     "support",
-    "product",
-    "api",
-    "sql"
+    "communication",
+    "english"
    ],
    "contract": false,
-   "first_seen": "2026-12-30T21:19+00:00",
-   "new": false,
+   "first_seen": "2026-12-31T10:48+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -352,33 +352,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "gitlab-quality-assurance-engineer",
-   "title": "Quality Assurance Engineer",
-   "company": "GitLab",
-   "category": "QA / testing",
-   "score": 90,
-   "location": "Bangalore, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "supabase-software-engineer-spark-apac",
    "title": "Software Engineer - Spark (APAC)",
    "company": "Supabase",
@@ -429,28 +402,6 @@
    ],
    "contract": false,
    "first_seen": "2026-12-31T02:38+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "snapscale-wordpress-web-developer",
-   "title": "WordPress Web Developer",
-   "company": "Snapscale",
-   "category": "AI-assisted developer (full stack)",
-   "score": 89,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/snapscale/jobs/wordpress-web-developer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-30",
-   "matched_skills": [
-    "ai",
-    "communication",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-30T21:19+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -636,6 +587,31 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "attain-cad-polylining-and-space-business-analyst",
+   "title": "CAD, Polylining and Space Business Analyst",
+   "company": "Attain",
+   "category": "Non-coding tech (high pay)",
+   "score": 84,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/attainsolutions/jobs/cad-polylining-and-space-business-analyst-3634830192?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "quality",
+    "documentation",
+    "support",
+    "analysis",
+    "python",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-31T10:48+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
    "title": "Presales Customer Engineer (based in Brisbane)",
    "company": "Cloudflare",
@@ -686,33 +662,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
-   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "company": "CrowdStrike",
-   "category": "Non-coding tech (high pay)",
-   "score": 83,
-   "location": "Remote, Asia",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-   "source": "RemoteOK (find company link before applying)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "python",
-    "remote",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T07:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -737,53 +686,29 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "proof-of-skill-customer-success-executive",
-   "title": "Customer Success Executive",
-   "company": "Proof of Skill",
-   "category": "Non-coding tech (high pay)",
-   "score": 81,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/proof-of-skill/jobs/customer-success-executive?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-30",
-   "matched_skills": [
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "onboarding"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-30T21:19+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "everpure-consulting-pre-sales-systems-engineer-strategics-comcast",
-   "title": "Consulting Pre-Sales Systems Engineer, Strategics - Comcast",
-   "company": "Everpure",
+   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "CrowdStrike",
    "category": "Non-coding tech (high pay)",
    "score": 79,
-   "location": "Remote, Anywhere in the World",
+   "location": "Remote, Asia",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-09",
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-23",
    "matched_skills": [
     "ai",
-    "testing",
+    "quality",
     "customer",
     "support",
-    "communication",
     "product",
-    "sql",
-    "remote"
+    "python",
+    "remote",
+    "gcp"
    ],
    "contract": false,
-   "first_seen": "2026-12-09T16:35+00:00",
+   "first_seen": "2026-12-24T07:24+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
@@ -814,29 +739,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
-   "title": "Specialist Sales Engineer, Cloud (India)",
-   "company": "Rubrik Job Board",
-   "category": "Non-coding tech (high pay)",
-   "score": 72,
-   "location": "Bengaluru, India",
-   "mode": "On-site",
-   "salary": "Not listed",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "product"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
    "id": "affirm-client-success-support-specialist-ii",
    "title": "Client Success Support Specialist II",
    "company": "Affirm",
@@ -859,6 +761,29 @@
    "first_seen": "2026-12-12T07:41+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "rubrik-job-board-specialist-sales-engineer-cloud-india",
+   "title": "Specialist Sales Engineer, Cloud (India)",
+   "company": "Rubrik Job Board",
+   "category": "Non-coding tech (high pay)",
+   "score": 68,
+   "location": "Bengaluru, India",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
   }
  ]
 }
