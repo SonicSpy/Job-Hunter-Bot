@@ -1,27 +1,26 @@
 # Job matches for Bhargav
 
-Updated 30 Dec 2026, 21:19 UTC · 34 open matches
+Updated 31 Dec 2026, 02:38 UTC · 33 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
 | 100 | [Technical Support Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8473209) | Twilio | Remote | Remote - India | Not listed | 2026-12-14 |
 | 100 | [Moderation Escalation Specialist](https://careers.roblox.com/jobs/8517398?gh_jid=8517398) | Roblox | On-site | Gurugram, Haryana, India | Not listed | 2026-12-28 |
 | 100 | [Implementation Engineer, SecOps (Exposure Management)](https://job-boards.greenhouse.io/zscaler/jobs/5321995007) | Zscaler | On-site | Bangalore, IND | Not listed | 2026-12-30 |
-| 100 | [Software Engineering P17](https://himalayas.app/companies/fortive/jobs/software-engineering-p17?utm_source=api) 🆕 | Fortive | Remote | Remote, India | Not listed | 2026-12-30 |
-| 99 | [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) 🆕 | Neuroscale AI | Remote | Remote, Worldwide | USD 150000-200000 / year | 2026-12-29 |
+| 100 | [Software Engineering P17](https://himalayas.app/companies/fortive/jobs/software-engineering-p17?utm_source=api) | Fortive | Remote | Remote, India | Not listed | 2026-12-30 |
+| 99 | [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Remote | Remote, Worldwide | USD 150000-200000 / year | 2026-12-29 |
 | 98 | [Support Escalations Specialist](https://careers.roblox.com/jobs/8496858?gh_jid=8496858) | Roblox | On-site | Gurugram, Haryana, India | Not listed | 2026-12-22 |
-| 96 | [Software Engineer II, Risk Engineering](https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering) | Flex | Remote | Remote, Anywhere | Not listed | 2026-12-30 |
-| 96 | [Database and AI Support Engineer](https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer?utm_source=api) 🆕 | ArangoDB | Remote | Remote, India | Not listed | 2026-12-30 |
 | 95 | [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote | Remote, Worldwide | Not listed | 2026-12-26 |
 | 94 | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | MongoDB | Hybrid | Bengaluru | Not listed | 2026-12-23 |
 | 93 | [Software Engineer - Product](https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Mercury | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
-| 92 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974387002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
-| 92 | [QA Engineer- Manual & Automation Testing](https://himalayas.app/companies/mks-pamp-group/jobs/qa-engineer-manual-automation-testing?utm_source=api) 🆕 | MKS PAMP GROUP | Remote | Remote, India | Not listed | 2026-12-30 |
+| 92 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974434002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
+| 92 | [QA Engineer- Manual & Automation Testing](https://himalayas.app/companies/mks-pamp-group/jobs/qa-engineer-manual-automation-testing?utm_source=api) | MKS PAMP GROUP | Remote | Remote, India | Not listed | 2026-12-30 |
 | 91 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 91 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
 | 90 | [Quality Assurance Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8970804002) | GitLab | On-site | Bangalore, India | Not listed | 2026-12-09 |
 | 90 | [Software Engineer - Spark (APAC)](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) | Supabase | Remote | Remote, APAC | Not listed | 2026-12-10 |
-| 89 | [WordPress Web Developer](https://himalayas.app/companies/snapscale/jobs/wordpress-web-developer?utm_source=api) 🆕 | Snapscale | Remote | Remote, India | Not listed | 2026-12-30 |
+| 90 | [CRM Implementation Specialist (Salesforce)](https://himalayas.app/companies/embrace-software-inc/jobs/crm-implementation-specialist-salesforce?utm_source=api) 🆕 | Embrace Software Inc | Remote | Remote, India | Not listed | 2026-12-31 |
+| 89 | [WordPress Web Developer](https://himalayas.app/companies/snapscale/jobs/wordpress-web-developer?utm_source=api) | Snapscale | Remote | Remote, India | Not listed | 2026-12-30 |
 | 87 | [People Support Associate (Talent Mobility)](https://stripe.com/jobs/search?gh_jid=8447237) | Stripe | On-site | Bengaluru | Not listed | 2026-12-10 |
 | 87 | [Technical Support Specialist II (12 month FTC)](https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | Smartsheet | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 86 | [Forward Deployed Engineer, Professional Services - App Services & Dev](https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824) | Cloudflare | Remote | Distributed | Not listed | 2026-12-14 |
@@ -33,7 +32,7 @@ Updated 30 Dec 2026, 21:19 UTC · 34 open matches
 | 83 | [Presales Customer Engineer (based in New Zealand)](https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
 | 83 | [Implementation Engineer - Identity Threat Detection & Response (Remote, IND)](https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453) | CrowdStrike | Remote | Remote, Asia | Not listed | 2026-12-23 |
 | 81 | [Associate - Enterprise Risk Management](https://job-boards.eu.greenhouse.io/groww/jobs/5079986101) | Groww | On-site | Bengaluru, India | Not listed | 2026-12-16 |
-| 81 | [Customer Success Executive](https://himalayas.app/companies/proof-of-skill/jobs/customer-success-executive?utm_source=api) 🆕 | Proof of Skill | Remote | Remote, India | Not listed | 2026-12-30 |
+| 81 | [Customer Success Executive](https://himalayas.app/companies/proof-of-skill/jobs/customer-success-executive?utm_source=api) | Proof of Skill | Remote | Remote, India | Not listed | 2026-12-30 |
 | 79 | [Consulting Pre-Sales Systems Engineer, Strategics - Comcast](https://weworkremotely.com/remote-jobs/everpure-consulting-pre-sales-systems-engineer-strategics-comcast?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs) | Everpure | Remote | Remote, Anywhere in the World | Not listed | 2026-12-09 |
 | 75 | [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Remote | Remote, Asia Only | Not listed | 2026-12-10 |
 | 72 | [Specialist Sales Engineer, Cloud (India)](https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852) | Rubrik Job Board | On-site | Bengaluru, India | Not listed | 2026-12-23 |

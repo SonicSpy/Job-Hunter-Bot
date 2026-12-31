@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T21:19+00:00",
- "count": 34,
- "new_this_run": 6,
+ "updated": "2026-12-31T02:38+00:00",
+ "count": 33,
+ "new_this_run": 1,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -107,7 +107,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T21:19+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -134,7 +134,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T21:19+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -162,60 +162,6 @@
    "first_seen": "2026-12-22T11:31+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "flex-software-engineer-ii-risk-engineering",
-   "title": "Software Engineer II, Risk Engineering",
-   "company": "Flex",
-   "category": "AI-assisted developer (full stack)",
-   "score": 96,
-   "location": "Remote, Anywhere",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-   "source": "Jobicy (find company link before applying)",
-   "posted": "2026-12-30",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "customer",
-    "support",
-    "product",
-    "github",
-    "react"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-30T14:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "arangodb-database-and-ai-support-engineer",
-   "title": "Database and AI Support Engineer",
-   "company": "ArangoDB",
-   "category": "Non-coding tech (high pay)",
-   "score": 96,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-30",
-   "matched_skills": [
-    "ai",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "prompt",
-    "python"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-30T21:19+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "skycell-ag-full-stack-software-engineer",
@@ -307,7 +253,7 @@
    "location": "Remote",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
    "source": "Company careers (Greenhouse)",
    "posted": "2026-12-18",
    "matched_skills": [
@@ -348,7 +294,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T21:19+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -460,6 +406,33 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "embrace-software-inc-crm-implementation-specialist-salesforce",
+   "title": "CRM Implementation Specialist (Salesforce)",
+   "company": "Embrace Software Inc",
+   "category": "Non-coding tech (high pay)",
+   "score": 90,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/embrace-software-inc/jobs/crm-implementation-specialist-salesforce?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "ai",
+    "quality",
+    "testing",
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-31T02:38+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "snapscale-wordpress-web-developer",
    "title": "WordPress Web Developer",
    "company": "Snapscale",
@@ -478,7 +451,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T21:19+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -784,7 +757,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-30T21:19+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
