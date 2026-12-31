@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T10:48+00:00",
- "count": 30,
- "new_this_run": 2,
+ "updated": "2026-12-31T18:41+00:00",
+ "count": 29,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -107,7 +107,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-31T10:48+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -191,60 +191,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "mongodb-associate-technical-services-engineer-cloud",
-   "title": "Associate Technical Services Engineer, Cloud",
-   "company": "MongoDB",
-   "category": "Trainee / graduate program",
-   "score": 94,
-   "location": "Bengaluru",
-   "mode": "Hybrid",
-   "salary": "Not listed",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
-   "source": "Company careers (Greenhouse)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "python",
-    "javascript",
-    "node"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-23T13:43+00:00",
-   "new": false,
-   "verified": "Live on company careers page"
-  },
-  {
-   "id": "mercury-software-engineer-product",
-   "title": "Software Engineer - Product",
-   "company": "Mercury",
-   "category": "AI-assisted developer (full stack)",
-   "score": 93,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "product",
-    "saas",
-    "remote",
-    "react",
-    "typescript"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "gitlab-community-belonging-partner",
    "title": "Community & Belonging Partner",
    "company": "GitLab",
@@ -271,30 +217,30 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "mks-pamp-group-qa-engineer-manual-automation-testing",
-   "title": "QA Engineer- Manual & Automation Testing",
-   "company": "MKS PAMP GROUP",
+   "id": "hupo-quality-assurance-engineer",
+   "title": "Quality Assurance Engineer",
+   "company": "Hupo",
    "category": "QA / testing",
    "score": 92,
-   "location": "Remote, India",
+   "location": "Remote, American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/mks-pamp-group/jobs/qa-engineer-manual-automation-testing?utm_source=api",
+   "url": "https://himalayas.app/companies/hupo/jobs/quality-assurance-engineer?utm_source=api",
    "source": "Himalayas",
-   "posted": "2026-12-30",
+   "posted": "2026-12-31",
    "matched_skills": [
+    "evaluation",
+    "llm",
     "ai",
     "quality",
-    "test case",
-    "manual testing",
     "testing",
-    "documentation",
     "customer",
-    "support"
+    "product",
+    "api"
    ],
    "contract": false,
-   "first_seen": "2026-12-30T21:19+00:00",
-   "new": false,
+   "first_seen": "2026-12-31T18:41+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -352,6 +298,32 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "rws-group-ai-data-specialist-punjabi",
+   "title": "AI Data Specialist - Punjabi",
+   "company": "RWS Group",
+   "category": "AI evaluation / AI trainer",
+   "score": 91,
+   "location": "Remote, Australia, Canada, India, United Arab Emirates, United Kingdom, United States",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-punjabi?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "evaluation",
+    "ai",
+    "quality",
+    "support",
+    "english",
+    "annotation",
+    "remote"
+   ],
+   "contract": true,
+   "first_seen": "2026-12-31T18:41+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "supabase-software-engineer-spark-apac",
    "title": "Software Engineer - Spark (APAC)",
    "company": "Supabase",
@@ -375,6 +347,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-11T00:06+00:00",
+   "new": false,
+   "verified": "Live on company careers page"
+  },
+  {
+   "id": "mongodb-associate-technical-services-engineer-cloud",
+   "title": "Associate Technical Services Engineer, Cloud",
+   "company": "MongoDB",
+   "category": "Trainee / graduate program",
+   "score": 90,
+   "location": "Bengaluru",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
+   "source": "Company careers (Greenhouse)",
+   "posted": "2026-12-23",
+   "matched_skills": [
+    "ai",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "python",
+    "javascript",
+    "node"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Live on company careers page"
   },
@@ -432,33 +431,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "smartsheet-technical-support-specialist-ii-12-month-ftc",
-   "title": "Technical Support Specialist II (12 month FTC)",
-   "company": "Smartsheet",
-   "category": "Non-coding tech (high pay)",
-   "score": 87,
-   "location": "Remote, Anywhere in the World",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-09",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "product",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-10T06:50+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
    "title": "Forward Deployed Engineer, Professional Services - App Services & Dev",
    "company": "Cloudflare",
@@ -508,6 +480,30 @@
    "first_seen": "2026-12-19T20:15+00:00",
    "new": false,
    "verified": "Link checked, still open"
+  },
+  {
+   "id": "paytm-product-operation-associate",
+   "title": "Product Operation - Associate",
+   "company": "Paytm",
+   "category": "Trainee / graduate program",
+   "score": 86,
+   "location": "Noida, Uttar Pradesh",
+   "mode": "On-site",
+   "salary": "Not listed",
+   "url": "https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90",
+   "source": "Company careers (Lever)",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "testing",
+    "customer",
+    "support",
+    "product",
+    "fresher"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-31T18:41+00:00",
+   "new": true,
+   "verified": "Live on company careers page"
   },
   {
    "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
@@ -608,7 +604,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-31T10:48+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -684,33 +680,6 @@
    "first_seen": "2026-12-16T18:55+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "crowdstrike-implementation-engineer-identity-threat-detection-response-remote-ind",
-   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "company": "CrowdStrike",
-   "category": "Non-coding tech (high pay)",
-   "score": 79,
-   "location": "Remote, Asia",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-   "source": "RemoteOK (find company link before applying)",
-   "posted": "2026-12-23",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "customer",
-    "support",
-    "product",
-    "python",
-    "remote",
-    "gcp"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-24T07:24+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
   },
   {
    "id": "solvative-junior-boomi-developer",
