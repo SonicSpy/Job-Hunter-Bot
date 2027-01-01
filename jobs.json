@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T16:40+00:00",
- "count": 23,
- "new_this_run": 2,
+ "updated": "2027-01-01T22:43+00:00",
+ "count": 25,
+ "new_this_run": 3,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -135,6 +135,33 @@
    "first_seen": "2026-12-22T11:31+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "arangodb-database-and-ai-support-engineer",
+   "title": "Database and AI Support Engineer",
+   "company": "ArangoDB",
+   "category": "Non-coding tech (high pay)",
+   "score": 96,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/arangodb/jobs/database-and-ai-support-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-01",
+   "matched_skills": [
+    "ai",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "prompt",
+    "python"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T22:43+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "skycell-ag-full-stack-software-engineer",
@@ -271,32 +298,6 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "anyone-ai-ai-agent-evaluator",
-   "title": "AI Agent Evaluator",
-   "company": "Anyone AI",
-   "category": "AI evaluation / AI trainer",
-   "score": 91,
-   "location": "Remote, Argentina, Brazil, France, Germany, India, Indonesia, Japan, South Korea, Turkey",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/anyone-ai/jobs/ai-agent-evaluator?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2027-01-01",
-   "matched_skills": [
-    "evaluation",
-    "ai",
-    "quality",
-    "support",
-    "hindi",
-    "prompt",
-    "remote"
-   ],
-   "contract": true,
-   "first_seen": "2027-01-01T08:13+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "mongodb-associate-technical-services-engineer-cloud",
    "title": "Associate Technical Services Engineer, Cloud",
    "company": "MongoDB",
@@ -347,7 +348,7 @@
    ],
    "contract": false,
    "first_seen": "2027-01-01T16:40+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {
@@ -424,6 +425,31 @@
    "first_seen": "2026-12-31T18:41+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "sage-associate-managing-editor",
+   "title": "Associate Managing Editor",
+   "company": "Sage",
+   "category": "Trainee / graduate program",
+   "score": 86,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/sage/jobs/associate-managing-editor?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-01",
+   "matched_skills": [
+    "documentation",
+    "support",
+    "communication",
+    "product",
+    "analysis",
+    "onboarding"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T22:43+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
@@ -503,6 +529,28 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "wintermeyer-ventures-ai-operations-associate",
+   "title": "AI Operations Associate",
+   "company": "Wintermeyer Ventures",
+   "category": "Non-coding tech (high pay)",
+   "score": 83,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/ai-operations-associate?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-01",
+   "matched_skills": [
+    "ai",
+    "support",
+    "remote"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T22:43+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "groww-associate-enterprise-risk-management",
    "title": "Associate - Enterprise Risk Management",
    "company": "Groww",
@@ -546,7 +594,7 @@
    ],
    "contract": true,
    "first_seen": "2027-01-01T16:40+00:00",
-   "new": true,
+   "new": false,
    "verified": "Link checked, still open"
   },
   {

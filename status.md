@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2027-01-01T16:40+00:00 · raw jobs read: 12018 · matches: 23 · closed or ghost jobs removed: 0
+Last run 2027-01-01T22:43+00:00 · raw jobs read: 11990 · matches: 25 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
@@ -8,7 +8,7 @@ Last run 2027-01-01T16:40+00:00 · raw jobs read: 12018 · matches: 23 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 35
-- weworkremotely: 885
+- weworkremotely: 862
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -234,7 +234,7 @@ Last run 2027-01-01T16:40+00:00 · raw jobs read: 12018 · matches: 23 · closed
 | Revolut | not found | 0 | add careers link manually if needed |
 | Riot Games | greenhouse | 189 | ok |
 | Rippling | not found | 0 | add careers link manually if needed |
-| Roblox | greenhouse | 251 | ok |
+| Roblox | greenhouse | 247 | ok |
 | Rocketlane | not found | 0 | add careers link manually if needed |
 | Rockstar Games | greenhouse | 18 | ok |
 | Rollic | not found | 0 | add careers link manually if needed |
@@ -267,7 +267,7 @@ Last run 2027-01-01T16:40+00:00 · raw jobs read: 12018 · matches: 23 · closed
 | Spinny | not found | 0 | add careers link manually if needed |
 | Sprinklr | not found | 0 | add careers link manually if needed |
 | Stillfront | not found | 0 | add careers link manually if needed |
-| Stripe | greenhouse | 717 | ok |
+| Stripe | greenhouse | 716 | ok |
 | Studio Sirah | not found | 0 | add careers link manually if needed |
 | Sumo Digital | not found | 0 | add careers link manually if needed |
 | Supabase | ashby | 76 | ok |
@@ -328,4 +328,4 @@ Last run 2027-01-01T16:40+00:00 · raw jobs read: 12018 · matches: 23 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 2
+Telegram: sent 3
