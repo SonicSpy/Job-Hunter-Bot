@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T08:13+00:00",
+ "updated": "2027-01-01T16:40+00:00",
  "count": 23,
- "new_this_run": 1,
+ "new_this_run": 2,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -293,35 +293,8 @@
    ],
    "contract": true,
    "first_seen": "2027-01-01T08:13+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
-  },
-  {
-   "id": "supabase-software-engineer-spark-apac",
-   "title": "Software Engineer - Spark (APAC)",
-   "company": "Supabase",
-   "category": "AI-assisted developer (full stack)",
-   "score": 90,
-   "location": "Remote, APAC",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
-   "source": "Company careers (Ashby)",
-   "posted": "2026-12-10",
-   "matched_skills": [
-    "ai",
-    "support",
-    "product",
-    "api",
-    "sql",
-    "remote",
-    "supabase",
-    "community"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
    "new": false,
-   "verified": "Live on company careers page"
+   "verified": "Link checked, still open"
   },
   {
    "id": "mongodb-associate-technical-services-engineer-cloud",
@@ -349,6 +322,33 @@
    "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "citibank-switzerland-ag-quality-assurance-and-user-acceptance-testing-analyst",
+   "title": "Quality Assurance and User Acceptance Testing Analyst",
+   "company": "Citibank (Switzerland) AG",
+   "category": "QA / testing",
+   "score": 89,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/citibank-switzerland-ag/jobs/quality-assurance-and-user-acceptance-testing-analyst?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-01",
+   "matched_skills": [
+    "evaluation",
+    "quality",
+    "test case",
+    "testing",
+    "documentation",
+    "support",
+    "communication",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T16:40+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   },
   {
    "id": "cloudflare-forward-deployed-engineer-professional-services-app-services-dev",
@@ -527,29 +527,26 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "solvative-junior-boomi-developer",
-   "title": "Junior Boomi Developer",
-   "company": "Solvative",
-   "category": "Trainee / graduate program",
-   "score": 75,
-   "location": "Remote, Asia Only",
+   "id": "vivistock-website-tester-freelance",
+   "title": "Website Tester (Freelance)",
+   "company": "Vivistock",
+   "category": "QA / testing",
+   "score": 71,
+   "location": "Remote, Worldwide",
    "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (find company link before applying)",
-   "posted": "2026-12-10",
+   "salary": "EUR 20-20 / year",
+   "url": "https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2027-01-01",
    "matched_skills": [
-    "testing",
-    "support",
-    "communication",
-    "product",
-    "api",
-    "sql",
-    "remote"
+    "customer",
+    "english",
+    "remote",
+    "bug"
    ],
-   "contract": false,
-   "first_seen": "2026-12-11T00:06+00:00",
-   "new": false,
+   "contract": true,
+   "first_seen": "2027-01-01T16:40+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {

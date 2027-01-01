@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2027-01-01T08:13+00:00 · raw jobs read: 12037 · matches: 23 · closed or ghost jobs removed: 0
+Last run 2027-01-01T16:40+00:00 · raw jobs read: 12018 · matches: 23 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 36
-- weworkremotely: 901
+- workingnomads: 35
+- weworkremotely: 885
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -243,7 +243,7 @@ Last run 2027-01-01T08:13+00:00 · raw jobs read: 12037 · matches: 23 · closed
 | Rubrik | greenhouse | 239 | ok |
 | Salesforce | not found | 0 | add careers link manually if needed |
 | Sarvam | ashby | 48 | ok |
-| Sauce Labs | greenhouse | 12 | ok |
+| Sauce Labs | greenhouse | 10 | ok |
 | SayGames | not found | 0 | add careers link manually if needed |
 | Scale AI | greenhouse | 152 | ok |
 | Scaler | ashby | 3 | ok |
@@ -328,4 +328,4 @@ Last run 2027-01-01T08:13+00:00 · raw jobs read: 12037 · matches: 23 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 1
+Telegram: sent 2

@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 01 Jan 2027, 08:13 UTC · 23 open matches
+Updated 01 Jan 2027, 16:40 UTC · 23 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -14,9 +14,9 @@ Updated 01 Jan 2027, 08:13 UTC · 23 open matches
 | 92 | [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974434002) | GitLab | Remote | Remote | Not listed | 2026-12-18 |
 | 91 | [Software Engineer II with Accounting Experience](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-12 |
 | 91 | [Software Engineer II with Accounting Experience (Argentina)](https://weworkremotely.com/remote-jobs/sezzle-software-engineer-ii-with-accounting-experience-argentina?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Sezzle | Remote | Remote, Anywhere in the World | Not listed | 2026-12-13 |
-| 91 | [AI Agent Evaluator](https://himalayas.app/companies/anyone-ai/jobs/ai-agent-evaluator?utm_source=api) 🆕 | Anyone AI | Remote | Remote, Argentina, Brazil, France, Germa | Not listed | 2027-01-01 |
-| 90 | [Software Engineer - Spark (APAC)](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) | Supabase | Remote | Remote, APAC | Not listed | 2026-12-10 |
+| 91 | [AI Agent Evaluator](https://himalayas.app/companies/anyone-ai/jobs/ai-agent-evaluator?utm_source=api) | Anyone AI | Remote | Remote, Argentina, Brazil, France, Germa | Not listed | 2027-01-01 |
 | 90 | [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | MongoDB | Hybrid | Bengaluru | Not listed | 2026-12-23 |
+| 89 | [Quality Assurance and User Acceptance Testing Analyst](https://himalayas.app/companies/citibank-switzerland-ag/jobs/quality-assurance-and-user-acceptance-testing-analyst?utm_source=api) 🆕 | Citibank (Switzerland) AG | Remote | Remote, India | Not listed | 2027-01-01 |
 | 86 | [Forward Deployed Engineer, Professional Services - App Services & Dev](https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824) | Cloudflare | Remote | Distributed | Not listed | 2026-12-14 |
 | 86 | [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Remote | Remote, Anywhere in the World | Not listed | 2026-12-19 |
 | 86 | [Product Operation - Associate](https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90) | Paytm | On-site | Noida, Uttar Pradesh | Not listed | 2026-12-31 |
@@ -24,6 +24,6 @@ Updated 01 Jan 2027, 08:13 UTC · 23 open matches
 | 83 | [Presales Customer Engineer (based in Brisbane)](https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
 | 83 | [Presales Customer Engineer (based in New Zealand)](https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
 | 81 | [Associate - Enterprise Risk Management](https://job-boards.eu.greenhouse.io/groww/jobs/5079986101) | Groww | On-site | Bengaluru, India | Not listed | 2026-12-16 |
-| 75 | [Junior Boomi Developer](https://weworkremotely.com/remote-jobs/solvative-junior-boomi-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Solvative | Remote | Remote, Asia Only | Not listed | 2026-12-10 |
+| 71 | [Website Tester (Freelance)](https://himalayas.app/companies/vivistock/jobs/website-tester-freelance?utm_source=api) 🆕 | Vivistock | Remote | Remote, Worldwide | EUR 20-20 / year | 2027-01-01 |
 | 70 | [Client Success Support Specialist II](https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
 | 68 | [Specialist Sales Engineer, Cloud (India)](https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852) | Rubrik Job Board | On-site | Bengaluru, India | Not listed | 2026-12-23 |
