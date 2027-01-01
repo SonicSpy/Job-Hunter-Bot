@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed or ghost jobs removed: 0
+Last run 2027-01-01T08:13+00:00 · raw jobs read: 12037 · matches: 23 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
@@ -8,7 +8,7 @@ Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 36
-- weworkremotely: 922
+- weworkremotely: 901
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -73,7 +73,7 @@ Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed
 | Dukaan | not found | 0 | add careers link manually if needed |
 | Duolingo | greenhouse | 61 | ok |
 | EA | not found | 0 | add careers link manually if needed |
-| Elastic | greenhouse | 294 | ok |
+| Elastic | greenhouse | 293 | ok |
 | Electronic Arts | not found | 0 | add careers link manually if needed |
 | Embracer | not found | 0 | add careers link manually if needed |
 | Epic Games | greenhouse | 105 | ok |
@@ -180,7 +180,7 @@ Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed
 | MobiKwik | not found | 0 | add careers link manually if needed |
 | Mobile Premier League | not found | 0 | add careers link manually if needed |
 | Mojang | not found | 0 | add careers link manually if needed |
-| MongoDB | greenhouse | 427 | ok |
+| MongoDB | greenhouse | 426 | ok |
 | Moon Active | ashby | 5 | ok |
 | Moonfrog | not found | 0 | add careers link manually if needed |
 | Myntra | not found | 0 | add careers link manually if needed |
@@ -314,7 +314,7 @@ Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed
 | Yellow.ai | not found | 0 | add careers link manually if needed |
 | Zapier | ashby | 1 | ok |
 | Zendesk | not found | 0 | add careers link manually if needed |
-| Zenoti | greenhouse | 56 | ok |
+| Zenoti | greenhouse | 55 | ok |
 | Zepto | not found | 0 | add careers link manually if needed |
 | Zerodha | not found | 0 | add careers link manually if needed |
 | Zeta | lever | 31 | ok |
@@ -328,4 +328,4 @@ Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 7
+Telegram: sent 1
