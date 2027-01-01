@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed or ghost jobs removed: 0
+Last run 2027-01-01T00:29+00:00 · raw jobs read: 12061 · matches: 31 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 35
-- weworkremotely: 932
+- workingnomads: 36
+- weworkremotely: 922
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -22,7 +22,7 @@ Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed
 | Airtable | greenhouse | 10 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 735 | ok |
+| Anthropic | greenhouse | 736 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -62,7 +62,7 @@ Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed
 | Coursera | not found | 0 | add careers link manually if needed |
 | Cult.fit | not found | 0 | add careers link manually if needed |
 | Darwinbox | not found | 0 | add careers link manually if needed |
-| Databricks | greenhouse | 682 | ok |
+| Databricks | greenhouse | 683 | ok |
 | Deel | not found | 0 | add careers link manually if needed |
 | Delhivery | not found | 0 | add careers link manually if needed |
 | Discord | greenhouse | 26 | ok |
@@ -180,7 +180,7 @@ Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed
 | MobiKwik | not found | 0 | add careers link manually if needed |
 | Mobile Premier League | not found | 0 | add careers link manually if needed |
 | Mojang | not found | 0 | add careers link manually if needed |
-| MongoDB | greenhouse | 431 | ok |
+| MongoDB | greenhouse | 427 | ok |
 | Moon Active | ashby | 5 | ok |
 | Moonfrog | not found | 0 | add careers link manually if needed |
 | Myntra | not found | 0 | add careers link manually if needed |
@@ -202,7 +202,7 @@ Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed
 | OYO | not found | 0 | add careers link manually if needed |
 | Observe.AI | greenhouse | 6 | ok |
 | Octro | not found | 0 | add careers link manually if needed |
-| Okta | greenhouse | 307 | ok |
+| Okta | greenhouse | 306 | ok |
 | Ola | not found | 0 | add careers link manually if needed |
 | OpenAI | ashby | 875 | ok |
 | Ozonetel | not found | 0 | add careers link manually if needed |
@@ -300,7 +300,7 @@ Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed
 | Unstop | not found | 0 | add careers link manually if needed |
 | Urban Company | not found | 0 | add careers link manually if needed |
 | Vedantu | not found | 0 | add careers link manually if needed |
-| Vercel | greenhouse | 81 | ok |
+| Vercel | greenhouse | 80 | ok |
 | Verloop.io | not found | 0 | add careers link manually if needed |
 | Visa | not found | 0 | add careers link manually if needed |
 | Voodoo | ashby | 100 | ok |
@@ -328,4 +328,4 @@ Last run 2026-12-31T18:41+00:00 · raw jobs read: 12074 · matches: 29 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 3
+Telegram: sent 7

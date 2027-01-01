@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T18:41+00:00",
- "count": 29,
- "new_this_run": 3,
+ "updated": "2027-01-01T00:29+00:00",
+ "count": 31,
+ "new_this_run": 7,
  "jobs": [
   {
    "id": "twilio-technical-support-engineer-2",
@@ -84,33 +84,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "supplyhouse-com-frontend-engineer",
-   "title": "Frontend Engineer",
-   "company": "SupplyHouse.com",
-   "category": "AI-assisted developer (full stack)",
-   "score": 100,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "USD 23313-29142 / year",
-   "url": "https://himalayas.app/companies/supplyhouse-com/jobs/frontend-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-31",
-   "matched_skills": [
-    "ai",
-    "quality",
-    "testing",
-    "documentation",
-    "customer",
-    "support",
-    "communication",
-    "english"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-31T10:48+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "neuroscale-ai-founding-software-engineer",
    "title": "Founding Software Engineer",
    "company": "Neuroscale AI",
@@ -191,6 +164,33 @@
    "verified": "Link checked, still open"
   },
   {
+   "id": "pos-customer-implementation-analyst",
+   "title": "Customer Implementation Analyst",
+   "company": "POS+",
+   "category": "Non-coding tech (high pay)",
+   "score": 93,
+   "location": "Remote, Anywhere in the World",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely (find company link before applying)",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "quality",
+    "test case",
+    "testing",
+    "documentation",
+    "customer",
+    "support",
+    "english",
+    "product"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T00:29+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "gitlab-community-belonging-partner",
    "title": "Community & Belonging Partner",
    "company": "GitLab",
@@ -215,33 +215,6 @@
    "first_seen": "2026-12-18T21:56+00:00",
    "new": false,
    "verified": "Live on company careers page"
-  },
-  {
-   "id": "hupo-quality-assurance-engineer",
-   "title": "Quality Assurance Engineer",
-   "company": "Hupo",
-   "category": "QA / testing",
-   "score": 92,
-   "location": "Remote, American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/hupo/jobs/quality-assurance-engineer?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-31",
-   "matched_skills": [
-    "evaluation",
-    "llm",
-    "ai",
-    "quality",
-    "testing",
-    "customer",
-    "product",
-    "api"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-31T18:41+00:00",
-   "new": true,
-   "verified": "Link checked, still open"
   },
   {
    "id": "sezzle-software-engineer-ii-with-accounting-experience",
@@ -298,28 +271,29 @@
    "verified": "Link checked, still open"
   },
   {
-   "id": "rws-group-ai-data-specialist-punjabi",
-   "title": "AI Data Specialist - Punjabi",
-   "company": "RWS Group",
-   "category": "AI evaluation / AI trainer",
+   "id": "td-synnex-full-stack-developer",
+   "title": "Full Stack Developer",
+   "company": "TD SYNNEX",
+   "category": "AI-assisted developer (full stack)",
    "score": 91,
-   "location": "Remote, Australia, Canada, India, United Arab Emirates, United Kingdom, United States",
+   "location": "Remote, India",
    "mode": "Remote",
    "salary": "Not listed",
-   "url": "https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-punjabi?utm_source=api",
+   "url": "https://himalayas.app/companies/td-synnex/jobs/full-stack-developer?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-31",
    "matched_skills": [
     "evaluation",
-    "ai",
-    "quality",
+    "testing",
+    "documentation",
     "support",
-    "english",
-    "annotation",
-    "remote"
+    "product",
+    "analysis",
+    "onboarding",
+    "full stack"
    ],
-   "contract": true,
-   "first_seen": "2026-12-31T18:41+00:00",
+   "contract": false,
+   "first_seen": "2027-01-01T00:29+00:00",
    "new": true,
    "verified": "Link checked, still open"
   },
@@ -378,30 +352,57 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "embrace-software-inc-crm-implementation-specialist-salesforce",
-   "title": "CRM Implementation Specialist (Salesforce)",
-   "company": "Embrace Software Inc",
-   "category": "Non-coding tech (high pay)",
-   "score": 90,
+   "id": "emr-india-full-stack-developer",
+   "title": "Full Stack Developer",
+   "company": "EMR India",
+   "category": "AI-assisted developer (full stack)",
+   "score": 88,
    "location": "Remote, India",
    "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/embrace-software-inc/jobs/crm-implementation-specialist-salesforce?utm_source=api",
+   "salary": "INR 2500000-3500000 / year",
+   "url": "https://himalayas.app/companies/emr-india/jobs/full-stack-developer?utm_source=api",
    "source": "Himalayas",
    "posted": "2026-12-31",
    "matched_skills": [
-    "ai",
     "quality",
-    "testing",
     "documentation",
-    "support",
     "communication",
     "product",
-    "remote"
+    "sql",
+    "docker",
+    "remote",
+    "full stack"
    ],
    "contract": false,
-   "first_seen": "2026-12-31T02:38+00:00",
-   "new": false,
+   "first_seen": "2027-01-01T00:29+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "aivox-full-stack-developer-backend-focused",
+   "title": "Full Stack Developer (Backend-Focused)",
+   "company": "Aivox",
+   "category": "AI-assisted developer (full stack)",
+   "score": 88,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/aivox/jobs/full-stack-developer-backend-focused?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "support",
+    "communication",
+    "api",
+    "remote",
+    "react",
+    "node",
+    "postgresql",
+    "full stack"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T00:29+00:00",
+   "new": true,
    "verified": "Link checked, still open"
   },
   {
@@ -502,7 +503,7 @@
    ],
    "contract": false,
    "first_seen": "2026-12-31T18:41+00:00",
-   "new": true,
+   "new": false,
    "verified": "Live on company careers page"
   },
   {
@@ -583,31 +584,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "attain-cad-polylining-and-space-business-analyst",
-   "title": "CAD, Polylining and Space Business Analyst",
-   "company": "Attain",
-   "category": "Non-coding tech (high pay)",
-   "score": 84,
-   "location": "Remote, India",
-   "mode": "Remote",
-   "salary": "Not listed",
-   "url": "https://himalayas.app/companies/attainsolutions/jobs/cad-polylining-and-space-business-analyst-3634830192?utm_source=api",
-   "source": "Himalayas",
-   "posted": "2026-12-31",
-   "matched_skills": [
-    "quality",
-    "documentation",
-    "support",
-    "analysis",
-    "python",
-    "remote"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-31T10:48+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "cloudflare-presales-customer-engineer-based-in-brisbane",
    "title": "Presales Customer Engineer (based in Brisbane)",
    "company": "Cloudflare",
@@ -682,6 +658,56 @@
    "verified": "Live on company careers page"
   },
   {
+   "id": "partner-one-capital-sales-engineer",
+   "title": "Sales Engineer",
+   "company": "Partner One Capital",
+   "category": "Non-coding tech (high pay)",
+   "score": 80,
+   "location": "Remote, India",
+   "mode": "Hybrid",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/partner-one-capital/jobs/sales-engineer?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "evaluation",
+    "documentation",
+    "customer",
+    "support",
+    "communication",
+    "product",
+    "player",
+    "community"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T00:29+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "aidaptive-frontend-engineer-india",
+   "title": "Frontend Engineer (India)",
+   "company": "Aidaptive",
+   "category": "AI-assisted developer (full stack)",
+   "score": 76,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/aidaptive/jobs/frontend-engineer-india?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [
+    "customer",
+    "product",
+    "typescript",
+    "javascript"
+   ],
+   "contract": false,
+   "first_seen": "2027-01-01T00:29+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
+  },
+  {
    "id": "solvative-junior-boomi-developer",
    "title": "Junior Boomi Developer",
    "company": "Solvative",
@@ -753,6 +779,24 @@
    "first_seen": "2026-12-23T13:43+00:00",
    "new": false,
    "verified": "Live on company careers page"
+  },
+  {
+   "id": "csb-bank-limited-team-supervisor-offsite-audit-concurrent-audit-qa-thrissur",
+   "title": "Team Supervisor - Offsite Audit, Concurrent Audit & QA| Thrissur",
+   "company": "CSB Bank Limited",
+   "category": "QA / testing",
+   "score": 62,
+   "location": "Remote, India",
+   "mode": "Remote",
+   "salary": "Not listed",
+   "url": "https://himalayas.app/companies/csb-bank/jobs/team-supervisor-offsite-audit-concurrent-audit-qa-thrissur?utm_source=api",
+   "source": "Himalayas",
+   "posted": "2026-12-31",
+   "matched_skills": [],
+   "contract": false,
+   "first_seen": "2027-01-01T00:29+00:00",
+   "new": true,
+   "verified": "Link checked, still open"
   }
  ]
 }
