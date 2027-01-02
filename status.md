@@ -1,14 +1,14 @@
 # Bot health
 
-Last run 2027-01-02T11:26+00:00 · raw jobs read: 11965 · matches: 20 · closed or ghost jobs removed: 0
+Last run 2027-01-02T18:20+00:00 · raw jobs read: 11927 · matches: 20 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
 - remoteok: 100
 - himalayas: 1000
 - jobicy: 100
-- workingnomads: 35
-- weworkremotely: 839
+- workingnomads: 34
+- weworkremotely: 801
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -321,7 +321,7 @@ Last run 2027-01-02T11:26+00:00 · raw jobs read: 11965 · matches: 20 · closed
 | Zluri | not found | 0 | add careers link manually if needed |
 | Zoho | not found | 0 | add careers link manually if needed |
 | Zomato | not found | 0 | add careers link manually if needed |
-| Zscaler | greenhouse | 303 | ok |
+| Zscaler | greenhouse | 304 | ok |
 | Zupee | not found | 0 | add careers link manually if needed |
 | Zynga | not found | 0 | add careers link manually if needed |
 | ixigo | smartrecruiters | 9 | ok |

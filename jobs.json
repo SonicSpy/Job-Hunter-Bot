@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:26+00:00",
+ "updated": "2027-01-02T18:20+00:00",
  "count": 20,
  "new_this_run": 0,
  "jobs": [
@@ -84,33 +84,6 @@
    "verified": "Live on company careers page"
   },
   {
-   "id": "neuroscale-ai-founding-software-engineer",
-   "title": "Founding Software Engineer",
-   "company": "Neuroscale AI",
-   "category": "AI-assisted developer (full stack)",
-   "score": 99,
-   "location": "Remote, Worldwide",
-   "mode": "Remote",
-   "salary": "USD 150000-200000 / year",
-   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
-   "source": "RemoteOK (find company link before applying)",
-   "posted": "2026-12-29",
-   "matched_skills": [
-    "llm",
-    "ai",
-    "customer",
-    "support",
-    "product",
-    "api",
-    "gemini",
-    "saas"
-   ],
-   "contract": false,
-   "first_seen": "2026-12-30T21:19+00:00",
-   "new": false,
-   "verified": "Link checked, still open"
-  },
-  {
    "id": "roblox-support-escalations-specialist",
    "title": "Support Escalations Specialist",
    "company": "Roblox",
@@ -160,6 +133,33 @@
    ],
    "contract": false,
    "first_seen": "2026-12-27T00:42+00:00",
+   "new": false,
+   "verified": "Link checked, still open"
+  },
+  {
+   "id": "neuroscale-ai-founding-software-engineer",
+   "title": "Founding Software Engineer",
+   "company": "Neuroscale AI",
+   "category": "AI-assisted developer (full stack)",
+   "score": 95,
+   "location": "Remote, Worldwide",
+   "mode": "Remote",
+   "salary": "USD 150000-200000 / year",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+   "source": "RemoteOK (find company link before applying)",
+   "posted": "2026-12-29",
+   "matched_skills": [
+    "llm",
+    "ai",
+    "customer",
+    "support",
+    "product",
+    "api",
+    "gemini",
+    "saas"
+   ],
+   "contract": false,
+   "first_seen": "2026-12-30T21:19+00:00",
    "new": false,
    "verified": "Link checked, still open"
   },
