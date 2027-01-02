@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2027-01-01T22:43+00:00 · raw jobs read: 11990 · matches: 25 · closed or ghost jobs removed: 0
+Last run 2027-01-02T03:26+00:00 · raw jobs read: 11991 · matches: 22 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
@@ -8,7 +8,7 @@ Last run 2027-01-01T22:43+00:00 · raw jobs read: 11990 · matches: 25 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 35
-- weworkremotely: 862
+- weworkremotely: 864
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -22,7 +22,7 @@ Last run 2027-01-01T22:43+00:00 · raw jobs read: 11990 · matches: 25 · closed
 | Airtable | greenhouse | 10 | ok |
 | AlmaBetter | not found | 0 | add careers link manually if needed |
 | Amagi | not found | 0 | add careers link manually if needed |
-| Anthropic | greenhouse | 736 | ok |
+| Anthropic | greenhouse | 737 | ok |
 | Apna | not found | 0 | add careers link manually if needed |
 | Applause | not found | 0 | add careers link manually if needed |
 | Appsmith | not found | 0 | add careers link manually if needed |
@@ -96,7 +96,7 @@ Last run 2027-01-01T22:43+00:00 · raw jobs read: 11990 · matches: 25 · closed
 | Games2win | not found | 0 | add careers link manually if needed |
 | Gameskraft | not found | 0 | add careers link manually if needed |
 | Garena | not found | 0 | add careers link manually if needed |
-| GitLab | greenhouse | 242 | ok |
+| GitLab | greenhouse | 240 | ok |
 | Glance | greenhouse | 24 | ok |
 | Glean | smartrecruiters | 1 | ok |
 | Global App Testing | not found | 0 | add careers link manually if needed |
@@ -328,4 +328,4 @@ Last run 2027-01-01T22:43+00:00 · raw jobs read: 11990 · matches: 25 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 3
+Telegram: sent 1
