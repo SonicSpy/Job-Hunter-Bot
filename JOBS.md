@@ -1,6 +1,6 @@
 # Job matches for Bhargav
 
-Updated 02 Jan 2027, 03:26 UTC · 22 open matches
+Updated 02 Jan 2027, 11:26 UTC · 20 open matches
 
 | Score | Role | Company | Mode | Location | Salary | Posted |
 |---|---|---|---|---|---|---|
@@ -19,10 +19,8 @@ Updated 02 Jan 2027, 03:26 UTC · 22 open matches
 | 86 | [Python Coding AI Trainer](https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Code4AI | Remote | Remote, Anywhere in the World | Not listed | 2026-12-19 |
 | 86 | [Product Operation - Associate](https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90) | Paytm | On-site | Noida, Uttar Pradesh | Not listed | 2026-12-31 |
 | 85 | [Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK](https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | GitLab | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
-| 83 | [Presales Customer Engineer (based in Brisbane)](https://boards.greenhouse.io/cloudflare/jobs/8466471?gh_jid=8466471) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
-| 83 | [Presales Customer Engineer (based in New Zealand)](https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464) | Cloudflare | Remote | Distributed | Not listed | 2026-12-11 |
 | 83 | [AI Operations Associate](https://himalayas.app/companies/wintermeyer-ventures/jobs/ai-operations-associate?utm_source=api) | Wintermeyer Ventures | Remote | Remote, India | Not listed | 2027-01-01 |
 | 81 | [Associate - Enterprise Risk Management](https://job-boards.eu.greenhouse.io/groww/jobs/5079986101) | Groww | On-site | Bengaluru, India | Not listed | 2026-12-16 |
-| 79 | [Sourcing Professionals: Evaluate Category Management Scenarios](https://himalayas.app/companies/terac/jobs/sourcing-professionals-evaluate-category-management-scenarios?utm_source=api) 🆕 | Terac | Remote | Remote, India | Not listed | 2027-01-02 |
+| 79 | [Sourcing Professionals: Evaluate Category Management Scenarios](https://himalayas.app/companies/terac/jobs/sourcing-professionals-evaluate-category-management-scenarios?utm_source=api) | Terac | Remote | Remote, India | Not listed | 2027-01-02 |
 | 70 | [Client Success Support Specialist II](https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Affirm | Remote | Remote, Anywhere in the World | Not listed | 2026-12-11 |
 | 68 | [Specialist Sales Engineer, Cloud (India)](https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852) | Rubrik Job Board | On-site | Bengaluru, India | Not listed | 2026-12-23 |

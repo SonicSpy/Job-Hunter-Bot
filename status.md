@@ -1,6 +1,6 @@
 # Bot health
 
-Last run 2027-01-02T03:26+00:00 · raw jobs read: 11991 · matches: 22 · closed or ghost jobs removed: 0
+Last run 2027-01-02T11:26+00:00 · raw jobs read: 11965 · matches: 20 · closed or ghost jobs removed: 0
 
 ## Remote boards
 - remotive: 135
@@ -8,7 +8,7 @@ Last run 2027-01-02T03:26+00:00 · raw jobs read: 11991 · matches: 22 · closed
 - himalayas: 1000
 - jobicy: 100
 - workingnomads: 35
-- weworkremotely: 864
+- weworkremotely: 839
 
 ## Company careers feeds
 | Company | System | Jobs read | Note |
@@ -314,7 +314,7 @@ Last run 2027-01-02T03:26+00:00 · raw jobs read: 11991 · matches: 22 · closed
 | Yellow.ai | not found | 0 | add careers link manually if needed |
 | Zapier | ashby | 1 | ok |
 | Zendesk | not found | 0 | add careers link manually if needed |
-| Zenoti | greenhouse | 55 | ok |
+| Zenoti | greenhouse | 54 | ok |
 | Zepto | not found | 0 | add careers link manually if needed |
 | Zerodha | not found | 0 | add careers link manually if needed |
 | Zeta | lever | 31 | ok |
@@ -328,4 +328,4 @@ Last run 2027-01-02T03:26+00:00 · raw jobs read: 11991 · matches: 22 · closed
 | micro1 | not found | 0 | add careers link manually if needed |
 | upGrad | not found | 0 | add careers link manually if needed |
 
-Telegram: sent 1
+Telegram: no new jobs
